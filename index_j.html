@@ -1,3 +1,4113 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><title>東京・越後湯澤｜2027冬季畢業旅行</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f5f7f9;
+  --paper: #fff;
+  --ink: #122c45;
+  --sub: #506579;
+  --ice: #e3f0f7;
+  --blue: #15597c;
+  --line: #d7e1e8;
+  --red: #b64222;
+  --warm: #fff1e4;
+  --ok: #137159;
+  --r: 16px;
+  --g: clamp(15px, 3.3vw, 42px);
+  --bottom: calc(82px + env(safe-area-inset-bottom));
+}
+:root[data-dark] {
+  color-scheme: dark;
+  --bg: #0a1623;
+  --paper: #132537;
+  --ink: #eef6ff;
+  --sub: #b1c6d9;
+  --ice: #1b3952;
+  --blue: #98d7ff;
+  --line: #32475a;
+  --red: #ffab88;
+  --warm: #402b25;
+  --ok: #76d6b6;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding: 78px 0 var(--bottom);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    15px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'PingFang TC',
+    'Noto Sans TC',
+    'Microsoft JhengHei',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.36;
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: clamp(26px, 4vw, 38px);
+}
+h2 {
+  font-size: 20px;
+}
+h3 {
+  font-size: 17px;
+}
+p + p {
+  margin-top: 7px;
+}
+ol,
+ul {
+  padding-left: 1.3em;
+}
+li + li {
+  margin-top: 6px;
+}
+button,
+input,
+textarea,
+select,
+a {
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+button,
+a,
+summary {
+  cursor: pointer;
+}
+button,
+a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  padding: 9px 12px;
+  background: transparent;
+  text-decoration: none;
+  color: var(--blue);
+  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.4;
+  border-radius: 10px;
+  min-height: 44px;
+  max-width: 100%;
+}
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+button:not(:disabled):active,
+a:active {
+  opacity: 0.68;
+}
+button,
+a {
+  transition: background-color 0.14s;
+}
+a,
+.soft {
+  background: var(--ice);
+}
+.primary,
+button[aria-pressed='true'] {
+  color: var(--paper);
+  background: var(--ink);
+}
+.line {
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+@media (hover: hover) {
+  a:hover,
+  button:not(:disabled):hover,
+  summary:hover {
+    box-shadow: inset 0 0 0 2px var(--blue);
+  }
+}
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+}
+input:not([type='checkbox']),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  min-height: 46px;
+  background: var(--paper);
+  font-size: 16px;
+  color: var(--ink);
+  margin-top: 4px;
+}
+input[type='checkbox'] {
+  flex: none;
+  width: 21px;
+  height: 21px;
+  accent-color: var(--blue);
+  margin: 2px 0;
+}
+textarea {
+  min-height: 82px;
+  resize: vertical;
+}
+label {
+  font-weight: 600;
+  font-size: 14px;
+}
+small,
+.sub {
+  color: var(--sub);
+  font-size: 13px;
+}
+.note {
+  font-size: 14px;
+  color: var(--sub);
+}
+.hot {
+  color: var(--red);
+}
+.ok {
+  color: var(--ok);
+}
+.icon {
+  width: 21px;
+  height: 21px;
+  flex: none;
+  vertical-align: middle;
+}
+.round {
+  padding: 0;
+  width: 44px;
+  min-width: 44px;
+  color: var(--ink);
+}
+.ey {
+  font:
+    700 11px/1.5 Arial,
+    sans-serif;
+  letter-spacing: 0.16em;
+  color: var(--blue);
+  text-transform: uppercase;
+}
+.number {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.2;
+}
+.flex,
+.row,
+.head,
+.tools,
+.between {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.row,
+.between {
+  flex-wrap: wrap;
+}
+.head,
+.between {
+  justify-content: space-between;
+}
+.tools {
+  flex: none;
+  gap: 0;
+}
+.flow,
+.grid,
+.fields,
+.list,
+.stack {
+  display: grid;
+  gap: 15px;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.stack {
+  gap: 9px;
+}
+.fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.wide {
+  grid-column: 1/-1;
+}
+.flow {
+  gap: 22px;
+}
+.list {
+  gap: 0;
+}
+.list > * + *,
+.rule {
+  border-top: 1px solid var(--line);
+}
+.list > * {
+  padding-block: 13px;
+}
+.list > :first-child {
+  padding-top: 0;
+}
+.list > :last-child {
+  padding-bottom: 0;
+}
+.rule {
+  padding-top: 14px;
+}
+.panel,
+details.box {
+  background: var(--paper);
+  border-radius: var(--r);
+  border: 1px solid var(--line);
+  padding: clamp(15px, 2.3vw, 23px);
+}
+.alert,
+.info {
+  background: var(--warm);
+  color: var(--red);
+  padding: 13px 15px;
+  font-size: 14px;
+  border-radius: 12px;
+}
+.info {
+  background: var(--ice);
+  color: var(--blue);
+}
+.tag {
+  font-size: 12px;
+  display: inline-block;
+  font-weight: 700;
+  padding: 2px 6px;
+  background: var(--ice);
+  color: var(--blue);
+  border-radius: 5px;
+}
+.tag.hot {
+  color: var(--red);
+  background: var(--warm);
+}
+#side {
+  display: none;
+}
+#bar {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+  padding: calc(9px + env(safe-area-inset-top)) var(--g) 9px;
+  border-bottom: 1px solid var(--line);
+}
+#bar > div,
+main {
+  max-width: 1190px;
+  margin: auto;
+}
+main {
+  padding: 19px var(--g) var(--bottom);
+  max-width: calc(1190px + 2 * var(--g));
+}
+#bar b {
+  font-size: 16px;
+}
+#bar small {
+  font-size: 12px;
+}
+#bottom {
+  display: flex;
+  position: fixed;
+  z-index: 15;
+  inset: auto 0 0;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  padding: 5px 4px calc(5px + env(safe-area-inset-bottom));
+}
+#bottom button {
+  color: var(--sub);
+  display: grid;
+  justify-items: center;
+  flex: 1;
+  gap: 3px;
+  padding: 6px 0;
+  font-size: 12px;
+}
+#bottom button[aria-current] {
+  color: var(--blue);
+  background: var(--ice);
+}
+.brand {
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.brand small {
+  display: block;
+  letter-spacing: 0.18em;
+  font: 700 10px Arial;
+  margin-top: 6px;
+  letter-spacing: 0.14em;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #d9eaf3;
+  color: #112e48;
+  padding: 21px;
+  min-height: 246px;
+}
+.hero > svg {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+.hero h1 {
+  font:
+    800 clamp(32px, 4.25vw, 56px)/1.25 'Songti TC',
+    'Hiragino Mincho ProN',
+    'Noto Serif CJK TC',
+    serif;
+  letter-spacing: 0.035em;
+  margin: 6px 0;
+}
+.hero .ey {
+  color: #265571;
+}
+.hero p {
+  font-size: 13px;
+  font-weight: 650;
+}
+.hero .ribbon {
+  position: absolute;
+  bottom: 14px;
+  left: 16px;
+  background: #112d46;
+  color: white;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 13px;
+  font-size: 13px;
+}
+.ribbon b {
+  font: 700 19px Arial;
+}
+.days {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.days button {
+  flex-direction: column;
+  gap: 3px;
+  color: var(--sub);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 10px 2px;
+  font-size: 12px;
+}
+.days b {
+  font: 700 20px Arial;
+  color: var(--ink);
+}
+.days [aria-pressed='true'] b {
+  color: inherit;
+}
+.days .today {
+  border: 2px solid var(--red);
+}
+.ticket {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.ticket > div {
+  padding: 16px;
+}
+.ticket > div:first-child {
+  background: var(--ice);
+  color: var(--blue);
+  padding-block: 12px;
+}
+.rail {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: center;
+}
+.rail > :last-child {
+  text-align: right;
+}
+.rail small {
+  text-align: center;
+}
+.rail b {
+  display: block;
+}
+.dash {
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+}
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  font-weight: 700;
+  gap: 8px;
+  list-style: none;
+  border-radius: 7px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:after {
+  content: '＋';
+  flex: none;
+  color: var(--blue);
+  font-weight: 400;
+}
+details[open] > summary:after {
+  content: '−';
+}
+details[open] > summary {
+  margin-bottom: 10px;
+}
+details.box {
+  padding-block: 10px;
+}
+details.box[open] {
+  padding-bottom: 18px;
+}
+.event {
+  display: grid;
+  grid-template-columns: 60px 26px minmax(0, 1fr);
+  position: relative;
+  align-items: start;
+  padding-bottom: 17px;
+}
+.event:last-child {
+  padding: 0;
+}
+.event time {
+  font: 700 16px/1.6 Arial;
+}
+.event time small {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+}
+.event:before {
+  content: '';
+  position: absolute;
+  left: 68px;
+  top: 20px;
+  bottom: -9px;
+  border-left: 1px solid var(--line);
+}
+.event:last-child:before {
+  display: none;
+}
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 100%;
+  border: 2px solid var(--blue);
+  margin: 7px 3px;
+  background: var(--paper);
+  position: relative;
+}
+.active .dot {
+  background: var(--red);
+  border-color: var(--red);
+  box-shadow: 0 0 0 4px var(--warm);
+}
+.done .dot {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+.done h3 {
+  text-decoration: line-through;
+  color: var(--sub);
+}
+.event h3 {
+  font-size: 16px;
+  line-height: 1.56;
+}
+.event p {
+  font-size: 14px;
+  color: var(--sub);
+}
+.event .row {
+  gap: 5px;
+}
+.event button,
+.event a {
+  font-size: 13px;
+  padding: 7px 9px;
+}
+.event .tag {
+  margin-bottom: 5px;
+}
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  padding: 11px 0;
+  min-height: 46px;
+}
+.check input:checked + span {
+  color: var(--sub);
+  text-decoration: line-through;
+}
+progress {
+  accent-color: var(--blue);
+  width: 100%;
+  height: 12px;
+}
+.fav[aria-pressed='true'] {
+  background: var(--warm);
+  color: var(--red);
+}
+.fav[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+.place {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.place > .row:last-child {
+  margin-top: auto;
+}
+.navitem {
+  text-align: left;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 14px;
+  min-height: 55px;
+  font-size: 16px;
+}
+.navitem span {
+  flex: 1;
+}
+.chip {
+  font-size: 13px;
+  color: var(--blue);
+  font-weight: 650;
+}
+.finished-row {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:10px;
+}
+.completion { min-width:76px; white-space:nowrap; }
+.completion[data-act="undoDone"] { color:var(--blue); background:var(--ice); border-color:transparent; }
+#completionNotice { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+#toast {
+  position: fixed;
+  bottom: var(--bottom);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90vw;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 16px;
+  border-radius: 9px;
+  z-index: 30;
+}
+#toast:empty,
+#print,
+[hidden] {
+  display: none !important;
+}
+dialog {
+  width: min(92%, 620px);
+  max-height: 78dvh;
+  border: none;
+  padding: 18px;
+  border-radius: 17px;
+  color: var(--ink);
+  background: var(--paper);
+}
+dialog::backdrop {
+  background: #071e34a6;
+}
+.papertext {
+  white-space: pre-wrap;
+}
+button.result {
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+@media (min-width: 510px) {
+  .days {
+    grid-template-columns: repeat(8, 1fr);
+  }
+  .hero {
+    min-height: 265px;
+    padding: 28px;
+  }
+  .hero > svg {
+    width: 86%;
+  }
+  .hero .ribbon {
+    left: 28px;
+    bottom: 23px;
+  }
+}
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 19px;
+  }
+  .cards {
+    align-items: stretch;
+  }
+  .split {
+    grid-template-columns: minmax(0, 1.36fr) minmax(290px, 1fr);
+  }
+  .hero {
+    min-height: 258px;
+    padding: 31px;
+  }
+  .hero > svg {
+    width: 72%;
+    max-height: 100%;
+  }
+  .hero .ribbon {
+    left: 31px;
+    bottom: 30px;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .flow {
+    gap: 24px;
+  }
+  .filters {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .event {
+    grid-template-columns: 74px 32px minmax(0, 1fr);
+  }
+  .event:before {
+    left: 82px;
+  }
+  .event h3 {
+    font-size: 17px;
+  }
+  .event time {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1020px) {
+  :root {
+    --bottom: 52px;
+  }
+  body {
+    padding-left: 216px;
+  }
+  #side {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 216px;
+    background: var(--paper);
+    border-right: 1px solid var(--line);
+    padding: 27px 18px;
+    overflow: auto;
+    gap: 5px;
+  }
+  #side .brand {
+    margin: 0 5px 24px;
+  }
+  #side .navitem {
+    font-size: 15px;
+    min-height: 46px;
+    color: var(--sub);
+  }
+  #side .navitem[aria-current] {
+    background: var(--ice);
+    color: var(--blue);
+  }
+  #side .ey {
+    padding: 12px 10px 4px;
+  }
+  #bottom {
+    display: none;
+  }
+  #bar {
+    padding-block: 13px;
+  }
+  main {
+    padding-top: 26px;
+  }
+  .hero {
+    min-height: 276px;
+  }
+  .hero > svg {
+    width: 75%;
+  }
+  .hero h1 {
+    margin: 12px 0;
+  }
+  .days button {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .days b {
+    font-size: 23px;
+  }
+  .hero .ribbon {
+    bottom: 37px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body {
+    padding: 0;
+    font-size: 9.6pt;
+    line-height: 1.42;
+    background: white;
+    --ink: #123;
+    --paper: white;
+    --blue: #234;
+    --sub: #345;
+    --red: #822;
+    --line: #aaa;
+    color: #123;
+    color-scheme: light;
+  }
+  body > *:not(#print),
+  button,
+  a,
+  dialog {
+    display: none !important;
+  }
+  #print {
+    display: block !important;
+  }
+  #print section + section {
+    break-before: page;
+  }
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  #print article {
+    break-inside: avoid;
+    border-bottom: 1px solid #ddd;
+    padding: 4px 0;
+  }
+  #print h2 {
+    margin: 14px 0 9px;
+  }
+  #print p {
+    margin: 3px 0;
+  }
+}
 
-<html lang="zh-Hant"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>東京畢業旅行 2027｜四人行程手冊</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:#f5f4ef;color:#202d37;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65}a{color:#17666b;text-decoration:none;border-bottom:1px solid #a4c4c1}a:hover{color:#a44837}button,input{font:inherit}button{cursor:pointer}header{background:#172f3b;color:#fff;padding:48px 22px 35px;position:relative;overflow:hidden}header .wrap{position:relative;z-index:1}header svg{position:absolute;right:0;bottom:-15px;width:min(65%,680px);opacity:.34;pointer-events:none}.wrap{max-width:1120px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.22em;font-weight:800;text-transform:uppercase;color:#a9d5cd}h1{font-size:clamp(34px,6.5vw,68px);line-height:1.07;margin:18px 0 12px;letter-spacing:-.055em}header p{max-width:550px;color:#d0e0e1;margin:10px 0 25px}.metrics{display:flex;flex-wrap:wrap;gap:12px}.metric{min-width:108px;padding:12px 15px;border:1px solid #56727a;border-radius:10px;background:#ffffff0a}.metric strong{font-size:24px;display:block}.metric span{font-size:12px;color:#c6dddd}.nav{position:sticky;top:0;z-index:10;background:#f5f4eff5;border-bottom:1px solid #dcded8;backdrop-filter:blur(12px)}.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 14px;align-items:center}.nav a,.nav button{white-space:nowrap;border:0;padding:7px 12px;border-radius:8px;color:#20333c;background:transparent;font-weight:700;font-size:14px}.nav a:hover,.nav button:hover{background:#dfe9e3}.nav .print{margin-left:auto;border:1px solid #b8c5c3}main{padding:20px 18px 60px}.section{margin-top:35px}.section h2{font-size:27px;letter-spacing:-.035em;line-height:1.25;margin:0 0 5px}.kicker{font-size:11px;letter-spacing:.16em;color:#37726f;font-weight:800;text-transform:uppercase;margin:0 0 5px}.sub{font-size:14px;color:#56646b;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid #dedfd9;border-radius:14px;padding:18px;box-shadow:0 2px 6px #192e3510;min-width:0}.card h3{margin:0 0 8px;font-size:19px;line-height:1.3}.card p{margin:8px 0}.notice{background:#fff6e4;border-left:4px solid #c1863e;padding:13px 16px;border-radius:6px;margin:12px 0;font-size:14px}.info{background:#e9f2f0;border-left:4px solid #38837b;padding:13px 16px;border-radius:6px;font-size:14px;margin:12px 0}.muted{color:#65737a;font-size:13px}.tag{font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px;background:#e4efec;color:#225b57;display:inline-block}.tag.ski{background:#e0eef8;color:#305f88}.tag.city{background:#f1e7dc;color:#805638}.dates{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:18px 0}.dates a{border:1px solid #d7dcd7;border-radius:10px;background:#fff;padding:9px;text-align:center;color:#263d44;min-width:0;font-size:11px}.dates strong{display:block;font-size:24px;line-height:1.1}.dates a:hover{background:#dceee6}.days{display:grid;gap:14px}.day{background:#fff;border:1px solid #d9ddd8;border-radius:13px;overflow:hidden}.day summary{display:flex;align-items:center;gap:12px;padding:16px;cursor:pointer;list-style:none}.day summary::-webkit-details-marker{display:none}.day summary::after{content:'＋';margin-left:auto;color:#587673;font-size:20px}.day[open] summary::after{content:'－'}.dateblock{background:#213f48;color:white;border-radius:9px;padding:9px 13px;text-align:center;min-width:62px}.dateblock b{display:block;font-size:23px;line-height:1.1}.dateblock small{font-size:11px}.daytitle{flex:1}.daytitle h3{font-size:20px;margin:4px 0 0;line-height:1.25}.daybody{padding:0 16px 18px}.timeline{border-top:1px solid #e3e5e0}.event{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:11px 4px;border-bottom:1px solid #eef0ec}.event time{font-variant-numeric:tabular-nums;font-weight:800;color:#225f60;font-size:14px}.event b{display:block;font-size:15px}.event span{display:block;font-size:13px;color:#586970}.chips{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}.chips a,.chip{display:inline-block;background:#f1f4f0;border:1px solid #dce4dc;border-radius:7px;padding:5px 8px;font-size:13px}.smallhead{font-size:12px;font-weight:800;letter-spacing:.09em;color:#65736e;margin:16px 0 0}.tbl{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px 9px;border-bottom:1px solid #e4e8e2;vertical-align:top}th{background:#eff4f0;color:#355b58;white-space:nowrap}td:first-child{font-weight:700}tr.pick td{background:#eef7f4}table td a{white-space:nowrap}.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.btnrow button,.action{padding:8px 13px;border:1px solid #c1d0cb;border-radius:8px;background:white;color:#205b57;font-weight:700;font-size:13px}.btnrow button.active,.action.primary{background:#225f5a;color:white;border-color:#225f5a}.trainline{display:flex;align-items:center;gap:10px;margin:12px 0 6px}.trainline .rail{flex:1;border-top:2px dashed #8eb8ac;text-align:center;position:relative}.trainline .rail span{background:#fff;padding:0 5px;position:relative;top:-13px;font-size:11px;color:#5a736e}.trainline strong{font-size:25px;display:block;line-height:1.1}.trainline small{color:#596a70}.trainline div:last-child{text-align:right}.restaurant{display:flex;flex-direction:column;gap:5px}.restaurant .tag{align-self:flex-start}.restaurant h3{margin:0}.restaurant p{font-size:14px;margin:3px 0}.restaurant .links{display:flex;flex-wrap:wrap;gap:13px;margin-top:auto;padding-top:8px}.restaurant .links a{font-size:13px}.checkgroup{margin:10px 0}.checkgroup h3{font-size:16px}.checkgroup label{display:flex;gap:9px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #eceee9;font-size:14px}.checkgroup input{accent-color:#256b63;width:18px;height:18px;flex-shrink:0;margin-top:3px}.checkgroup input:checked+span{text-decoration:line-through;color:#8c9693}.progress{height:10px;background:#dfe7df;border-radius:99px;overflow:hidden;margin:8px 0}.progress div{height:100%;background:#397e71;transition:width .2s}.sources{columns:2;column-gap:30px;padding-left:20px}.sources li{break-inside:avoid;margin:8px 0;font-size:13px}.foot{border-top:1px solid #d6dbd6;margin-top:30px;padding-top:16px;color:#64736c;font-size:12px}.hide{display:none!important}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.transport-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.address{font-size:13px;overflow-wrap:anywhere}.pillrow{display:flex;flex-wrap:wrap;gap:7px}.pillrow span{background:#e4efec;padding:4px 8px;font-size:12px;border-radius:5px}.status{font-size:13px;color:#51635e}.highlight{font-weight:800;color:#8c4c28}@media(max-width:720px){.grid,.transport-grid{grid-template-columns:1fr}.dates{grid-template-columns:repeat(4,1fr)}.sources{columns:1}.event{grid-template-columns:93px 1fr;gap:8px}.event time{font-size:12px}.card{padding:15px}.day summary{padding:12px}.daybody{padding:0 12px 14px}.nav .wrap{padding:8px}.section h2{font-size:24px}header{padding-top:34px}header svg{width:90%;opacity:.2}}@media print{body{background:white;font-size:11px}.nav,.toolbar,.btnrow,.noprint{display:none!important}header{padding:20px;color:#172f3b;background:white;border-bottom:2px solid #172f3b}header p,header .eyebrow,.metric span{color:#374c50}.metric{border-color:#aaa}.section{margin-top:20px}.card,.day{box-shadow:none;break-inside:avoid}.grid{gap:7px}.daybody{display:block!important}a{color:#222}.dates{display:none}main{padding:0 8px}.hide{display:block!important}.sources{columns:2}header svg{display:none}.event{padding:5px}.section h2{font-size:20px}} .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}.quick a,.quick button{display:flex;align-items:center;justify-content:center;min-height:54px;border:1px solid #c8dbd5;border-radius:10px;background:#fff;color:#215e59;font-weight:750;font-size:14px;text-align:center;padding:10px;text-decoration:none}.quick a:hover,.quick button:hover{background:#e2efeb}.routechips a{display:inline-block;padding:9px 12px;border-radius:9px;background:#e4f0eb;border:1px solid #b7d5cb;font-weight:700;min-height:40px;font-size:13px}.routechips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.coachgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.coachgrid label{display:block;font-size:13px;font-weight:700}.coachgrid input{width:100%;min-height:42px;border:1px solid #c4d4cf;border-radius:7px;padding:8px;background:white;margin:4px 0}.coachgrid .wide{grid-column:1/-1}.foodplan td:first-child{white-space:nowrap}.tier{display:block;font-size:12px;color:#597471;margin-top:5px}.shoplist{display:grid;gap:10px}.shopitem{padding:10px 0;border-bottom:1px solid #e2e9e4}.shopitem:last-child{border:0}.shopitem b{display:block}.shopitem .links{margin-top:5px}.bottomnav{display:none} @media(max-width:700px){.quick{grid-template-columns:repeat(2,minmax(0,1fr))}.coachgrid{grid-template-columns:1fr}.coachgrid .wide{grid-column:auto}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:12;padding:6px 3px calc(6px + env(safe-area-inset-bottom));background:#17343c;border-top:1px solid #62837e;justify-content:space-around}.bottomnav a,.bottomnav button{color:#fff;background:transparent;border:0;text-align:center;font-size:12px;font-weight:700;flex:1;min-height:42px;display:flex;align-items:center;justify-content:center;padding:3px}.bottomnav a:focus,.bottomnav button:focus{outline:2px solid #fff}main{padding-bottom:110px}.nav .wrap{padding:7px 10px}.nav a,.nav button{padding:8px 10px}header{padding-top:32px}.routechips a{font-size:14px}} @media print{.bottomnav,.quick,.coachgrid,.routechips{display:none!important}}</style></head><body><header><svg aria-hidden="true" viewbox="0 0 700 350"><path d="M0 320 185 145 255 210 430 30 700 320Z" fill="#8bb9c0"></path><path d="M430 30 352 111 389 95 430 122 463 99 500 115Z" fill="#e8f3ef"></path><path d="M0 350 190 240 300 315 520 180 700 320 700 350Z" fill="#517c88"></path><circle cx="560" cy="72" fill="#dba67b" r="41"></circle></svg><div class="wrap"><div class="eyebrow">Winter journey / Tokyo &amp; Yuzawa</div><h1>東京畢業旅行<br/>2027</h1><p>雪山、東京街頭與四人同行的冬日旅程。所有日本境內時間均為JST，台灣時間另行標示。</p><div class="metrics"><div class="metric"><strong>01.04–11</strong><span>2027年1月</span></div><div class="metric"><strong>8天7夜</strong><span>兩間住宿</span></div><div class="metric"><strong>04人</strong><span>同行旅客</span></div><div class="metric"><strong>03天</strong><span>GALA滑雪</span></div></div></div></header><nav class="nav"><div class="wrap"><a href="#overview">總覽</a><a href="#days">每日行程</a><a href="#transport">交通取票</a><a href="#ski">滑雪交通</a><a href="#food">餐廳訂位</a><a href="#shopping">購物</a><a href="#check">準備清單</a><a href="#sources">資料來源</a><button class="print" onclick="printAll()">列印</button></div></nav><main class="wrap"><section class="section" id="quick"><div class="kicker">TRAVEL COMPANION / V3</div><h2>旅途中快速入口</h2><p class="sub">點日期看行程；所有時間為日本時間，台灣航班起降除外。地圖和預約需要網路。</p><div class="quick"><button onclick="jumpToday()">今天行程</button><a href="#ski">滑雪交通</a><a href="#coach">教練集合資訊</a><a href="#food">四人餐廳／訂位</a><a href="https://www.google.com/maps/search/?api=1&amp;query=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan+Japan" rel="noopener noreferrer" target="_blank">上野住宿地圖 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=1+Chome-12-25+Hyakunincho%2C+Shinjuku%2C+Tokyo+169-0073%2C+Japan+Japan" rel="noopener noreferrer" target="_blank">新大久保住宿地圖 ↗</a><a href="https://traininfo.jreast.co.jp/" rel="noopener noreferrer" target="_blank">JR即時運行 ↗</a><a href="https://gala.co.jp/winter/livecamera/" rel="noopener noreferrer" target="_blank">GALA即時雪況 ↗</a><a href="#lift-tickets">GALA雪票／購買</a></div><p aria-live="polite" class="muted" id="todayStatus"></p><div class="info"><b>餐飲策略：</b>日常NT$300–500／人，彈性NT$500–800；1/7上野燒肉、1/10澀谷高級和牛（均未預訂）。服飾以設計師、City Boy、美式復古、古著及球鞋為核心。</div></section><section class="section" id="overview"><div class="kicker">01 / Trip overview</div><h2>住宿與航班總覽</h2><p class="sub">更新：2026/12/27｜滑雪更新 v3.0，未實際訂位或購票。</p><div class="grid"><article class="card"><span class="tag">1/4入住 – 1/9退房</span><h3>上野住宿</h3><p class="address">1 Chome-20 Higashiueno, Taito City, Tokyo 110-0015</p><p class="muted">鄰近：JR上野／御徒町｜入住、退房及寄放政策待確認。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=1%20Chome-20%20Higashiueno%2C%20Taito%20City%2C%20Tokyo%20110-0015%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></article><article class="card"><span class="tag">1/9入住 – 1/11退房</span><h3>新宿百人町住宿</h3><p class="address">1 Chome-12-25 Hyakuninchō, Shinjuku-ku, Tokyo 169-0073</p><p class="muted">鄰近：JR新大久保／大久保｜入住、退房及寄放政策待確認。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=1%20Chome-12-25%20Hyakuninch%C5%8D%2C%20Shinjuku-ku%2C%20Tokyo%20169-0073%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></article><article class="card"><span class="tag">1/4 去程</span><h3>酷航 TR866</h3><div class="trainline"><div><strong>06:50</strong><small>桃園（台灣）</small></div><div class="rail"><span>直飛</span></div><div><strong>約10:55</strong><small>成田（日本）</small></div></div><p class="muted">抵達時間及航廈請以航空公司訂單為準。</p></article><article class="card"><span class="tag">1/11 回程</span><h3>酷航 TR875</h3><div class="trainline"><div><strong>19:45</strong><small>成田（日本）</small></div><div class="rail"><span>直飛</span></div><div><strong>約22:55</strong><small>桃園（台灣）</small></div></div><p class="muted">抵達時間及航廈請以航空公司訂單為準。</p></article></div><div class="notice"><b>重要：</b>1/9–1/11日本三連休（1/11成人之日）；餐廳、景點及指定席宜提早確認。第二間住宿在新宿，不在澀谷。四人預算、租借／課程、Klook實際憑證及行李寄放政策未提供，均保留待確認。</div><div class="dates"><a href="#d04" onclick="openDay('04')"><strong>04</strong>1月・一<br/>抵達東京</a><a href="#d05" onclick="openDay('05')"><strong>05</strong>1月・二<br/>滑雪</a><a href="#d06" onclick="openDay('06')"><strong>06</strong>1月・三<br/>滑雪</a><a href="#d07" onclick="openDay('07')"><strong>07</strong>1月・四<br/>滑雪</a><a href="#d08" onclick="openDay('08')"><strong>08</strong>1月・五<br/>淺草</a><a href="#d09" onclick="openDay('09')"><strong>09</strong>1月・六<br/>下北澤</a><a href="#d10" onclick="openDay('10')"><strong>10</strong>1月・日<br/>澀谷潮流日</a><a href="#d11" onclick="openDay('11')"><strong>11</strong>1月・一<br/>返回台灣</a></div></section><section class="section" id="days"><div class="kicker">02 / Daily itinerary</div><h2>每日行程</h2><p class="sub">點開日期查看時間軸、餐廳及景點導航。時間為規劃估計，非預約承諾。</p><div class="toolbar"><button class="action" onclick="toggleDays(true)">展開全部</button><button class="action" onclick="toggleDays(false)">收合全部</button><button class="action" onclick="filterDays('all')">全部</button><button class="action" onclick="filterDays('ski')">只看滑雪</button><button class="action" onclick="filterDays('city')">只看市區</button></div><div class="days"><details class="day" data-kind="arrival" id="d04" open=""><summary><span class="dateblock"><b>04</b><small>JAN・一</small></span><div class="daytitle"><span class="tag arrival">DAY 01 · 上野</span><h3>抵達東京</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA+%E6%9D%B1%E4%BA%AC&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">住宿 → 阿美橫町 ↗</a></div><div class="timeline"><div class="event"><time>03:50</time><div><b>抵達桃園機場</b><span>台灣時間；確認航廈與托運額度。</span></div></div><div class="event"><time>06:50</time><div><b>TR866起飛</b><span>桃園 → 成田；其餘日本時間為JST。</span></div></div><div class="event"><time>約10:55</time><div><b>抵達成田</b><span>抵達時間及航廈以航空公司訂單為準。</span></div></div><div class="event"><time>11:00–12:30</time><div><b>入境與取票</b><span>領行李、兌換JR Pass（1/5起用）、四人六段指定席劃位；再兌換Skyliner。</span></div></div><div class="event"><time>12:38–13:23</time><div><b>Skyliner 26號</b><span>預計班次；通關慢就改下一班。</span></div></div><div class="event"><time>13:40–15:00</time><div><b>住宿寄放行李、午餐</b><span>確認能否提前寄放行李。</span></div></div><div class="event"><time>15:00–20:30</time><div><b>上野散步、阿美橫町</b><span>上野公園、御徒町、多慶屋、唐吉訶德；晚餐與隔天早餐。</span></div></div><div class="event"><time>21:00–22:00</time><div><b>整理滑雪用品、休息</b><span>隔天需早起。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA%20Japan" rel="noopener noreferrer" target="_blank">阿美橫町 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%92%20Japan" rel="noopener noreferrer" target="_blank">上野公園 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=PARCO_ya%20%E4%B8%8A%E9%87%8E%20Japan" rel="noopener noreferrer" target="_blank">PARCO_ya 上野 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%9A%E6%85%B6%E5%B1%8B%20Japan" rel="noopener noreferrer" target="_blank">多慶屋 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">山家豬排（平價）</span><span class="chip">麵屋武藏 武骨相傳（沾麵）</span><span class="chip">牛かつもと村 上野（炸牛排）</span></div></div></details><details class="day" data-kind="ski" id="d05"><summary><span class="dateblock"><b>05</b><small>JAN・二</small></span><div class="daytitle"><span class="tag ski">DAY 02 · 上野</span><h3>GALA滑雪 01</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=JR+Ueno+Station+Shinkansen+Tokyo&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">住宿 → JR上野新幹線 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=GALA+Yuzawa+Station&amp;destination=Echigo+Yuzawa+Station&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">GALA → 越後湯澤 ↗</a><a href="https://maps.app.goo.gl/my1unqpufczTqFkx6" rel="noopener" target="_blank">JapSnow雪具店 ↗</a></div><div class="notice"><b>第一天教練課10:00–16:00；08:00 JapSnow試裝。</b> 必須在越後湯澤下車，回程先以18:12為保守方案。<a href="#coach">集合及雪具細節</a></div><div class="timeline"><div class="event"><time>06:10–06:15</time><div><b>住宿出門</b><span>06:30抵達上野站，預留找月台時間。</span></div></div><div class="event"><time>06:50–07:50</time><div><b>Tanigawa 73 至越後湯澤</b><span>不要搭至GALA；東口步行約3分鐘。</span></div></div><div class="event"><time>08:00–08:45</time><div><b>JapSnow試裝</b><span>四人預留45–60分鐘，確認接送。</span></div></div><div class="event"><time>08:50–08:56</time><div><b>橘線巴士（目標）</b><span>越後湯澤東口5號站牌；若未趕上，09:20→09:26或店家接送。</span></div></div><div class="event"><time>09:00–10:00</time><div><b>取雪票、置物、集合</b><span>如在山上集合，先搭Gondola。</span></div></div><div class="event"><time>10:00–16:00</time><div><b>教練課程</b><span>確認午餐、下山是否包含於課程時間；依當日最後纜車調整。</span></div></div><div class="event"><time>16:00–17:45</time><div><b>下山、接駁、處理雪具</b><span>目標17:05→17:10東口；備案17:35→17:40。雪具店18:00關門。</span></div></div><div class="event"><time>18:12–19:30</time><div><b>Toki 334 返回上野</b><span>17:41 Toki 332僅在提早完成雪具處理時選用。</span></div></div><div class="event"><time>20:00–21:00</time><div><b>上野／御徒町晚餐</b><span>以山家豬排或麵屋武藏為主，日常NT$300–500；較高價燒肉留給1/7。</span></div></div><div class="event"><time>21:00–22:00</time><div><b>唐吉訶德、休息</b><span>一般服飾店可能20:00關門。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=GALA%E6%B9%AF%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">GALA湯澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA%20Japan" rel="noopener noreferrer" target="_blank">阿美橫町 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%20%E4%B8%8A%E9%87%8E%20Japan" rel="noopener noreferrer" target="_blank">唐吉訶德 上野 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">山家豬排（主選）</span><span class="chip">山家豬排</span><span class="chip">麵屋武藏 武骨相傳</span></div></div></details><details class="day" data-kind="ski" id="d06"><summary><span class="dateblock"><b>06</b><small>JAN・三</small></span><div class="daytitle"><span class="tag ski">DAY 03 · 上野</span><h3>GALA滑雪 02</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=JR+Ueno+Station+Shinkansen+Tokyo&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">住宿 → JR上野新幹線 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ueno+Station+Tokyo&amp;destination=Akihabara+Station+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">上野 → 秋葉原 ↗</a><a href="https://maps.app.goo.gl/my1unqpufczTqFkx6" rel="noopener" target="_blank">JapSnow雪具店 ↗</a></div><div class="notice"><b>自由滑雪，無教練。</b> 若雪具在GALA寄放可直達；若在JapSnow領取則在越後湯澤下車。<a href="#lift-tickets">二日雪票</a></div><div class="timeline"><div class="event"><time>06:10–06:15</time><div><b>住宿出門</b><span>先依雪具寄放位置決定下車站。</span></div></div><div class="event"><time>06:50–07:55</time><div><b>Tanigawa 73</b><span>GALA寄放：07:55直達；JapSnow寄放：07:50越後湯澤下車，08:00領裝備。</span></div></div><div class="event"><time>08:00–09:00</time><div><b>領裝、取票</b><span>JapSnow領裝後搭08:20→08:26或08:50→08:56巴士。</span></div></div><div class="event"><time>09:00–15:15</time><div><b>自由滑雪</b><span>依教練第一天建議練習；注意雪道和纜車關閉。</span></div></div><div class="event"><time>15:15–18:54</time><div><b>下山及返程</b><span>若不需回JapSnow，可搭GALA 17:04→上野18:14；若需處理雪具，16:35→16:40東口，建議17:41→18:54。</span></div></div><div class="event"><time>19:00–20:00</time><div><b>秋葉原動漫及模型店</b><span>JR山手線或京濱東北線；周遊券仍有效。</span></div></div><div class="event"><time>20:00–21:00</time><div><b>Yodobashi Akiba</b><span>小型店家通常較早關門。</span></div></div><div class="event"><time>21:00–22:00</time><div><b>晚餐、返回上野</b><span>若要吃鬼金棒，應提早至20:00前。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A7%8B%E8%91%89%E5%8E%9F%20Radio%E6%9C%83%E9%A4%A8%20Japan" rel="noopener noreferrer" target="_blank">秋葉原 Radio會館 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Yodobashi%20Akiba%20Japan" rel="noopener noreferrer" target="_blank">Yodobashi Akiba ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E7%94%B0%20Japan" rel="noopener noreferrer" target="_blank">神田 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">牛かつ壱弐參（炸牛排）</span><span class="chip">鬼金棒 神田（麻辣味噌拉麵）</span></div></div></details><details class="day" data-kind="ski" id="d07"><summary><span class="dateblock"><b>07</b><small>JAN・四</small></span><div class="daytitle"><span class="tag ski">DAY 04 · 上野</span><h3>GALA滑雪 03</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=JR+Ueno+Station+Shinkansen+Tokyo&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">住宿 → JR上野新幹線 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ueno+Station+Tokyo&amp;destination=%E7%84%BC%E8%82%89%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0+%E7%89%9B%E5%8B%A2+%E4%B8%8A%E9%87%8E%E5%BA%97&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">上野 → 牛勢 ↗</a><a href="https://maps.app.goo.gl/my1unqpufczTqFkx6" rel="noopener" target="_blank">JapSnow雪具店 ↗</a></div><div class="notice"><b>自由滑雪，無教練。</b> 若雪具在GALA寄放可直達；若在JapSnow領取則在越後湯澤下車。<a href="#lift-tickets">二日雪票</a></div><div class="timeline"><div class="event"><time>06:10–06:15</time><div><b>住宿出門</b><span>先依雪具寄放位置決定下車站。</span></div></div><div class="event"><time>06:50–07:55</time><div><b>Tanigawa 73</b><span>GALA寄放：07:55直達；JapSnow寄放：07:50越後湯澤下車，08:00領裝備。</span></div></div><div class="event"><time>08:00–09:00</time><div><b>領裝、取票</b><span>JapSnow領裝後搭08:20→08:26或08:50→08:56巴士。</span></div></div><div class="event"><time>09:00–15:15</time><div><b>自由滑雪</b><span>依教練第一天建議練習；注意雪道和纜車關閉。</span></div></div><div class="event"><time>15:15–18:54</time><div><b>下山及返程</b><span>最後一天須依約歸還雪具；16:35→16:40東口，建議17:41→18:54。若延誤，18:12→19:30並調整燒肉訂位。</span></div></div><div class="event"><time>19:00–19:30</time><div><b>上野購物／前往燒肉</b><span>銀座改為選配，不必為逛街而延誤聚餐。</span></div></div><div class="event"><time>19:30–21:30</time><div><b>燒肉聚餐（候選）</b><span>牛勢上野店¥4,378／人，或天龍。先確認四人空位、雪具歸還與列車，再決定預約。</span></div></div><div class="event"><time>21:30–22:00</time><div><b>步行返回住宿</b><span>若改去銀座，取消上野聚餐並留意末班與店家關門。</span></div></div></div><div class="routechips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0+%E7%89%9B%E5%8B%A2+%E4%B8%8A%E9%87%8E%E5%BA%97+Japan" rel="noopener noreferrer" target="_blank">牛勢上野店 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E9%BE%8D+%E4%B8%8A%E9%87%8E%E5%BA%97+Japan" rel="noopener noreferrer" target="_blank">天龍上野店 ↗</a></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=UNIQLO%20%E9%8A%80%E5%BA%A7%20Japan" rel="noopener noreferrer" target="_blank">UNIQLO 銀座 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MUJI%20%E9%8A%80%E5%BA%A7%20Japan" rel="noopener noreferrer" target="_blank">MUJI 銀座 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=GINZA%20SIX%20Japan" rel="noopener noreferrer" target="_blank">GINZA SIX ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E8%BB%8A%E7%AB%99%20%E4%B8%B8%E4%B9%8B%E5%85%A7%20Japan" rel="noopener noreferrer" target="_blank">東京車站 丸之內 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">牛勢上野（燒肉主選）</span><span class="chip">天龍／銀座篝（備案）</span></div></div></details><details class="day" data-kind="city" id="d08"><summary><span class="dateblock"><b>08</b><small>JAN・五</small></span><div class="daytitle"><span class="tag city">DAY 05 · 上野</span><h3>淺草 × 原宿</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=Sensoji+Temple+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">住宿 → 淺草寺 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Sensoji+Temple+Tokyo&amp;destination=Meiji+Jingu+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">淺草 → 明治神宮 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Meiji+Jingu+Tokyo&amp;destination=BEAMS+PLUS+Harajuku&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">神宮 → BEAMS PLUS ↗</a></div><div class="timeline"><div class="event"><time>08:30–09:30</time><div><b>早餐、前往淺草</b><span>上野 → 東京Metro銀座線 → 淺草。</span></div></div><div class="event"><time>09:30–11:30</time><div><b>雷門、仲見世、淺草寺</b><span>參拜、御守、小吃。</span></div></div><div class="event"><time>11:30–12:30</time><div><b>淺草午餐</b><span>炸牛排或淺草街頭美食。</span></div></div><div class="event"><time>12:30–13:15</time><div><b>前往明治神宮</b><span>銀座線到表參道→千代田線明治神宮前。</span></div></div><div class="event"><time>13:15–14:30</time><div><b>明治神宮</b><span>冬季關門早，優先參拜。</span></div></div><div class="event"><time>14:30–16:00</time><div><b>竹下通、Laforet</b><span>年輕流行服飾。</span></div></div><div class="event"><time>16:00–18:00</time><div><b>裏原宿、Cat Street</b><span>BEAMS、GR8、atmos、BILLY’S、街頭潮牌。</span></div></div><div class="event"><time>18:00–20:30</time><div><b>表參道、晚餐</b><span>H BEAUTY&amp;YOUTH、AFURI或原宿餃子樓。</span></div></div><div class="event"><time>21:00</time><div><b>返回上野</b><span>銀座線或JR，使用Suica。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B7%BA%E8%8D%89%E5%AF%BA%20Japan" rel="noopener noreferrer" target="_blank">淺草寺 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%20Japan" rel="noopener noreferrer" target="_blank">明治神宮 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Laforet%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">Laforet 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Cat%20Street%20Japan" rel="noopener noreferrer" target="_blank">Cat Street ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%A8%E5%8F%83%E9%81%93%20Japan" rel="noopener noreferrer" target="_blank">表參道 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">淺草炸肉餅（點心）</span><span class="chip">牛かつもと村 淺草</span><span class="chip">AFURI 原宿</span><span class="chip">原宿餃子樓</span></div></div></details><details class="day" data-kind="city" id="d09"><summary><span class="dateblock"><b>09</b><small>JAN・六</small></span><div class="daytitle"><span class="tag city">DAY 06 · 新宿百人町</span><h3>下北澤 × 新宿</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-20+Higashiueno%2C+Taito+City%2C+Tokyo+110-0015%2C+Japan&amp;destination=1+Chome-12-25+Hyakunincho%2C+Shinjuku%2C+Tokyo+169-0073%2C+Japan&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">上野住宿 → 新宿住宿 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-12-25+Hyakunincho%2C+Shinjuku%2C+Tokyo+169-0073%2C+Japan&amp;destination=Shimokitazawa+Station+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">新宿住宿 → 下北澤 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Shimokitazawa+Station+Tokyo&amp;destination=Shinjuku+Station+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">下北澤 → 新宿 ↗</a></div><div class="timeline"><div class="event"><time>08:30–10:00</time><div><b>整理、上野退房</b><span>確認實際退房時間。</span></div></div><div class="event"><time>10:00–11:15</time><div><b>移動至第二間住宿</b><span>JR山手線內回（池袋方向）→新大久保；先寄放行李。</span></div></div><div class="event"><time>11:15–12:00</time><div><b>前往下北澤</b><span>新宿轉小田急線；若可提前到湯咖哩店更佳。</span></div></div><div class="event"><time>12:00–13:00</time><div><b>SAMURAI湯咖哩</b><span>不接受預約；連休可能排隊。</span></div></div><div class="event"><time>13:00–15:30</time><div><b>古著店巡禮</b><span>NEW YORK JOE、Flamingo、JAM、2nd STREET、CHICAGO。</span></div></div><div class="event"><time>15:30–17:30</time><div><b>咖啡、BONUS TRACK</b><span>獨立小店與散步。</span></div></div><div class="event"><time>18:00–21:30</time><div><b>新宿晚餐、夜景</b><span>風雲兒候位；歌舞伎町、哥吉拉頭、思出橫丁、LUMINE EST。</span></div></div><div class="event"><time>21:30</time><div><b>入住百人町住宿</b><span>依住宿入住政策調整時間。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%8B%E5%8C%97%E6%BE%A4%E7%AB%99%20Japan" rel="noopener noreferrer" target="_blank">下北澤站 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=NEW%20YORK%20JOE%20EXCHANGE%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">NEW YORK JOE EXCHANGE 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=BONUS%20TRACK%20Japan" rel="noopener noreferrer" target="_blank">BONUS TRACK ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%AE%BF%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20Japan" rel="noopener noreferrer" target="_blank">新宿歌舞伎町 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%80%9D%E5%87%BA%E6%A9%AB%E4%B8%81%20Japan" rel="noopener noreferrer" target="_blank">思出橫丁 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">Rojiura Curry SAMURAI 下北澤</span><span class="chip">風雲兒 新宿本店</span></div></div></details><details class="day" data-kind="city" id="d10"><summary><span class="dateblock"><b>10</b><small>JAN・日</small></span><div class="daytitle"><span class="tag city">DAY 07 · 新宿百人町</span><h3>澀谷潮流日</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-12-25+Hyakunincho%2C+Shinjuku%2C+Tokyo+169-0073%2C+Japan&amp;destination=Shibuya+PARCO+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">住宿 → 澀谷PARCO ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Shibuya+PARCO+Tokyo&amp;destination=SHIBUYA+SKY+Tokyo&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">PARCO → SKY ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=SHIBUYA+SKY+Tokyo&amp;destination=%E9%9F%93%E3%81%AE%E5%8F%B0%E6%89%80+%E5%88%A5%E9%82%B8+%E6%B8%8B%E8%B0%B7&amp;travelmode=walking" rel="noopener noreferrer" target="_blank">SKY → 和牛晚餐 ↗</a></div><div class="timeline"><div class="event"><time>09:30–10:45</time><div><b>早餐、前往澀谷</b><span>新大久保→JR山手線內回（新宿方向）→澀谷。</span></div></div><div class="event"><time>10:45–11:15</time><div><b>八公、十字路口</b><span>拍照。</span></div></div><div class="event"><time>11:15–13:00</time><div><b>SHIBUYA PARCO</b><span>服飾、Nintendo TOKYO、Pokémon Center。</span></div></div><div class="event"><time>13:00–14:00</time><div><b>午餐</b><span>魚べい；若隊伍太長改其他餐廳。</span></div></div><div class="event"><time>14:00–15:20</time><div><b>MIYASHITA PARK</b><span>商場與屋頂公園。</span></div></div><div class="event"><time>15:20–17:30</time><div><b>SHIBUYA SKY</b><span>建議15:20–15:40入場，約16:45–16:50日落；票量未確認。</span></div></div><div class="event"><time>17:30–19:00</time><div><b>SHIBUYA 109、中心街</b><span>購物或前往晚餐。</span></div></div><div class="event"><time>19:00–20:30</time><div><b>畢業旅行晚餐</b><span>韓の台所別邸，高級和牛主選；¥8,778、¥11,000、¥13,200套餐可比較。19:00四人尚未預約。</span></div></div><div class="event"><time>20:30–22:00</time><div><b>夜景、MEGA唐吉訶德</b><span>返回新大久保。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BE%80%E8%B0%B7%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3%20Japan" rel="noopener noreferrer" target="_blank">澀谷十字路口 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA%20PARCO%20Japan" rel="noopener noreferrer" target="_blank">SHIBUYA PARCO ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MIYASHITA%20PARK%20Japan" rel="noopener noreferrer" target="_blank">MIYASHITA PARK ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA%20SKY%20Japan" rel="noopener noreferrer" target="_blank">SHIBUYA SKY ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA%20109%20Japan" rel="noopener noreferrer" target="_blank">SHIBUYA 109 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">魚べい 澀谷道玄坂</span><span class="chip">韓の台所 別邸</span></div></div></details><details class="day" data-kind="arrival" id="d11"><summary><span class="dateblock"><b>11</b><small>JAN・一</small></span><div class="daytitle"><span class="tag arrival">DAY 08 · 離境</span><h3>返回台灣</h3></div></summary><div class="daybody"><div class="routechips"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=1+Chome-12-25+Hyakunincho%2C+Shinjuku%2C+Tokyo+169-0073%2C+Japan&amp;destination=Nippori+Station+Tokyo&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">住宿 → 日暮里 ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Nippori+Station+Tokyo&amp;destination=Narita+Airport+Terminal+1&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">日暮里 → 成田 ↗</a></div><div class="timeline"><div class="event"><time>08:30–10:00</time><div><b>整理、退房</b><span>確認可寄放行李至13:00。</span></div></div><div class="event"><time>10:00–12:30</time><div><b>最後購物、午餐</b><span>新大久保韓國街或新宿，不往遠處移動。</span></div></div><div class="event"><time>12:30–13:00</time><div><b>領取行李</b><span>核對護照、電子機票。</span></div></div><div class="event"><time>13:00</time><div><b>離開住宿</b><span>JR新大久保→池袋方向→日暮里，約13:40前到。</span></div></div><div class="event"><time>14:05–14:43</time><div><b>Skyliner 53號</b><span>日暮里→成田T1；另購單程票。</span></div></div><div class="event"><time>約15:00</time><div><b>抵達報到區</b><span>15:30前抵達機場目標。</span></div></div><div class="event"><time>19:45</time><div><b>TR875起飛</b><span>日本時間；航廈以航空公司為準。</span></div></div><div class="event"><time>約22:55</time><div><b>抵達桃園</b><span>台灣時間；抵達時刻以訂單為準。</span></div></div></div><div class="smallhead">景點／購物・點擊開啟地圖</div><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%E7%AB%99%20Japan" rel="noopener noreferrer" target="_blank">新大久保站 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%9A%AE%E9%87%8C%E7%AB%99%20Japan" rel="noopener noreferrer" target="_blank">日暮里站 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%88%90%E7%94%B0%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%80%E8%88%AA%E5%BB%88%20Japan" rel="noopener noreferrer" target="_blank">成田機場第一航廈 ↗</a></div><div class="smallhead">餐飲候選</div><div class="chips"><span class="chip">新大久保韓式料理</span><span class="chip">新宿簡單午餐</span></div></div></details></div></section><section class="section" id="transport"><div class="kicker">03 / Tickets &amp; airport</div><h2>機場交通與Klook取票</h2><p class="sub">先確認四人憑證條件，所有取票點與方式以實際購買方案為準。</p><div class="grid"><article class="card"><span class="tag">1/4 成田取票</span><h3>JR東京廣域周遊券</h3><p><b>有效日：1/5–1/7（三個連續日曆日）</b></p><ol><li>成田機場T1 B1F JR EAST Travel Service Center（若憑證指定其他兌換點則依憑證）。</li><li>出示Klook憑證／QR Code及四人護照正本，確認資格與起用日。</li><li>領取周遊券後辦理三天來回六段的普通車指定席；四人共24個座位行程，盡量選相鄰座位。若憑證允許先劃位，可優先處理。</li><li>持實體券及指定席券乘車，隨身帶護照。市區JR於有效期內也可搭；Metro／Skyliner不適用。</li></ol><p><a href="https://www.klook.com/zh-TW/activity/49927-jr-east-tokyo-tokyowidepass/" rel="noopener noreferrer" target="_blank">Klook商品 ↗</a> · <a href="https://www.jreast.co.jp/multi/en/pass/tokyowidepass.html" rel="noopener noreferrer" target="_blank">JR東日本官方 ↗</a> · <a href="https://www.klook.com/blog/jr-tokyo-pass/" rel="noopener noreferrer" target="_blank">兌換攻略 ↗</a></p></article><article class="card"><span class="tag">1/4 成田 → 上野</span><h3>Skyliner單程票</h3><ol><li>成田機場T1 B1F京成櫃檯，或依憑證使用可掃QR Code的自動售票機。</li><li>出示Klook憑證，選擇實際班次與四人座位。</li><li>完整單程票含基本運賃及特急費時，不需額外刷Suica；依出票方式過閘。</li></ol><div class="tbl"><table><thead><tr><th>車次</th><th>成田T1</th><th>京成上野</th></tr></thead><tbody><tr><td>124</td><td>12:19</td><td>13:09</td></tr><tr class="pick"><td>26</td><td>12:38</td><td>13:23</td></tr><tr><td>28</td><td>12:59</td><td>13:43</td></tr><tr><td>130</td><td>13:18</td><td>14:09</td></tr><tr><td>32</td><td>13:38</td><td>14:23</td></tr></tbody></table></div><p><a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php" rel="noopener noreferrer" target="_blank">最新版時刻表 ↗</a> · <a href="https://www.klook.com/zh-TW/activity/1410-skyliner-tokyo/" rel="noopener noreferrer" target="_blank">Klook車票 ↗</a> · <a href="https://www.klook.com/zh-TW/blog/skyliner/" rel="noopener noreferrer" target="_blank">取票教學 ↗</a></p></article></div><article class="card" style="margin-top:14px"><span class="tag">1/11 新宿 → 成田</span><h3>日暮里轉乘Skyliner</h3><div class="trainline"><div><strong>13:00</strong><small>住宿出門</small></div><div class="rail"><span>JR＋京成</span></div><div><strong>14:43</strong><small>成田T1車站</small></div></div><p>新大久保搭JR山手線外回（池袋、田端方向）→日暮里，約13:40前抵達；轉京成Skyliner。建議14:05搭53號，約15:00到報到區。回程須另買4張Skyliner票，JR Pass已到期。</p><div class="tbl"><table><thead><tr><th>車次</th><th>日暮里出發</th><th>成田T1抵達</th><th>備註</th></tr></thead><tbody><tr><td>151</td><td>13:40</td><td>14:23</td><td>較早備案</td></tr><tr class="pick"><td>53</td><td>14:05</td><td>14:43</td><td>推薦</td></tr><tr><td>55</td><td>14:25</td><td>15:03</td><td>次選</td></tr><tr><td>157</td><td>14:40</td><td>15:23</td><td>不建議，報到區可能超過15:30</td></tr></tbody></table></div><p><a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php" rel="noopener noreferrer" target="_blank">官方時刻表 ↗</a> · <a href="https://www.klook.com/zh-TW/activity/1410-skyliner-tokyo/" rel="noopener noreferrer" target="_blank">購買回程票 ↗</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=1%20Chome-12-25%20Hyakuninch%C5%8D%2C%20Shinjuku-ku%2C%20Tokyo%20169-0073&amp;destination=Narita%20Airport%20Terminal%201&amp;travelmode=transit" rel="noopener noreferrer" target="_blank">交通導航 ↗</a></p><p class="muted">1/11國定假日；以官方假日時刻表及當日實際班次為準。確認酷航實際航廈。去回程班次已依新版京成時刻表修正。</p></article></section><section class="section" id="coach"><div class="kicker">LESSONS / 確認後再鎖定車次</div><h2>教練與集合時間</h2><article class="card"><div class="notice"><b>1/5 10:00–16:00 GALA教練課；08:00 JapSnow試裝。</b> 1/6、1/7自由滑雪。待確認：山上或山下集合、是否含接送、雪具是否可寄放過夜及每天歸還要求。</div><div class="coachgrid"><label>1/5 集合（日本時間）<input id="coach5" type="time" value="10:00"/></label><label>1/6 集合（日本時間）（自由滑雪，無教練）<input id="coach6" type="time"/></label><label>1/7 集合（日本時間）（自由滑雪，無教練）<input id="coach7" type="time"/></label><label class="wide">集合地點／教練要求（含課程結束時間）<input id="coachPlace" placeholder="例如：GALA租借櫃檯旁、已穿好雪具、15:00下課" type="text" value="GALA雪場（山上／山下待確認）；1/5 16:00下課"/></label></div><p aria-live="polite" class="muted" id="coachStatus">欄位僅供紀錄，未自動改動列車時刻。</p><div class="routechips"><a href="https://www.google.com/maps/search/?api=1&amp;query=GALA+Yuzawa+Ski+Resort+Japan" rel="noopener noreferrer" target="_blank">GALA雪場 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Echigo+Yuzawa+Station+Japan" rel="noopener noreferrer" target="_blank">越後湯澤站 ↗</a><a href="https://maps.app.goo.gl/my1unqpufczTqFkx6" rel="noopener" target="_blank">JapSnow雪具店 ↗</a><a href="https://js-skischool.com/pages/yuzawa-ski-school" rel="noopener" target="_blank">課程與接送說明 ↗</a></div></article></section><section class="section" id="ski"><div class="kicker">04 / Snow days</div><h2>滑雪三天：新幹線與接駁</h2><p class="sub">1/5、1/6、1/7使用JR Pass。指定席與季節列車實際運行日仍應在劃位時確認。</p><div class="transport-grid"><article class="card"><span class="tag ski">早上 A｜1/6、1/7 有GALA寄放時</span><h3>Tanigawa 73</h3><div class="trainline"><div><strong>06:50</strong><small>上野</small></div><div class="rail"><span>直達</span></div><div><strong>07:55</strong><small>GALA</small></div></div><p>06:10–06:15出門。1/5必須07:50在越後湯澤下車；1/6、1/7僅在雪具可於GALA領取時搭至07:55。</p><a href="https://timetables.jreast.co.jp/en/2701/train/025/025861.html" rel="noopener noreferrer" target="_blank">JR官方時刻 ↗</a></article><article class="card"><span class="tag ski">早上 B｜非第一天備案</span><h3>Toki 303＋接駁</h3><div class="trainline"><div><strong>07:10</strong><small>上野</small></div><div class="rail"><span>新幹線</span></div><div><strong>08:10</strong><small>越後湯澤</small></div></div><p>07:10出發無法趕上1/5 08:00試裝。後兩日可於08:10到越後湯澤，領裝後搭巴士；若不需領裝，可直接搭06:50 Tanigawa 73。</p><a href="https://timetables.jreast.co.jp/en/2701/train/075/075731.html" rel="noopener noreferrer" target="_blank">JR官方時刻 ↗</a> · <a href="https://gala.co.jp/winter/access/" rel="noopener noreferrer" target="_blank">接駁資訊 ↗</a></article></div><article class="card" style="margin-top:14px"><h3>第一天早上／下午專用</h3><p>06:50上野→07:50越後湯澤→08:00 JapSnow。東口橘線08:50→08:56 GALA；備案09:20→09:26。若山上集合或試裝較久，優先確認店家接送。</p><p><b>16:00下課：</b>預留時間下山，17:05藍線→17:10東口；17:35→17:40備案。18:00前處理雪具，18:12 Toki 334→19:30上野。若寄放在GALA且不必回店，可另確認較晚直達車。</p><a href="https://www.naspa.co.jp/ski/news/media-download/5380/b98c18f04f11c0e8/" rel="noopener" target="_blank">四雪場共通巴士PDF ↗</a></article><article class="card" style="margin-top:14px"><h3>回程方案切換</h3><p class="muted">以下為自由滑雪日的回程選項；第一天使用18:12保守方案。若須至JapSnow，必須額外預留步行、處理裝備時間。</p><div class="btnrow" id="skiButtons"><button class="active" data-option="bus" onclick="skiPlan('bus')">巴士＋17:16（原案）</button><button data-option="direct" onclick="skiPlan('direct')">GALA直達17:04</button><button data-option="late" onclick="skiPlan('late')">巴士＋17:41</button><button data-option="relax" onclick="skiPlan('relax')">巴士＋18:12</button></div><div id="skiResult"></div><noscript>第一天預計16:00下課、17:05巴士→17:10東口、18:12 Toki 334→19:30上野。自由滑雪日可選其他班次。</noscript><div class="info">直達回程 Tanigawa 86：GALA 17:04 → 上野18:14，節省接駁時間；四人指定席及當天運行仍須確認。<a href="https://timetables.jreast.co.jp/en/2701/train/040/044931.html" rel="noopener noreferrer" target="_blank">官方時刻 ↗</a> 僅限無須返回JapSnow店時。</div><div class="tbl"><table><thead><tr><th>新幹線</th><th>出發</th><th>上野</th></tr></thead><tbody><tr><td><a href="https://timetables.jreast.co.jp/en/2701/train/040/044931.html" rel="noopener noreferrer" target="_blank">Tanigawa 86 ↗</a></td><td>GALA 17:04</td><td>18:14</td></tr><tr class="pick"><td><a href="https://timetables.jreast.co.jp/en/2701/train/075/075751.html" rel="noopener noreferrer" target="_blank">Toki 330 ↗</a></td><td>越後湯澤 17:16</td><td>18:34</td></tr><tr><td><a href="https://timetables.jreast.co.jp/en/2701/train/095/098001.html" rel="noopener noreferrer" target="_blank">Toki 332 ↗</a></td><td>越後湯澤 17:41</td><td>18:54</td></tr><tr><td><a href="https://timetables.jreast.co.jp/en/2701/train/010/010571.html" rel="noopener noreferrer" target="_blank">Toki 334 ↗</a></td><td>越後湯澤 18:12</td><td>19:30</td></tr></tbody></table></div></article><div class="grid" style="margin-top:14px"><article class="card"><h3>接駁巴士（GALA → 越後湯澤）</h3><div class="tbl"><table><thead><tr><th>GALA出發</th><th>越後湯澤抵達</th><th>路線</th></tr></thead><tbody><tr><td>15:40</td><td>15:50 東口</td><td>單獨接駁</td></tr><tr><td>16:05</td><td>16:10 東口</td><td>藍線</td></tr><tr><td>16:24</td><td>16:27 西口</td><td>橘線</td></tr><tr><td>16:35</td><td>16:40 東口</td><td>藍線</td></tr><tr><td>16:54</td><td>16:57 西口</td><td>橘線</td></tr><tr><td>17:05</td><td>17:10 東口</td><td>藍線</td></tr><tr><td>17:24</td><td>17:27 西口</td><td>橘線</td></tr><tr><td>17:35</td><td>17:40 東口</td><td>藍線</td></tr><tr><td>17:54</td><td>17:57 西口</td><td>橘線</td></tr></tbody></table></div><p class="muted">共通巴士依2026–27 NASPA官方PDF文字表重新核對；截圖未能載入。GALA單獨巴士PDF已核對。雪況可能影響時刻，請看當日公告。</p><a href="https://gala.co.jp/winter/access/" rel="noopener noreferrer" target="_blank">官方交通頁 ↗</a> · <a href="https://gala.co.jp/winter/wp-content/themes/gala_winter/img/access/2027shuttlebus.pdf" rel="noopener noreferrer" target="_blank">官方巴士PDF ↗</a></article><article class="card"><h3>2026–27雪季接駁費用</h3><p>冬季共通巴士單趟¥100；網購一日券¥100，若當天搭多次更方便。4人×3天＝¥1,200（每人每日一張，實際依使用天數）。交通IC卡不適用，準備信用卡感應或依官方指定支付方式。</p><p><a href="https://4shuttle.quicktrip.jp/buy" rel="noopener noreferrer" target="_blank">購買一日券 ↗</a> · <a href="https://gala.co.jp/winter/access/" rel="noopener noreferrer" target="_blank">付款規則 ↗</a></p><div class="notice">15:15建議結束滑雪，預留30–60分鐘下山及退還裝備。較晚方案仍不得超過最後纜車／雪道關閉時間；不要為趕火車冒險。</div><p><a href="https://gala.co.jp/winter/hours-pricing/" rel="noopener noreferrer" target="_blank">雪場營業時間與雪票 ↗</a> · <a href="https://gala.co.jp/winter/livecamera/" rel="noopener noreferrer" target="_blank">雪況 ↗</a> · <a href="https://traininfo.jreast.co.jp/" rel="noopener noreferrer" target="_blank">JR運行資訊 ↗</a></p></article></div></section><section class="section" id="lift-tickets"><div class="kicker">LIFT PASSES / 2026–27</div><h2>GALA雪票・三天購票</h2><p class="sub">四名成人；官網2026/12/27公布價。滑雪全日券已含Gondola上下山與營運中的滑雪吊椅，不必另外購買觀光券。JR Pass及JapSnow公開課程均不含雪票。</p><article class="card"><h3>推薦：1/5一日券＋1/6–7二日券</h3><div class="tbl"><table><thead><tr><th>票種</th><th>官網網購</th><th>窗口</th></tr></thead><tbody><tr><td>全日券</td><td>¥7,000</td><td>¥8,000</td></tr><tr><td>二日券</td><td>¥12,500</td><td>¥15,000</td></tr><tr><td>四小時券</td><td>¥6,000</td><td>¥7,500</td></tr><tr><td>觀光來回券（不適用滑雪）</td><td>¥5,500</td><td>¥6,500</td></tr></tbody></table></div><p><b>每人¥19,500；四人¥78,000。</b> 比三張網購單日券每人省¥1,500，四人省¥6,000。約NT$4,095／人（假設¥1=NT$0.21）。如1/5課程雪票另有安排，只需買後兩日二日券。</p><div class="routechips"><a href="https://gala.co.jp/winter/tickets/?wovn=zh-CHT" rel="noopener" target="_blank">官方購票／Webket ↗</a><a href="https://gala.co.jp/winter/hours-pricing/?wovn=en" rel="noopener" target="_blank">官方票價 ↗</a><a href="https://tw.wamazing.com/snow/resorts/gala/items" rel="noopener" target="_blank">WAmazing比價 ↗</a></div><p>選4張成人1/5全日券、4張1/6起二日券（確認連日有效及退改規則）。保存確認信QR碼，到滑雪中心Cowabunga自動售票機換IC雪票；二日券請保留到第二天結束。官網稱最晚使用前15分鐘購買，建議確認雪況及教練票務後提前操作。</p><div class="notice">12/27官方公告已開放部分雪道，但積雪仍不足。南區本季休止。購票前確認天氣、營運雪道及取消規則；目前未核實Webket付款頁庫存、退改細則及教練本人雪票由誰支付。</div><a href="https://gala.co.jp/winter/information/today/" rel="noopener" target="_blank">每日營業公告 ↗</a> · <a href="https://gala.co.jp/winter/livecamera/" rel="noopener" target="_blank">即時雪況 ↗</a></article></section><section class="section" id="food"><div class="kicker">05 / Food &amp; reservations</div><h2>四人餐廳與預約入口</h2><p class="sub">日常NT$300–500／人（約¥1,400–2,400，採示意匯率¥1≈NT$0.21，非即時匯率），彈性NT$500–800；兩次聚餐獨立編列。四人訂位未確認。</p><article class="card foodplan"><h3>每日餐飲主選</h3><div class="tbl"><table><thead><tr><th>日期</th><th>推薦</th><th>區域／預算</th></tr></thead><tbody><tr><td>1/4</td><td>山家豬排／麵屋武藏</td><td>上野<span class="tier">日常</span></td></tr><tr><td>1/5</td><td>麵屋武藏／山家豬排</td><td>上野<span class="tier">日常</span></td></tr><tr><td>1/6</td><td>鬼金棒（提早吃）／炸牛排</td><td>神田／秋葉原<span class="tier">日常或彈性</span></td></tr><tr><td>1/7</td><td>牛勢／天龍</td><td>上野<span class="tier">燒肉聚餐</span></td></tr><tr><td>1/8</td><td>淺草小吃＋定食／原宿餃子樓</td><td>淺草／原宿<span class="tier">日常</span></td></tr><tr><td>1/9</td><td>SAMURAI湯咖哩／風雲兒</td><td>下北澤／新宿<span class="tier">日常或彈性</span></td></tr><tr><td>1/10</td><td>魚べい／韓の台所別邸</td><td>澀谷<span class="tier">午餐日常、晚餐高級和牛</span></td></tr><tr><td>1/11</td><td>新大久保韓式料理／定食</td><td>新大久保<span class="tier">日常</span></td></tr></tbody></table></div></article><div class="notice">1/7聚餐有滑雪延誤風險：牛勢公布取消費可能自用餐兩天前23:00起收取套餐全額；建議等雪具歸還與列車確定後再訂，或當天查詢空位。</div><div class="toolbar"><button class="action" onclick="filterFood('all')">全部</button><button class="action" onclick="filterFood('book')">可預約</button><button class="action" onclick="filterFood('walk')">候位／待確認</button></div><div class="grid"><article class="card restaurant" data-food="book"><span class="tag">可預約／未訂位</span><div class="muted">1/7 19:30 · 4人 · 燒肉</div><h3>牛勢 上野店</h3><b>¥4,378（約NT$920）／人</b><p>55品燒肉＋飲料吃喝到飽，2小時；官網列1/2起套餐。全桌須同套餐。取消規則嚴格，未確認四人座位。</p><div class="links"><a href="https://gyuse-ueno.owst.jp/courses/228075911" rel="noopener noreferrer" target="_blank">套餐及訂位 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0+%E7%89%9B%E5%8B%A2+%E4%B8%8A%E9%87%8E%E5%BA%97+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="book"><span class="tag">可預約／未訂位</span><div class="muted">1/7 19:30 · 4人 · 燒肉</div><h3>天龍 上野店</h3><b>¥4,400（約NT$924）／人</b><p>90分鐘98品吃喝到飽方案；以訂位頁當日價格、限制及取消政策為準。未確認四人座位。</p><div class="links"><a href="https://r.gnavi.co.jp/129m3vwd0000/" rel="noopener noreferrer" target="_blank">套餐及訂位 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E9%BE%8D+%E4%B8%8A%E9%87%8E%E5%BA%97+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="book"><span class="tag">可預約</span><div class="muted">1/7 19:30 · 4人 · 高價備選</div><h3>陽山道 上野本店</h3><b>¥8,000–10,000／人</b><p>若希望兩次高級和牛才考慮；預設改為牛勢或天龍，較符合預算。</p><div class="links"><a href="https://www.hotpepper.jp/strJ000127394/course_cnod41/" rel="noopener noreferrer" target="_blank">預約入口 ↗</a><a href="https://tabelog.com/tokyo/A1311/A131101/13016717/" rel="noopener noreferrer" target="_blank">其他資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%84%BC%E8%82%89%E9%99%BD%E5%B1%B1%E9%81%93%20%E4%B8%8A%E9%87%8E%E6%9C%AC%E5%BA%97%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="walk"><span class="tag">現場候位</span><div class="muted">1/9 12:00 · 4人 · 湯咖哩</div><h3>Rojiura Curry SAMURAI 下北澤</h3><b>¥1,500–2,500／人</b><p>官方不接受預約；假日11:00–21:00，現金、PayPay。建議11:30到場。</p><div class="links"><a href="https://www.samurai-curry.com/shop_shimokitazawa/" rel="noopener noreferrer" target="_blank">店家資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rojiura%20Curry%20SAMURAI%20%E4%B8%8B%E5%8C%97%E6%B2%A2%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="walk"><span class="tag">現場候位</span><div class="muted">1/9 18:30 · 4人 · 沾麵</div><h3>風雲兒 新宿本店</h3><b>¥1,200–2,000／人</b><p>官方不接受預約；四人可能分開吧台入座。</p><div class="links"><a href="https://fu-unji.com/" rel="noopener noreferrer" target="_blank">店家資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A2%A8%E9%9B%B2%E5%85%90%20%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="walk"><span class="tag">現場候位</span><div class="muted">1/10 13:00 · 4人 · 壽司</div><h3>魚べい 澀谷道玄坂店</h3><b>¥1,200–2,500／人</b><p>食べログ列一般預約不可；可查看官方App候位功能。</p><div class="links"><a href="https://tabelog.com/tokyo/A1303/A130301/13144109/" rel="noopener noreferrer" target="_blank">店家資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AD%9A%E3%81%B9%E3%81%84%20%E6%B8%8B%E8%B0%B7%E9%81%93%E7%8E%84%E5%9D%82%E5%BA%97%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="book"><span class="tag">可預約</span><div class="muted">1/10 19:00 · 4人 · 和牛燒肉</div><h3>韓の台所 別邸</h3><b>¥8,778–13,200／人</b><p>1/10 19:00四人主選。彩¥8,778（山形牛）、華¥11,000（含夏多布里昂）、極¥13,200（神戶牛與山形牛比較），官網均標示含飲放；另有¥9,350不含飲放的夏多布里昂套餐。</p><div class="links"><a href="https://tabelog.com/tokyo/A1303/A130301/13024474/" rel="noopener noreferrer" target="_blank">預約入口 ↗</a><a href="https://www.foodrimrestaurant.com/home" rel="noopener noreferrer" target="_blank">其他資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%9F%93%E3%81%AE%E5%8F%B0%E6%89%80%20%E5%88%A5%E9%82%B8%20%E6%B8%8B%E8%B0%B7%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://www.foodrimrestaurant.com/home/course" rel="noopener noreferrer" target="_blank">官方套餐 ↗</a><a href="https://reservation-customer.self.dinii.jp/en/shops/4fff8897-52ef-494c-bdfb-d42c4dabcc40/reserve" rel="noopener noreferrer" target="_blank">官方訂位 ↗</a></div></article><article class="card restaurant" data-food="walk"><span class="tag">分店規則待確認</span><div class="muted">1/4 或 1/5 · 4人 · 炸牛排</div><h3>牛かつもと村 上野</h3><b>¥2,000–3,500／人</b><p>官方有部分分店預約入口；先選實際上野分店再查。</p><div class="links"><a href="https://www.gyukatsu-motomura.com/store" rel="noopener noreferrer" target="_blank">店家資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%89%9B%E3%81%8B%E3%81%A4%E3%82%82%E3%81%A8%E6%9D%91%20%E4%B8%8A%E9%87%8E%E3%81%AE%E6%A3%AE%E3%81%95%E3%81%8F%E3%82%89%E3%83%86%E3%83%A9%E3%82%B9%E6%9C%AC%E5%BA%97%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article><article class="card restaurant" data-food="walk"><span class="tag">候位備案</span><div class="muted">1/8 晚餐 · 4人 · 柚子拉麵</div><h3>AFURI 原宿</h3><b>¥1,400–2,200／人</b><p>未核實指定分店是否接受預約。</p><div class="links"><a href="https://afuri.com/findus/" rel="noopener noreferrer" target="_blank">店家資訊 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=AFURI%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a></div></article></div><div class="notice">預約優先順序：1/10高級和牛（四人19:00）優先，1/7上野燒肉（四人19:30）其次。兩餐皆未預約；需確認套餐預算、飲食限制與取消費。</div><article class="card"><h3>日文訂位詢問範本（未送出）</h3><p id="jp">1月10日19時に4名で予約できますか？ テーブル席を希望しています。よろしくお願いします。</p><button class="action noprint" onclick="copyText(document.getElementById('jp').textContent,this)">複製日文</button><p class="muted">意思：請問1月10日晚上7點能預約4位嗎？希望安排桌席，謝謝。</p></article><article class="card" style="margin-top:14px"><h3>其他平價備案</h3><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B1%B1%E5%AE%B6%20%E4%B8%8A%E9%87%8E%20Japan" rel="noopener noreferrer" target="_blank">山家 上野 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BA%B5%E5%B1%8B%E6%AD%A6%E8%97%8F%20%E6%AD%A6%E9%AA%A8%E7%9B%B8%E5%82%B3%20Japan" rel="noopener noreferrer" target="_blank">麵屋武藏 武骨相傳 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%89%9B%E3%81%8B%E3%81%A4%E5%A3%B1%E5%BC%90%E5%8F%83%20%E7%A7%8B%E8%91%89%E5%8E%9F%20Japan" rel="noopener noreferrer" target="_blank">牛かつ壱弐參 秋葉原 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AC%BC%E9%87%91%E6%A3%92%20%E7%A5%9E%E7%94%B0%20Japan" rel="noopener noreferrer" target="_blank">鬼金棒 神田 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%E7%AF%9D%20%E6%9C%AC%E5%BA%97%20Japan" rel="noopener noreferrer" target="_blank">銀座篝 本店 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B7%BA%E8%8D%89%E7%82%B8%E8%82%89%E9%A4%85%20Japan" rel="noopener noreferrer" target="_blank">淺草炸肉餅 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8E%9F%E5%AE%BF%E9%A4%83%E5%AD%90%E6%A8%93%20Japan" rel="noopener noreferrer" target="_blank">原宿餃子樓 ↗</a></div><p class="muted">這些為上一版餐廳備案，本次未逐店核實分店營業時間、評分與訂位政策。</p></article></section><section class="section" id="shopping"><div class="kicker">06 / Shopping &amp; city walks</div><h2>購物分區導航</h2><p class="sub">原宿＝潮流、下北澤＝古著、澀谷＝綜合時尚。店舖位置及假日營業時間請在出發前確認。</p><article class="card"><h3>依你們的服飾風格，優先逛這些</h3><p class="muted">新增店家由官方店舖頁核對；個別新年營業時間仍須確認。</p><div class="shoplist"><div class="shopitem"><span class="tag">1/8・美式復古／City Boy</span><b>BEAMS PLUS 原宿</b><span class="muted">美式經典、軍裝、工裝、常青版型</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=BEAMS+PLUS+Harajuku+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://www.beams.co.jp/shop/bph/" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/8・街頭／新銳</span><b>FUTURE ARCHIVE</b><span class="muted">年輕世代街頭、復古與前衛混搭</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=BEAMS+Harajuku+Annex+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://www.beams.co.jp/shop/ha/" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/8・日系休閒</span><b>BEAMS 原宿</b><span class="muted">品牌旗艦、日常搭配；平日12:00開門</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=BEAMS+Harajuku+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://www.beams.co.jp/shop/h/" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/10・設計師</span><b>COMME des GARÇONS 澀谷PARCO</b><span class="muted">HOMME PLUS、SHIRT 等多條系列</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=COMME+des+GARCONS+Shibuya+PARCO+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://shibuya.parco.jp/shop/detail/?cd=029369" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/10・設計師／工裝</span><b>JUNYA WATANABE MAN／CDG HOMME</b><span class="muted">設計師版美式工裝、軍裝與聯名</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=JUNYA+WATANABE+MAN+Shibuya+PARCO+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://shibuya.parco.jp/shop/detail/?cd=025709" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/10・City Boy／美式</span><b>FREAK’S STORE 澀谷</b><span class="muted">日常休閒與美式選物，位於神南</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=FREAKS+STORE+Shibuya+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://www.daytona-park.com/store/shibuya/" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div><div class="shopitem"><span class="tag">1/10・設計師周邊</span><b>CDG 澀谷PARCO</b><span class="muted">品牌Logo、配件與限定商品</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=CDG+Shibuya+PARCO+Japan" rel="noopener noreferrer" target="_blank">地圖 ↗</a><a href="https://shibuya.parco.jp/shop/detail/?cd=031586" rel="noopener noreferrer" target="_blank">店舖資訊 ↗</a></div></div></div></article><div class="grid"><article class="card"><h3>上野／御徒町</h3><p class="muted">1/4、1/5晚間｜工裝、美式休閒、平價折扣</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA%20Japan" rel="noopener noreferrer" target="_blank">阿美橫町 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=ABC-MART%20%E4%B8%8A%E9%87%8E%20Japan" rel="noopener noreferrer" target="_blank">ABC-MART 上野 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=PARCO_ya%20%E4%B8%8A%E9%87%8E%20Japan" rel="noopener noreferrer" target="_blank">PARCO_ya 上野 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%9A%E6%85%B6%E5%B1%8B%20Japan" rel="noopener noreferrer" target="_blank">多慶屋 ↗</a></div></article><article class="card"><h3>原宿／表參道</h3><p class="muted">1/8｜日系選物、街頭潮牌、球鞋</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=BEAMS%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">BEAMS 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Laforet%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">Laforet 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=GR8%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">GR8 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=H%20BEAUTY%26YOUTH%20Japan" rel="noopener noreferrer" target="_blank">H BEAUTY&amp;YOUTH ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=atmos%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">atmos 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=BILLY%E2%80%99S%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">BILLY’S 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=St%C3%BCssy%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">Stüssy 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Supreme%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">Supreme 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=WEGO%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">WEGO 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=HARE%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">HARE 原宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=RAGEBLUE%20%E5%8E%9F%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">RAGEBLUE 原宿 ↗</a></div></article><article class="card"><h3>下北澤</h3><p class="muted">1/9｜古著、丹寧、工裝、獨立小店</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=NEW%20YORK%20JOE%20EXCHANGE%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">NEW YORK JOE EXCHANGE 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Flamingo%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">Flamingo 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%A4%E7%9D%80%E5%B1%8BJAM%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">古着屋JAM 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=2nd%20STREET%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">2nd STREET 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=CHICAGO%20%E4%B8%8B%E5%8C%97%E6%BE%A4%20Japan" rel="noopener noreferrer" target="_blank">CHICAGO 下北澤 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=BONUS%20TRACK%20Japan" rel="noopener noreferrer" target="_blank">BONUS TRACK ↗</a></div></article><article class="card"><h3>澀谷／新宿</h3><p class="muted">1/9、1/10｜大型商場、設計師、潮流文化</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA%20PARCO%20Japan" rel="noopener noreferrer" target="_blank">SHIBUYA PARCO ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MIYASHITA%20PARK%20Japan" rel="noopener noreferrer" target="_blank">MIYASHITA PARK ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHIBUYA%20109%20Japan" rel="noopener noreferrer" target="_blank">SHIBUYA 109 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MAGNET%20by%20SHIBUYA109%20Japan" rel="noopener noreferrer" target="_blank">MAGNET by SHIBUYA109 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=LUMINE%20EST%20%E6%96%B0%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">LUMINE EST 新宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=NEWoMan%20%E6%96%B0%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">NEWoMan 新宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BC%8A%E5%8B%A2%E4%B8%B9%20%E6%96%B0%E5%AE%BF%20Japan" rel="noopener noreferrer" target="_blank">伊勢丹 新宿 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MEGA%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%20%E6%BE%80%E8%B0%B7%20Japan" rel="noopener noreferrer" target="_blank">MEGA唐吉訶德 澀谷 ↗</a></div></article><article class="card"><h3>銀座</h3><p class="muted">1/7選配｜旗艦店、精品</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=UNIQLO%20%E9%8A%80%E5%BA%A7%20Japan" rel="noopener noreferrer" target="_blank">UNIQLO 銀座 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=MUJI%20%E9%8A%80%E5%BA%A7%20Japan" rel="noopener noreferrer" target="_blank">MUJI 銀座 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=GINZA%20SIX%20Japan" rel="noopener noreferrer" target="_blank">GINZA SIX ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E8%BB%8A%E7%AB%99%20%E4%B8%B8%E4%B9%8B%E5%85%A7%20Japan" rel="noopener noreferrer" target="_blank">東京車站 丸之內 ↗</a></div></article><article class="card"><h3>秋葉原</h3><p class="muted">1/6｜3C、模型與動漫</p><div class="chips"><a href="https://www.google.com/maps/search/?api=1&amp;query=Radio%E6%9C%83%E9%A4%A8%20%E7%A7%8B%E8%91%89%E5%8E%9F%20Japan" rel="noopener noreferrer" target="_blank">Radio會館 秋葉原 ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Yodobashi%20Akiba%20Japan" rel="noopener noreferrer" target="_blank">Yodobashi Akiba ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A7%8B%E8%91%89%E5%8E%9F%E9%9B%BB%E5%99%A8%E8%A1%97%20Japan" rel="noopener noreferrer" target="_blank">秋葉原電器街 ↗</a></div></article></div><div class="info">SHIBUYA SKY：建議1/10 15:20–15:40入場，冬日日落約16:45–16:50。票量未確認、屋頂可能受風雪影響。<a href="https://www.gotokyo.org/en/spot/1749/index.html" rel="noopener noreferrer" target="_blank">東京官方觀光資訊及售票入口 ↗</a></div></section><section class="section" id="check"><div class="kicker">07 / Preparation checklist</div><h2>出發前準備清單</h2><p class="sub">勾選紀錄儲存在目前瀏覽器（若支援本機儲存），不會在四人的裝置之間同步。</p><article class="card"><b id="checkCount">0 / 20</b><div class="progress"><div id="progressBar" style="width:0%"></div></div><div class="checkgroup"><h3>票券及交通</h3><label><input data-check="0" type="checkbox"/><span>四人護照正本及效期</span></label><label><input data-check="1" type="checkbox"/><span>核對兩班酷航航班、航廈及托運行李額度</span></label><label><input data-check="2" type="checkbox"/><span>下載Klook JR Pass憑證及QR Code，確認方案取票點</span></label><label><input data-check="3" type="checkbox"/><span>JR Pass起始日1/5（四人）</span></label><label><input data-check="4" type="checkbox"/><span>下載去程Skyliner電子憑證</span></label><label><input data-check="5" type="checkbox"/><span>購買回程Skyliner四張</span></label><label><input data-check="6" type="checkbox"/><span>1/4完成四人六段指定席（合計24個座位行程）</span></label><label><input data-check="7" type="checkbox"/><span>準備Suica、日圓現金及信用卡</span></label></div><div class="checkgroup"><h3>滑雪</h3><label><input data-check="8" type="checkbox"/><span>確認三日雪票、租借與教練集合時間</span></label><label><input data-check="9" type="checkbox"/><span>確認連租及雪具過夜寄放</span></label><label><input data-check="10" type="checkbox"/><span>防水手套、雪鏡、保暖衣物</span></label><label><input data-check="11" type="checkbox"/><span>確認旅遊保險承保滑雪</span></label><label><input data-check="12" type="checkbox"/><span>儲存接駁時刻表、查天候及纜車</span></label></div><div class="checkgroup"><h3>住宿及觀光</h3><label><input data-check="13" type="checkbox"/><span>確認1/4入住及1/9退房時間</span></label><label><input data-check="14" type="checkbox"/><span>確認1/9新宿住宿可否提前寄放行李</span></label><label><input data-check="15" type="checkbox"/><span>確認1/11退房後可否寄放行李</span></label><label><input data-check="16" type="checkbox"/><span>確認SHIBUYA SKY四張門票</span></label><label><input data-check="17" type="checkbox"/><span>確認燒肉預算及是否需要訂位</span></label><label><input data-check="18" type="checkbox"/><span>填寫Visit Japan Web</span></label><label><input data-check="19" type="checkbox"/><span>準備SIM卡/eSIM</span></label></div><div class="toolbar"><button class="action" onclick="copyChecklist(this)">複製清單</button><button class="action" onclick="resetChecklist()">重設勾選</button></div></article></section><section class="section" id="sources"><div class="kicker">08 / References</div><h2>資料來源與待確認事項</h2><p class="sub">交通及餐廳資訊於2026/12/27查詢；連結需網路，行程主體可離線使用。</p><article class="card"><ul class="sources"><li><a href="https://www.jreast.co.jp/multi/en/pass/tokyowidepass.html" rel="noopener noreferrer" target="_blank">JR東京廣域周遊券 ↗</a></li><li><a href="https://www.klook.com/zh-TW/activity/49927-jr-east-tokyo-tokyowidepass/" rel="noopener noreferrer" target="_blank">Klook JR Pass ↗</a></li><li><a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php" rel="noopener noreferrer" target="_blank">京成電鐵最新版時刻表 ↗</a></li><li><a href="https://www.klook.com/zh-TW/activity/1410-skyliner-tokyo/" rel="noopener noreferrer" target="_blank">Klook Skyliner ↗</a></li><li><a href="https://gala.co.jp/winter/access/" rel="noopener noreferrer" target="_blank">GALA官方交通及接駁 ↗</a></li><li><a href="https://gala.co.jp/winter/wp-content/themes/gala_winter/img/access/2027shuttlebus.pdf" rel="noopener noreferrer" target="_blank">GALA接駁時刻表PDF（此次未能完整重查） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/025/025861.html" rel="noopener noreferrer" target="_blank">Tanigawa 73（2027/1） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/040/044931.html" rel="noopener noreferrer" target="_blank">Tanigawa 86（2027/1） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/075/075731.html" rel="noopener noreferrer" target="_blank">Toki 303（2027/1） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/075/075751.html" rel="noopener noreferrer" target="_blank">Toki 330（2027/1） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/095/098001.html" rel="noopener noreferrer" target="_blank">Toki 332（2027/1） ↗</a></li><li><a href="https://timetables.jreast.co.jp/en/2701/train/010/010571.html" rel="noopener noreferrer" target="_blank">Toki 334（2027/1） ↗</a></li><li><a href="https://www.gotokyo.org/en/spot/1749/index.html" rel="noopener noreferrer" target="_blank">GO TOKYO／SHIBUYA SKY ↗</a></li><li><a href="https://www.hotpepper.jp/strJ000127394/course_cnod41/" rel="noopener noreferrer" target="_blank">陽山道只預約座位 ↗</a></li><li><a href="https://tabelog.com/tokyo/A1303/A130301/13024474/" rel="noopener noreferrer" target="_blank">韓の台所別邸訂位 ↗</a></li><li><a href="https://www.samurai-curry.com/shop_shimokitazawa/" rel="noopener noreferrer" target="_blank">SAMURAI下北澤官網 ↗</a></li><li><a href="https://fu-unji.com/" rel="noopener noreferrer" target="_blank">風雲兒官網 ↗</a></li><li><a href="https://tabelog.com/tokyo/A1303/A130301/13144109/" rel="noopener noreferrer" target="_blank">魚べい道玄坂店資訊 ↗</a></li><li><a href="https://www.gyukatsu-motomura.com/store" rel="noopener noreferrer" target="_blank">牛かつもと村店舖 ↗</a></li><li><a href="https://afuri.com/findus/" rel="noopener noreferrer" target="_blank">AFURI店舖 ↗</a></li><li><a href="https://gyuse-ueno.owst.jp/courses/228075911" rel="noopener noreferrer" target="_blank">牛勢套餐 ↗</a></li><li><a href="https://www.hotpepper.jp/strJ001171179" rel="noopener noreferrer" target="_blank">牛勢取消政策 ↗</a></li><li><a href="https://r.gnavi.co.jp/129m3vwd0000/" rel="noopener noreferrer" target="_blank">天龍套餐 ↗</a></li><li><a href="https://www.foodrimrestaurant.com/home/course" rel="noopener noreferrer" target="_blank">韓の台所官方套餐 ↗</a></li><li><a href="https://www.beams.co.jp/shop/bph/" rel="noopener noreferrer" target="_blank">BEAMS PLUS ↗</a></li><li><a href="https://www.beams.co.jp/shop/ha/" rel="noopener noreferrer" target="_blank">FUTURE ARCHIVE ↗</a></li><li><a href="https://shibuya.parco.jp/shop/detail/?cd=029369" rel="noopener noreferrer" target="_blank">澀谷PARCO設計師品牌 ↗</a></li></ul><div class="notice">尚未確認：四人餐廳實際空位及取消費、Klook實際憑證兌換點、列車指定席及季節車運行、航班抵達時刻與航廈、住宿行李政策、已預約教練集合時間與地點／課程結束時間、雪具租借、SHIBUYA SKY票量及個別店家假日營業。接駁時刻沿用上一版，未重新核對。網站不代表任何新增訂位已完成。</div><p class="muted">網站為單一靜態HTML檔，不需伺服器或安裝套件。地圖、官方網站與訂位頁均在新分頁開啟。未使用外部圖檔或追蹤器。</p></article></section><footer class="foot">TOKYO / YUZAWA 2027 · 四人畢業旅行 · v3.0 實用導航版 · 2026/12/27｜日本UTC+9；台灣UTC+8。以實際訂單及官方公告為準。</footer></main><script>const plans={"bus": [["15:15", "結束滑雪"], ["15:30", "下山、整理"], ["16:35–16:40", "藍線→越後湯澤東口"], ["17:16–18:34", "Toki 330；僅不需回店或已處理完裝備時"], ["19:00後", "晚餐"]], "direct": [["15:15", "結束滑雪"], ["15:30–16:30", "下山、換裝、GALA寄放雪具（已確認才適用）"], ["17:04–18:14", "Tanigawa 86直達上野"]], "late": [["15:15", "結束滑雪、下山"], ["16:35–16:40", "藍線→東口"], ["16:45–17:20", "JapSnow處理裝備、回車站"], ["17:41–18:54", "Toki 332→上野"]], "relax": [["16:00", "第一天課程預計結束；依最後纜車時間下山"], ["17:05–17:10", "藍線→東口（備案17:35→17:40）"], ["17:15–17:50", "JapSnow處理裝備，18:00關門"], ["18:12–19:30", "Toki 334→上野"], ["20:00後", "晚餐"]]};function skiPlan(k){document.querySelectorAll('#skiButtons button').forEach(b=>b.classList.toggle('active',b.dataset.option===k));document.getElementById('skiResult').innerHTML='<div class="timeline">'+plans[k].map(e=>'<div class="event"><time>'+e[0]+'</time><div><b>'+e[1]+'</b></div></div>').join('')+'</div>';}skiPlan('relax');function openDay(d){filterDays('all');document.getElementById('d'+d).open=true}function toggleDays(v){document.querySelectorAll('.day').forEach(e=>e.open=v)}function filterDays(k){document.querySelectorAll('.day').forEach(e=>e.classList.toggle('hide',k!=='all'&&e.dataset.kind!==k));}function filterFood(k){document.querySelectorAll('[data-food]').forEach(e=>e.classList.toggle('hide',k!=='all'&&e.dataset.food!==k));}const boxes=[...document.querySelectorAll('[data-check]')],key='tokyo-grad-2027-v1';let stored={};try{stored=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}boxes.forEach(b=>{b.checked=!!stored[b.dataset.check];b.addEventListener('change',update)});function update(){let n=boxes.filter(b=>b.checked).length;document.getElementById('checkCount').textContent=n+' / '+boxes.length+' 已完成';document.getElementById('progressBar').style.width=100*n/boxes.length+'%';try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(boxes.map(b=>[b.dataset.check,b.checked]))))}catch(e){}}update();function resetChecklist(){if(confirm('確定清除所有勾選？')){boxes.forEach(b=>b.checked=false);update()}}async function copyText(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製'}catch(e){window.prompt('請手動複製',t)}}function copyChecklist(b){copyText(boxes.map(x=>(x.checked?'☑ ':'☐ ')+x.nextElementSibling.textContent).join('\n'),b)}function printAll(){filterDays('all');filterFood('all');toggleDays(true);window.print()}window.addEventListener('beforeprint',()=>{filterDays('all');filterFood('all');toggleDays(true)});</script><nav aria-label="手機快捷導航" class="bottomnav noprint"><button onclick="jumpToday()">今日</button><a href="#days">行程</a><a href="#ski">交通</a><a href="#food">美食</a><a href="#shopping">購物</a></nav><script>function jumpToday(){const j=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=t=>j.find(x=>x.type===t).value;const d=g('day');if(g('year')==='2027'&&g('month')==='01'&&Number(d)>=4&&Number(d)<=11){openDay(d);document.getElementById('d'+d).scrollIntoView({behavior:'smooth'});}else{document.getElementById('todayStatus').textContent='目前不在旅行日期內，已開啟1/4行程。';openDay('04');document.getElementById('d04').scrollIntoView({behavior:'smooth'});}}const coachFields=['coach5','coach6','coach7','coachPlace'];function coachUpdate(){const values=Object.fromEntries(coachFields.map(k=>[k,document.getElementById(k).value]));try{localStorage.setItem('tokyo-coach-v2',JSON.stringify(values));}catch(e){}let missing=coachFields.filter(k=>!values[k]).length;document.getElementById('coachStatus').textContent=missing?'尚有 '+missing+' 項未填；已填資料保留於本機（若瀏覽器支援）。車次不會自動更改。':'已填寫集合資訊；請人工確認交通及返程是否符合課程。';}let c={};try{c=JSON.parse(localStorage.getItem('tokyo-coach-v2')||'{}')}catch(e){}coachFields.forEach(k=>{const el=document.getElementById(k);el.value=c[k]||'';el.addEventListener('input',coachUpdate)});coachUpdate();</script></body></html>
+.days button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+a span[aria-hidden] {
+  flex: none;
+}
+main:focus {
+  outline: none;
+}
+#main .live {
+  min-height: 120px;
+  padding: 18px 22px;
+}
+#main .live h1 {
+  font-size: 27px;
+  margin: 0;
+}
+#main .live p {
+  display: none;
+}
+#main .live .ribbon {
+  position: static;
+  width: max-content;
+  margin-top: 8px;
+  padding: 3px 9px;
+}
+.live > svg {
+  width: auto;
+  height: 100%;
+  max-width: 74%;
+}
+@media (max-width: 699px) {
+  #main .live .ey {
+    display: none;
+  }
+  #main .live {
+    min-height: 92px;
+    padding: 12px 15px;
+  }
+  #main .live h1 {
+    font-size: 21px;
+  }
+  .days {
+    gap: 5px;
+  }
+  .days button {
+    padding: 7px 1px;
+    gap: 1px;
+  }
+  .days b {
+    font-size: 18px;
+  }
+  .live + .stack .days,
+  .smallCal {
+    grid-template-columns: repeat(8, 1fr);
+    gap: 3px;
+  }
+  .live + .stack .days button,
+  .smallCal button {
+    font-size: 0;
+    padding: 7px 0;
+    line-height: 1.35;
+  }
+  .live + .stack .days span,
+  .smallCal span {
+    font-size: 11px;
+  }
+  .live + .stack .days b,
+  .smallCal b {
+    font-size: 16px;
+  }
+  .flow {
+    gap: 16px;
+  }
+  .panel.flow {
+    gap: 14px;
+  }
+  .hero:not(.live) {
+    min-height: clamp(236px, 63vw, 266px);
+  }
+  .event button,
+  .event a {
+    padding-inline: 8px;
+  }
+}
+@media (min-width: 430px) and (max-width: 699px) {
+  .hero:not(.live) > svg {
+    max-height: 190px;
+  }
+}
+@media (min-width: 700px) and (max-width: 1000px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+  .hero p {
+    font-size: 13px;
+  }
+  .hero > svg {
+    width: 70%;
+  }
+  .hero {
+    min-height: 227px;
+  }
+}
+</style></head>
+<body><nav id="side" aria-label="主要功能"></nav><header id="bar"></header><main id="main" tabindex="-1"></main><nav id="bottom" aria-label="手機導覽"></nav>
+<div id="completionNotice" role="status"></div><div id="toast" role="status"></div><dialog id="search" aria-label="全站搜尋"><div class="head"><h2>搜尋旅行手冊</h2><button class="round" data-act="close" aria-label="關閉">✕</button></div><input id="query" type="search" placeholder="車次、日期、地點、備註…" aria-label="搜尋關鍵字"><div id="results" class="list"></div></dialog>
+<div id="print"></div><noscript>請使用支援JavaScript的瀏覽器開啟。日本警察110，消防及救護119。</noscript>
+<script>
+'use strict';
+// v4 · Data. Dates are January 2027 in JST. IDs remain stable across exports.
+const URLS = {
+  10: 'https://traininfo.jreast.co.jp/train_info/shinkansen.aspx',
+  11: 'https://gala.co.jp/livecam/',
+  21: 'https://maps.app.goo.gl/my1unqpufczTqFkx6',
+  22: 'https://www.klook.com/zh-TW/activity/49927-jr-east-tokyo-tokyowidepass/',
+  23: 'https://www.jreast.co.jp/en/multi/pass/tokyowidepass.html',
+  25: 'https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php',
+  26: 'https://www.klook.com/zh-TW/activity/1410-skyliner-tokyo/',
+  28: 'https://js-skischool.com/pages/yuzawa-ski-school',
+  29: 'https://timetables.jreast.co.jp/en/2701/train/025/025861.html',
+  30: 'https://timetables.jreast.co.jp/en/2701/train/075/075731.html',
+  31: 'https://gala.co.jp/winter/access/',
+  32: 'https://www.naspa.co.jp/ski/news/media-download/5380/b98c18f04f11c0e8/',
+  33: 'https://timetables.jreast.co.jp/en/2701/train/040/044931.html',
+  34: 'https://timetables.jreast.co.jp/en/2701/train/075/075751.html',
+  35: 'https://timetables.jreast.co.jp/en/2701/train/095/098001.html',
+  36: 'https://timetables.jreast.co.jp/en/2701/train/010/010571.html',
+  37: 'https://gala.co.jp/winter/wp-content/themes/gala_winter/img/access/2027shuttlebus.pdf',
+  38: 'https://4shuttle.quicktrip.jp/buy',
+  40: 'https://gala.co.jp/winter/tickets/?wovn=zh-CHT',
+  41: 'https://gala.co.jp/winter/hours-pricing/?wovn=en',
+  42: 'https://tw.wamazing.com/snow/resorts/gala/items',
+  43: 'https://gala.co.jp/winter/information/today/',
+  44: 'https://gyuse-ueno.owst.jp/courses/228075911',
+  45: 'https://r.gnavi.co.jp/129m3vwd0000/',
+  46: 'https://www.hotpepper.jp/strJ000127394/course_cnod41/',
+  47: 'https://tabelog.com/tokyo/A1311/A131101/13016717/',
+  48: 'https://www.samurai-curry.com/shop_shimokitazawa/',
+  49: 'https://fu-unji.com/',
+  50: 'https://tabelog.com/tokyo/A1303/A130301/13144109/',
+  51: 'https://tabelog.com/tokyo/A1303/A130301/13024474/',
+  52: 'https://www.foodrimrestaurant.com/home',
+  53: 'https://www.foodrimrestaurant.com/home/course',
+  54: 'https://reservation-customer.self.dinii.jp/en/shops/4fff8897-52ef-494c-bdfb-d42c4dabcc40/reserve',
+  55: 'https://www.gyukatsu-motomura.com/store',
+  56: 'https://afuri.com/findus/',
+  57: 'https://www.beams.co.jp/shop/bph/',
+  58: 'https://www.beams.co.jp/shop/ha/',
+  59: 'https://www.beams.co.jp/shop/h/',
+  60: 'https://shibuya.parco.jp/shop/detail/?cd=029369',
+  61: 'https://shibuya.parco.jp/shop/detail/?cd=025709',
+  62: 'https://www.daytona-park.com/store/shibuya/',
+  63: 'https://shibuya.parco.jp/shop/detail/?cd=031586',
+  65: 'https://www.hotpepper.jp/strJ001171179',
+  66: 'https://www.narita-airport.jp/zh-tc/flight/airline-search/tgw/',
+  67: 'https://www.japan.travel/tw/plan/hotline/',
+  68: 'https://www.jma.go.jp/bosai/map.html?contents=forecast',
+  69: 'https://www.jreast.co.jp/en/multi/pass/tokyowidepass_terms.html',
+  70: 'https://www.jreast.co.jp/en/multi/customer_support/service_center.html',
+  71: 'https://www.jreast.co.jp/en/estation/stations/204.html',
+  72: 'https://shibuya-scramble-square.com/sky/ticket/',
+  73: 'https://gala.co.jp/winter/gelande/',
+  74: 'https://gala.co.jp/winter/wp-content/themes/gala_winter/img/access/shuttle_gala26-27.pdf',
+  75: 'https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html',
+  76: 'https://store.united-arrows.co.jp/brand/hby/stores/hay.html',
+  77: 'https://www.atmos-tokyo.com/shop/store/shoplist/26',
+  78: 'https://www.billys-tokyo.net/shop/pages/about.aspx',
+  79: 'https://jamtrading.jp/f/shop-list/shop-23',
+  80: 'https://shimokita1ban.com/new-york-joe-exchange/',
+  81: 'https://americaya.co.jp/about/',
+  82: 'https://www.uniqlo.com/tw/news/sp/topics/2025090302/',
+  83: 'https://www.beams.co.jp/shop/j/',
+  84: 'https://menya634.co.jp/storelist/ueno/?lang=zh1',
+  85: 'https://kikanbo.co.jp/pages/shop/',
+  86: 'https://tabelog.com/tokyo/A1311/A131101/13162760/',
+  87: 'https://www.meijijingu.or.jp/?pCode=Timing',
+  90: 'https://www.jreast.co.jp/estation/stations/857.html',
+  91: 'https://www.jreast.co.jp/estation/stations/1184.html',
+  92: 'https://timetables.jreast.co.jp/2701/train/000/001691.html',
+  93: 'https://timetables.jreast.co.jp/2701/train/000/001271.html',
+  94: 'https://timetables.jreast.co.jp/2701/train/015/019011.html',
+  95: 'https://www.japan.travel/tw/plan/japanese-language/',
+  96: 'https://timetables.jreast.co.jp/2701/timetable/tt0857/0857011.html',
+  97: 'https://timetables.jreast.co.jp/2701/timetable/tt0204/0204111.html',
+};
+
+const $ = (id) => document.getElementById(id),
+  esc = (x) =>
+    String(x ?? '').replace(
+      /[&<>"']/g,
+      (a) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[a],
+    ),
+  pad = (n) => String(n).padStart(2, '0'),
+  min = (t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5)),
+  hm = (n) => pad(Math.floor(n / 60)) + ':' + pad(n % 60),
+  plus = (t, n) => hm(min(t) + n),
+  yen = (n) => '¥' + n.toLocaleString('en-US'),
+  nt = (n) => 'NT$' + Math.round(n).toLocaleString('en-US'),
+  join = (a) => a.join(''),
+  uniq = (a) => [...new Set(a)],
+  days = [4, 5, 6, 7, 8, 9, 10, 11],
+  date = (d) => '1/' + d + '（' + '一二三四五六日一'[d - 4] + '）',
+  ski = (d) => d >= 5 && d <= 7;
+const J = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Asia/Tokyo',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+});
+function now() {
+  const a = Object.fromEntries(J.formatToParts(new Date()).map((o) => [o.type, +o.value])),
+    raw = 4 + (Date.UTC(a.year, a.month - 1, a.day) - Date.UTC(2027, 0, 4)) / 86400000;
+  return {
+    raw,
+    d: Math.max(4, Math.min(11, raw)),
+    t: hm(a.hour * 60 + a.minute),
+    md: a.month + '/' + a.day,
+    stamp: a.year + '/' + a.month + '/' + a.day,
+  };
+}
+const H = [
+    '1 Chome-20 Higashiueno, Taito City, Tokyo 110-0015',
+    '1 Chome-12-25 Hyakuninchō, Shinjuku-ku, Tōkyō-to 169-0073',
+  ],
+  HN = ['東上野', '新大久保・百人町'],
+  HJ = ['東京都台東区東上野1丁目20', '東京都新宿区百人町1丁目12-25'],
+  U = '上野駅 新幹線',
+  E = '越後湯沢駅 東口',
+  G = 'ガーラ湯沢駅',
+  N = '成田空港 第1ターミナル 南ウイング',
+  K = '京成上野駅',
+  OK = '新大久保駅',
+  NI = '日暮里駅 京成線',
+  JS = 'JapSnow 越後湯沢 雪具店 新潟県南魚沼郡湯沢町湯沢3-3-18';
+const info = {
+  4: [
+    '抵達東京',
+    '上野',
+    '成田入境、領取周遊券，再到阿美橫町吃晚餐。',
+    '03:50前到桃園機場（台灣時間），依住處回推。',
+    '完成六段劃位，先買好明天的早餐。東上野地址缺門牌尾號，先取得房東定位。',
+    2500,
+    4500,
+    '上野',
+  ],
+  5: [
+    '第一堂滑雪課',
+    '教練課',
+    '越後湯澤試裝，10:00在GALA集合，預計16:00下課。',
+    '06:00',
+    '07:50到站只剩10分鐘。先問教練上下課地點、末班下山及接送。',
+    3500,
+    5800,
+    '上野',
+  ],
+  6: [
+    '雪場自由練習',
+    '自由滑',
+    '上午練習煞車與轉彎，傍晚視體力去秋葉原。',
+    '06:00',
+    '確認雪具放在哪一站。晚歸先吃飯，放棄小店。',
+    3500,
+    5800,
+    '秋葉原',
+  ],
+  7: [
+    '最後一滑與燒肉',
+    '滑雪③',
+    '提早收板、完成歸還，回上野四人聚餐。',
+    '06:00',
+    '最後一天預設回店還裝。若列車有延誤，及早與餐廳聯絡。',
+    6500,
+    9000,
+    '銀座',
+  ],
+  8: [
+    '淺草與原宿散步',
+    '原宿',
+    '上午淺草寺，午後先進明治神宮，再往裏原宿和表參道。',
+    '08:30',
+    '冬季神宮關門早，午餐排隊太久就改外帶。',
+    3500,
+    6100,
+    '原宿',
+  ],
+  9: [
+    '下北澤古著巡禮',
+    '換宿',
+    '上野退房，寄妥行李後到下北澤，傍晚先入住再逛新宿。',
+    '10:00',
+    '連休首日，上午先找大櫃。中午傳訊房東約新大久保站見面，最早13:00後。',
+    3900,
+    6800,
+    '下北澤',
+  ],
+  10: [
+    '澀谷與和牛之夜',
+    '澀谷',
+    'PARCO設計師品牌、宮下公園、展望台與畢業聚餐。',
+    '09:45',
+    'SKY與19:00和牛都要分開確認。屋頂可能因天候關閉。',
+    11000,
+    17500,
+    '澀谷',
+  ],
+  11: [
+    '最後採買與返台',
+    '返台',
+    '只逛新大久保周邊，經日暮里前往成田T1。',
+    '10:00',
+    '成人之日用假日表，15:30前到機場。回程Skyliner另購。',
+    2000,
+    4000,
+    '新宿',
+  ],
+};
+// id → name / origin / destination / depart / arrive / platforms / source
+const trains = {
+  y: ['Tanigawa 73', U, E, '06:50', '07:50', '19 → 12', 29],
+  g: ['Tanigawa 73', U, G, '06:50', '07:55', '19 → 待確認', 29],
+  t: ['Toki 303', U, E, '07:10', '08:10', '19 → 12', 30],
+  r0: ['Tanigawa 86', G, U, '17:04', '18:14', '待確認 → 22', 33],
+  r1: ['Toki 330', E, U, '17:16', '18:34', '13 → 22', 34],
+  r2: ['Toki 332', E, U, '17:41', '18:54', '13 → 22', 35],
+  r3: ['Toki 334', E, U, '18:12', '19:30', '13 → 22', 36],
+};
+for (const [n, a, b] of [
+  [124, '12:19', '13:09'],
+  [26, '12:38', '13:23'],
+  [28, '12:59', '13:43'],
+  [130, '13:18', '14:09'],
+  [32, '13:38', '14:23'],
+  [151, '13:40', '14:24'],
+  [53, '14:05', '14:43'],
+  [55, '14:25', '15:03'],
+  [157, '14:40', '15:23'],
+]) {
+  const go = [124, 26, 28, 130, 32].includes(n);
+  trains['s' + n] = ['Skyliner ' + n, go ? N : NI, go ? K : N, a, b, '待確認', 25];
+}
+const busTimes = [
+  [
+    '08:20',
+    '08:50',
+    '09:20',
+    '09:50',
+    '10:20',
+    '10:50',
+    '12:50',
+    '14:20',
+    '15:50',
+    '16:20',
+    '16:50',
+    '17:20',
+  ],
+  [
+    '08:35',
+    '09:05',
+    '09:35',
+    '10:05',
+    '10:35',
+    '11:05',
+    '12:35',
+    '14:05',
+    '16:05',
+    '16:35',
+    '17:05',
+    '17:35',
+  ],
+  [
+    '08:54',
+    '09:24',
+    '09:54',
+    '10:24',
+    '10:54',
+    '11:24',
+    '13:24',
+    '14:54',
+    '16:24',
+    '16:54',
+    '17:24',
+    '17:54',
+  ],
+];
+const tasks = {
+  出發前優先: [
+    '向教練確認山上或山下集合、午餐與下山時間',
+    '確認JapSnow接送、寄放、歸還期限及費用',
+    '核對Klook兩張商品的取票點與操作限制',
+    '確認1/10和牛四人桌、套餐與取消費',
+    '核對東上野完整門牌與寄放、退房時間',
+  ],
+  證件與交通: [
+    '四人護照正本及效期',
+    '核對TR866、TR875航廈及托運額度',
+    '離線保存JR與去程Skyliner憑證',
+    '1/4領取周遊券，確認1/5起用',
+    '完成六趟指定席，每趟四人',
+    '另購回程Skyliner四張',
+    'Suica、現金、信用卡、網路及行動電源',
+    '填寫Visit Japan Web',
+  ],
+  雪場裝備: [
+    '查滑雪保險與救援範圍',
+    '雪票涵蓋日期、教練與租借項目',
+    '安全帽、雪鏡、防水手套、護具',
+    '排汗層、保暖中層、防水外套與雪褲',
+    '雪襪、替換衣物、防曬與暖暖包',
+    '存好接駁表，每早查天氣、JR與纜車',
+  ],
+  入住與觀光: [
+    '1/7確認上野燒肉取消條款',
+    '1/9中午傳訊房東，約定新大久保站見面時間',
+    '1/11確認退房後寄放或車站備案',
+    '確認SHIBUYA SKY四張票及天候條款',
+  ],
+};
+const todo = Object.values(tasks).flat();
+const types = [
+  '餐飲',
+  '機場交通',
+  'JR Pass',
+  '市區交通',
+  '雪票',
+  '雪具租借',
+  '教練',
+  '門票',
+  '購物',
+  '住宿',
+  '機票',
+  '其他',
+];
+const key = 'tokyo-2027-assistant-v4',
+  states = ['尚未決定', '預計預約', '已送出預約申請', '已確認預約', '不接受預約／現場候位'];
+function fresh() {
+  return {
+    v: 4,
+    dark: matchMedia('(prefers-color-scheme: dark)').matches,
+    gear: '?',
+    go6: 'auto',
+    go7: 'auto',
+    ret6: 'r2',
+    ret7: 'r2',
+    air4: 's26',
+    air11: 's53',
+    rate: 0.21,
+    limit: null,
+    group: false,
+    pass: 0,
+    checks: {},
+    done: {},
+    fav: {},
+    notes: {},
+    book: {},
+    ledger: [
+      [4, 2, 1],
+      [4, 1, 1],
+      [11, 1, 0],
+      [5, 4, 0],
+      [5, 5, 0],
+      [5, 6, 0],
+      [10, 7, 0],
+      [4, 9, 0],
+      [4, 10, 0],
+    ].map(([d, k, p], i) => ({
+      d,
+      k,
+      paid: !!p,
+      name: [
+        'JR東京廣域周遊券',
+        '去程Skyliner',
+        '回程Skyliner',
+        '三日雪票',
+        '三日租借',
+        '教練課',
+        'SHIBUYA SKY',
+        '兩處住宿',
+        '來回機票',
+      ][i],
+      n: null,
+      unit: 'JPY',
+      all: false,
+      id: 'base' + i,
+    })),
+  };
+}
+const allowed = {
+  gear: ['?', 'A', 'B'],
+  go6: ['auto', 't', 'y'],
+  go7: ['auto', 't', 'y'],
+  ret6: ['r0', 'r1', 'r2', 'r3'],
+  ret7: ['r1', 'r2', 'r3'],
+  air4: ['s124', 's26', 's28', 's130', 's32'],
+  air11: ['s151', 's53', 's55', 's157'],
+};
+function validate(o) {
+  const fail = () => {
+      throw Error('資料格式不符，請選v4匯出的JSON');
+    },
+    s = fresh(),
+    num = (x, max = 1e10) => Number.isFinite(x) && x >= 0 && x <= max;
+  if (!o || o.v !== 4) fail();
+  for (const k of Object.keys(allowed)) {
+    if (!allowed[k].includes(o[k])) fail();
+    s[k] = o[k];
+  }
+  if (
+    (o.gear !== 'A' && o.ret6 === 'r0') ||
+    !num(o.rate, 10) ||
+    o.rate <= 0 ||
+    (o.limit !== null && !num(o.limit)) ||
+    ![0, 1, 2, 3].includes(o.pass)
+  )
+    fail();
+  for (const k of ['group', 'dark', 'pass', 'rate', 'limit']) {
+    if (typeof s[k] === 'boolean' && typeof o[k] !== 'boolean') fail();
+    s[k] = o[k];
+  }
+  for (const k of ['checks', 'done', 'fav', 'notes', 'book']) {
+    if (!o[k] || typeof o[k] !== 'object' || Array.isArray(o[k])) fail();
+    for (const [id, v] of Object.entries(o[k])) {
+      if (!/^[a-zA-Z0-9-]{1,70}$/.test(id) || id in Object.prototype) fail();
+      if (
+        k === 'notes'
+          ? typeof v !== 'string' || v.length > 4000
+          : k === 'book'
+            ? ![0, 1, 2, 3, 4].includes(v)
+            : typeof v !== 'boolean'
+      )
+        fail();
+      s[k][id] = v;
+    }
+  }
+  if (!Array.isArray(o.ledger)) fail();
+  s.ledger = o.ledger.map(({ id, d, k, name, n, all, unit, paid }) => {
+    if (
+      typeof id !== 'string' ||
+      !/^[a-zA-Z0-9-]{1,55}$/.test(id) ||
+      !days.includes(d) ||
+      !Number.isInteger(k) ||
+      !types[k] ||
+      typeof name !== 'string' ||
+      name.length > 120 ||
+      (n !== null && !num(n)) ||
+      !['JPY', 'TWD'].includes(unit) ||
+      typeof paid !== 'boolean' ||
+      typeof all !== 'boolean'
+    )
+      fail();
+    return { id, d, k, name, n, all, unit, paid };
+  });
+  if (uniq(s.ledger.map((i) => i.id)).length !== s.ledger.length) fail();
+  return s;
+}
+let S = fresh(),
+  volatile = false,
+  bad = false;
+try {
+  const v = localStorage.getItem(key);
+  if (v)
+    try {
+      S = validate(JSON.parse(v));
+    } catch {
+      bad = true;
+    }
+} catch {
+  volatile = true;
+}
+function save() {
+  if (bad) return;
+  try {
+    localStorage.setItem(key, JSON.stringify(S));
+  } catch {
+    volatile = true;
+    warn();
+  }
+}
+let page = 'home',
+  D = now().d,
+  compact = false,
+  edit = '',
+  direction = 0,
+  filters = {},
+  qTimer;
+const iconPaths = {
+  home: 'M3 10 12 3 21 10V21H15V14H9V21H3Z',
+  days: 'M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 14H10M14 14H16M8 17H10',
+  rail: 'M5 16V6Q5 3 9 3H15Q19 3 19 6V16Q19 18 17 18H7Q5 18 5 16ZM5 11H19M12 4V11M8 15H9M15 15H16M8 18 5 22M16 18 19 22',
+  ski: 'M2 20 10 4 15 14 18 9 23 20ZM7 10 10 12 12 9',
+  food: 'M4 3V9Q7 14 10 9V3M7 3V21M19 3Q13 6 15 14H19M19 3V21',
+  shop: 'M4 8H20L21 21H3ZM8 10V6A4 4 0 0 1 16 6V10',
+  budget: 'M20 8V5H6A3 3 0 0 0 6 11H21V21H6Q3 21 3 18V8M21 14H15V18H21',
+  check: 'M4 5H20V21H4ZM9 3H15V7H9ZM8 14 11 17 17 11',
+  hotel: 'M3 20V6M21 20V12H3V17H21M7 9H9M13 12V8H18Q21 8 21 12',
+  refs: 'M4 3H20V21H4ZM8 8H16M8 12H16M8 16H13',
+  more: 'M4 5H9V10H4ZM15 5H20V10H15ZM4 15H9V20H4ZM15 15H20V20H15Z',
+  search: 'M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10ZM15 15 21 21',
+  moon: 'M20 15A9 9 0 0 1 9 3A9 9 0 1 0 20 15Z',
+  sun: 'M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12ZM12 2V4M12 20V22M2 12H4M20 12H22M5 5 6 6M18 18 19 19M5 19 6 18M18 6 19 5',
+  pin: 'M12 22S4 14 4 10A8 8 0 0 1 20 10Q20 14 12 22ZM15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10Z',
+  fav: 'M12 21 4 13C-2 6 7 0 12 7C17 0 26 6 20 13Z',
+  copy: 'M8 8H20V21H8ZM4 16V3H15',
+  arrow: 'M4 12H20M14 6 20 12 14 18',
+  back: 'M20 12H4M10 6 4 12 10 18',
+  clock: 'M21 12A9 9 0 1 1 3 12 9 9 0 1 1 21 12M12 7V12L16 14',
+  explore: 'M21 12A9 9 0 1 1 3 12 9 9 0 1 1 21 12M16 8 13 13 8 16 11 11Z',
+};
+const ic = (k) =>
+    `<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${iconPaths[k]}"/></svg>`,
+  btn = (a, t, v = '', c = '', attr = '') =>
+    `<button type="button" data-act="${a}" data-v="${esc(v)}" class="${c}" ${attr}>${t}</button>`,
+  nav = (k, t, c = 'soft') => btn('page', t, k, c),
+  round = (a, i, t, v = '') => btn(a, ic(i), v, 'round', `aria-label="${esc(t)}" title="${esc(t)}"`),
+  link = (u, t, c = '') =>
+    `<a class="${c}" href="${esc(URLS[u] || u)}" target="_blank" rel="noopener noreferrer">${t}<span aria-hidden="true">↗</span></a>`,
+  mapURL = (q) =>
+    q === JS ? URLS[21] : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q),
+  map = (q, t = '地圖') => link(mapURL(q), ic('pin') + esc(t)),
+  copy = (q, t = '複製') => btn('copy', ic('copy') + t, q, 'line'),
+  route = (a, b, t = '路線', mode = 'transit') =>
+    link(
+      'https://www.google.com/maps/dir/?api=1&origin=' +
+        encodeURIComponent(a) +
+        '&destination=' +
+        encodeURIComponent(b) +
+        '&travelmode=' +
+        mode,
+      t,
+    ),
+  panel = (h) => '<div class="panel flow">' + h + '</div>',
+  row = (...a) => '<div class="row">' + a.join('') + '</div>',
+  stack = (...a) => '<div class="stack">' + a.join('') + '</div>',
+  grid = (...a) => '<div class="grid">' + a.join('') + '</div>',
+  box = (t, h, open = false) =>
+    `<details class="box" ${open ? 'open' : ''}><summary>${t}</summary>${h}</details>`,
+  head = (t, r = '') => `<div class="head"><h2>${t}</h2>${r}</div>`,
+  heading = (e, t, p = '') =>
+    stack(`<div class="ey">${e}</div><h1>${t}</h1>`, p ? ' <p class="note">' + p + '</p>' : ''),
+  msg = (s, w = true) => `<div class="${w ? 'alert' : 'info'}">${s}</div>`,
+  tag = (s, w = false) => `<span class="tag ${w ? 'hot' : ''}">${s}</span>`,
+  notes = (k, t) =>
+    `<label>${t}<textarea maxlength="4000" data-note="${k}" placeholder="輸入後自動保留於此裝置">${esc(S.notes[k])}</textarea></label>`,
+  select = (k, title, options, sel) =>
+    `<label>${title}<select data-field="${k}">${join(
+      options.map((x) => {
+        const [v, t] = Array.isArray(x) ? x : [x, x];
+        return `<option value="${esc(v)}" ${String(v) === String(sel) ? 'selected' : ''}>${esc(t)}</option>`;
+      }),
+    )}</select></label>`;
+function toast(t) {
+  $('toast').textContent = t;
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => ($('toast').textContent = ''), 3200);
+}
+function warn() {
+  if ($('warning'))
+    $('warning').textContent =
+      (bad
+        ? '舊資料格式異常，請先匯出目前設定再匯入有效備份。暫停寫入。'
+        : volatile
+          ? '此瀏覽器無法保存設定，關閉前請匯出。'
+          : '') + (!navigator.onLine ? ' 目前離線，地圖與官網需連線。' : '');
+}
+
+// Inline travel illustration. Deterministic landscape, no network requests.
+function landscape() {
+  let seed = 391,
+    rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const ridge = (points, base, color, snow) => {
+    let d = '',
+      light = '',
+      last;
+    for (let i = 1; i < points.length; i++) {
+      const [x, y] = points[i - 1],
+        [u, v] = points[i];
+      for (let j = 0; j < Math.max(1, (u - x) / 4); j++) {
+        const X = x + 4 * j,
+          Y = Math.round(y + ((v - y) * (X - x)) / (u - x) + rand() * 6);
+        d += 'L' + X + ' ' + Y;
+        if (snow && y > v && j % 3 === 0)
+          light +=
+            'M' +
+            X +
+            ' ' +
+            (Y + 1) +
+            'l-' +
+            Math.floor(16 + rand() * 38) +
+            ' ' +
+            Math.round(20 + rand() * 38) +
+            ' 32 -25 11 -13Z';
+      }
+    }
+    return `<path d="M0 ${base}${d}L800 320H0Z" fill="${color}"/><path fill="${snow || color}" d="${light}"/>`;
+  };
+  const trees = (start, end, y, h, c) =>
+    join(
+      Array.from({ length: Math.round((end - start) / 6) }, (_, i) => {
+        let a = Math.round((0.3 + rand()) * h);
+        return `<path transform="translate(${start + i * 6} ${y + rand() * 5}) scale(${a / 40})" fill="${c}" d="M0-40 6-24 3-25 9-13 6-14 12-2 2-3 2 2H-2V-3L-11-2-5-14-9-13-3-25-6-24Z"/>`;
+      }),
+    );
+  return `<svg viewBox="0 0 800 320" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+ <defs><linearGradient id="fade"><stop stop-color="#d9eaf3"/><stop offset="1" stop-color="#d9eaf3" stop-opacity="0"/></linearGradient><pattern id="windows" width="20" height="12" patternUnits="userSpaceOnUse"><rect x="3" y="2" width="12" height="7" rx="2" fill="#193c55"/></pattern></defs>
+ <circle cx="571" cy="88" r="63" fill="#e86441"/>
+ <g fill="none" stroke="#fbf9ee" stroke-width="3" opacity=".86"><path d="M320 79H520m-118-7h143m-110-6h61M599 107h150m-123-7h97M204 120h134"/></g>
+ ${ridge(
+   [
+     [0, 193],
+     [106, 178],
+     [211, 135],
+     [247, 149],
+     [385, 67],
+     [439, 101],
+     [476, 81],
+     [600, 155],
+     [689, 72],
+     [726, 102],
+     [803, 56],
+   ],
+   193,
+   '#a6c5d8',
+   '#f5f8f6',
+ )}
+ ${ridge(
+   [
+     [0, 220],
+     [90, 211],
+     [163, 183],
+     [243, 153],
+     [329, 175],
+     [427, 128],
+     [459, 144],
+     [499, 129],
+     [557, 158],
+     [621, 124],
+     [656, 132],
+     [727, 77],
+     [811, 140],
+   ],
+   210,
+   '#7098b4',
+   '#e3f0f4',
+ )}
+ ${ridge(
+   [
+     [0, 249],
+     [255, 220],
+     [386, 167],
+     [472, 198],
+     [552, 168],
+     [606, 192],
+     [730, 150],
+     [808, 102],
+   ],
+   249,
+   '#477896',
+ )}
+ ${trees(370, 800, 214, 19, '#315c76')}
+ <path fill="#315c76" d="M161 226 388 202 624 196 808 143V316H100Z"/>
+ <g stroke="#284962" fill="none"><path d="M170 160H800M170 167H800" opacity=".8"/><path stroke-width="3" d="M296 213V152m0 8h30m147 53V152m0 8h30m147 53V152m0 8h30"/></g>
+ <g fill="#506c82"><path d="M160 222H800V235H160Z"/>${join([240, 370, 500, 630, 760].map((x) => `<path d="M${x} 235h58l-17 12v73h-24v-73Z"/>`))}</g>
+ <path d="M159 217H805" stroke="#112d46" stroke-width="10"/>
+ <path d="M205 213Q206 206 256 198Q285 194 308 182Q318 177 363 177H800V213Z" fill="#fcfcf7"/>
+ <path d="M273 197Q300 180 323 181L337 193H302Z" fill="#1c3b57"/><path d="M212 209Q267 201 342 202H800V211H206Z" fill="#1d4a72"/><path d="M251 203Q284 198 345 198H800" stroke="#da6b39" stroke-width="3" fill="none"/>
+ <path d="M353 181H800V193H353Z" fill="url(#windows)"/><path d="M519 177V213M699 177V213" stroke="#48617b" stroke-width="4"/>
+ <path d="M290 320Q390 289 580 269T800 228V321Z" fill="#f8fafc"/>
+ <path d="M0 238Q190 216 359 285T800 280V320H0Z" fill="#aac8db"/>
+ ${trees(672, 800, 305, 56, '#254964')}${trees(730, 818, 316, 77, '#173650')}
+ <path d="M0 320V270Q125 244 266 283T545 310L802 282V320Z" fill="#edf5fa"/>
+ <path d="M399 320Q532 317 810 288V320Z" fill="#c4dce9"/>
+ <rect width="340" height="320" fill="url(#fade)"/></svg>`;
+}
+const names = {
+  home: '今日總覽',
+  days: '八天行程',
+  rail: '交通與票券',
+  ski: '滑雪專區',
+  food: '餐廳與訂位',
+  shop: '服飾與購物',
+  budget: '旅行預算',
+  check: '準備清單',
+  hotel: '住宿與急用',
+  refs: '查證與備忘',
+  more: '更多工具',
+};
+const brand = `<div class="brand flex"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="12" r="9" fill="#e56842"/><path d="M0 33 15 8 24 23 29 16 40 33Z" fill="currentColor"/><path d="M8 23 15 12 20 21 15 18 13 21 12 19Z" fill="var(--paper)"/></svg><div>冬の旅<small>TOKYO & YUZAWA</small></div></div>`;
+function navbars() {
+  const list = Object.keys(names);
+  $('side').innerHTML =
+    brand +
+    join(
+      list.map(
+        (k, i) =>
+          (i === 0
+            ? '<div class="ey">Journey</div>'
+            : i === 4
+              ? '<div class="ey">Explore</div>'
+              : i === 6
+                ? '<div class="ey">Toolkit</div>'
+                : '') + btn('page', ic(k) + names[k], k, 'navitem', k === page ? 'aria-current="page"' : ''),
+      ),
+    ) +
+    '<small style="margin:auto 10px 0;padding-top:20px">JAN 04 – 11, 2027<br>四人畢業旅行　/　v4.0.1</small>';
+  $('bottom').innerHTML = join(
+    ['home', 'days', 'rail', 'food', 'more'].map((k, i) =>
+      btn(
+        'page',
+        ic(i === 3 ? 'explore' : k) + ['今日', '行程', '交通', '探索', '更多'][i],
+        k,
+        '',
+        k === page ||
+          (i === 3 && page === 'shop') ||
+          (i === 4 && !['home', 'days', 'rail', 'shop', 'food'].includes(page))
+          ? 'aria-current="page"'
+          : '',
+      ),
+    ),
+  );
+  $('bar').innerHTML =
+    `<div class="head"><div class="flex">${ic('clock')}<div><b id="clock"></b><small style="display:block">東京時間 · JST</small></div></div><div class="tools">${round('search', 'search', '全站搜尋') + round('dark', S.dark ? 'sun' : 'moon', '切換深淺色') + round('page', 'hotel', '住宿及緊急聯絡', 'hotel')}</div></div><div id="warning" role="status" class="hot"></div>`;
+  warn();
+}
+function dates(d = D) {
+  return `<div class="days ${page === 'home' ? '' : 'smallCal'}">${join(days.map((n) => btn('day', `<span>週${'一二三四五六日一'[n - 4]}</span><b>${pad(n)}</b>${info[n][1]}`, n, n === now().raw ? 'today' : '', `aria-label="${date(n)}${info[n][0]}" aria-pressed="${n === d}"`)))}</div>`;
+}
+function pager(ds = days) {
+  let i = ds.indexOf(D);
+  return `<div class="head">${btn('day', ic('back'), ds[i - 1], 'line', 'aria-label="前一天" ' + (!i ? 'disabled' : ''))}<b>${date(D)} · DAY ${pad(D - 3)}</b>${btn('day', ic('arrow'), ds[i + 1], 'line', 'aria-label="後一天" ' + (i === ds.length - 1 ? 'disabled' : ''))}</div>`;
+}
+const station = (q) =>
+  ({
+    [U]: '上野',
+    [E]: '越後湯澤',
+    [G]: 'GALA湯澤',
+    [N]: '成田T1',
+    [K]: '京成上野',
+    [NI]: '日暮里',
+    [OK]: '新大久保',
+  })[q] || q;
+const out = (d) =>
+    d === 5 ? 'y' : S['go' + d] === 't' ? 't' : S['go' + d] === 'y' ? 'y' : S.gear === 'A' ? 'g' : 'y',
+  back = (d) => (d === 5 ? 'r3' : S['ret' + d]),
+  via = (d) => back(d) !== 'r0',
+  toStore = (d) => d === 7 || S.gear !== 'A',
+  leaving = (d) =>
+    d === 11 ? (S.air11 === 's151' ? '12:30' : '13:00') : ski(d) && out(d) === 't' ? '06:20' : info[d][3],
+  busBack = (d) => (d === 5 ? '17:05' : back(d) === 'r1' ? '16:05' : '16:35'),
+  busOut = (d) => (d === 5 ? '08:50' : S.gear === 'A' && out(d) === 'y' ? '08:20' : '08:50');
+function dinner(d) {
+  if (!ski(d)) return { 4: '18:00', 8: '18:45', 9: '19:00', 10: '19:00', 11: '11:30' }[d];
+  const arr = min(trains[back(d)][4]);
+  return hm(
+    15 * Math.ceil((d === 7 ? Math.max(1170, arr + 35) : arr + (d === 6 && back(d) !== 'r3' ? 40 : 30)) / 15),
+  );
+}
+function localTrain(d) {
+  return d === 9
+    ? ['900G', '10:23', '10:46', '上野駅', OK, '2', 94]
+    : S.air11 === 's151'
+      ? ['1201G', '12:43', '13:02', OK, NI, '待確認', 93]
+      : ['1225G', '13:11', '13:29', OK, NI, '待確認', 92];
+}
+function dayPlan(d) {
+  const local = () => {
+      let [n, t, z, f, to, p] = localTrain(d);
+      add(
+        n,
+        t,
+        '山手線 ' + n + ' → ' + station(to),
+        station(f) +
+          '發車，月台' +
+          p +
+          '。' +
+          (d === 9 ? '內回經池袋，到站後找寄物櫃。' : '外回經池袋、田端，循京成轉乘指標。') +
+          '終點時間取下車站發車時刻作估計。',
+        f,
+        '班次',
+        z,
+        true,
+      );
+    },
+    a = [],
+    add = (id, t, title, detail, place = '', type = '', end = '', transport = false) =>
+      a.push({ d, id: d + '-' + id, t, title, detail, place, type, end, transport }),
+    train = (k) => {
+      const [name, from, to, t, end, p] = trains[k];
+      add(
+        k,
+        t,
+        name + ' → ' + station(to),
+        station(from) +
+          '出發，月台 ' +
+          p +
+          '。' +
+          (k === 'y'
+            ? '在越後湯澤下車，別坐到終點。'
+            : k === 'g'
+              ? '僅適用已確認GALA寄放。'
+              : '時刻表計畫，座位待核。'),
+        from,
+        '班次',
+        end,
+        true,
+      );
+    };
+  if (d === 4) {
+    const k = S.air4,
+      [, , , t, z] = trains[k];
+    add('arr', '04:50', '桃園機場報到', '台灣03:50到航廈，核對行李及登機門。', '桃園國際機場', '限時');
+    add(
+      'fly',
+      '07:50',
+      'TR866 桃園 → 成田',
+      '台灣06:50起飛。10:55日本抵達僅為原案估計，以訂單為準。',
+      '桃園國際機場',
+      '固定',
+      '10:55',
+      true,
+    );
+    add(
+      'jr',
+      '10:55',
+      '入境、提領行李、JR取票',
+      '落地時間待核。T1地下1樓先辦JR，再選京成班次。排隊過久就改搭後班。',
+      N,
+      '限時',
+    );
+    train(k);
+    add(
+      'bag',
+      plus(z, 20),
+      '寄放行李、午餐',
+      '京成上野步行約15–25分。房東未同意寄放就先找站內置物櫃，午餐太晚可改輕食。',
+      H[0],
+    );
+    add(
+      'walk',
+      plus(z, 95),
+      '上野公園、阿美橫町',
+      '從不忍池往御徒町走，先看美式工裝，日用品留到回程。',
+      'アメ横商店街',
+      '可選',
+    );
+    add('meal', dinner(d), '上野晚餐', '山家豬排，排隊太久改武骨相傳。', 'とんかつ山家 上野店');
+    add(
+      'rest',
+      '20:00',
+      '回住宿、備好早餐',
+      '若還有體力再逛多慶屋或唐吉訶德。集合時核對周遊券與座位。',
+      H[0],
+    );
+  } else if (ski(d)) {
+    const k = out(d),
+      r = back(d),
+      b = busBack(d),
+      c = busOut(d),
+      eat = dinner(d);
+    add(
+      'leave' + k,
+      leaving(d),
+      '東上野出門',
+      '估步行15–25分，再留25分進新幹線閘口、下樓找19號月台。',
+      U,
+      '限時',
+    );
+    train(k);
+    if (k !== 'g') {
+      if (d === 5)
+        add(
+          'fit',
+          '08:00',
+          'JapSnow四人試裝',
+          '東口出站步行約3分，站內移動另計。目標08:40離店，若需45–60分先聯絡接送與教練。',
+          JS,
+          '固定',
+        );
+      else if (S.gear !== 'A')
+        add(
+          'get' + k,
+          k === 't' ? '08:20' : '08:00',
+          '回店領雪具',
+          '需確認是否可領裝，至少提早10分抵達站牌，來不及就改09:20。',
+          JS,
+          '限時',
+        );
+      add(
+        'bus' + c.replace(':', ''),
+        c,
+        '東口⑤ → GALA',
+        '共通橘線，約6分。' + (d === 5 ? '下一班09:20到09:26，離集合僅34分。' : '抵達後先確認雪票。'),
+        E,
+        '班次',
+        plus(c, 6),
+        true,
+      );
+    }
+    add(
+      'ticket' + k,
+      k === 'g' ? '08:00' : plus(c, 6),
+      '取票、置物與更衣',
+      S.gear === 'A' && d !== 5
+        ? '取回寄放的雪具。持有效雪票再上山。'
+        : '滑雪中心Cowabunga取票。' +
+            (d === 5 ? '先核對山下或山上集合，若在山上請預留排隊與搭乘時間。' : '依當天票種驗票。'),
+      G,
+      '限時',
+    );
+    if (d === 5)
+      add(
+        'lesson',
+        '10:00',
+        '教練集合・6小時',
+        '集合點未定。確認休息、午餐及下山是否包含在課程內。',
+        'GALA湯沢スキー場',
+        '固定',
+        '16:00',
+      );
+    else
+      add(
+        'ski',
+        k === 'g' ? '09:00' : '09:40',
+        '自由滑雪',
+        '先練中央區，午間到チアーズ用餐。最後一趟前看纜車公告。',
+        'GALA湯沢 チアーズ',
+        '',
+        '15:15',
+      );
+    add(
+      'stop',
+      d === 5 ? '16:00' : '15:15',
+      d === 5 ? '預計下課，立即下山' : '結束滑雪、下山換裝',
+      '以當天最後下行為準，必要時提前收板。' +
+        (!toStore(d) ? '依約寄放GALA，先確認隔夜可取。' : '四人一起清點裝備。'),
+      G,
+      '限時',
+    );
+    if (via(d)) {
+      add(
+        'retbus' + b.replace(':', ''),
+        b,
+        'GALA → 越後湯澤東口',
+        '藍線約5分。' +
+          (d === 5 ? '17:35是高風險備案，17:40到站只剩20分。' : '若誤車，確認下一班與回店時間。'),
+        G,
+        '班次',
+        plus(b, 5),
+        true,
+      );
+      if (toStore(d))
+        add(
+          'return' + r,
+          plus(b, 10),
+          d === 7 ? '最後還裝，確認結清' : 'JapSnow歸還或寄放',
+          '18:00打烊。至少預留20分鐘走回車站、找月台。若預計逾時，在雪場就先聯絡。',
+          JS,
+          '限時',
+        );
+    }
+    train(r);
+    if (d === 6 && r !== 'r3')
+      add(
+        'akiba' + r,
+        plus(trains[r][4], 10),
+        '往神田或秋葉原',
+        'JR山手線或京濱東北線，含步行約20–30分。',
+        '神田駅',
+        '可選',
+        '',
+        true,
+      );
+    add(
+      'meal' + r,
+      eat,
+      d === 7 ? '上野燒肉聚餐' : d === 6 && r !== 'r3' ? '神田晚餐' : '上野簡餐',
+      d === 7
+        ? '牛勢優先，天龍備案。建議時段隨車次調整，實際訂位須自行更改。'
+        : d === 6 && r !== 'r3'
+          ? '先吃鬼金棒再看體力，排隊過長就改秋葉原炸牛排。'
+          : '武骨相傳優先，山家若接近打烊就略過。',
+      d === 7
+        ? '焼肉ダイニング 牛勢 上野店'
+        : d === 6 && r !== 'r3'
+          ? '鬼金棒 神田本店'
+          : '麺屋武蔵 武骨相傳',
+      d === 7 ? '聚餐建議' : '',
+    );
+    if (d === 6 && r !== 'r3')
+      add(
+        'walk' + r,
+        plus(eat, 50),
+        '秋葉原電器街',
+        '神田搭JR一站。Radio會館與Yodobashi先核對關門，累就直接回上野。',
+        'ヨドバシカメラ マルチメディアAkiba',
+        '可選',
+      );
+    add(
+      'rest' + r,
+      d === 7 ? plus(eat, 120) : '21:30',
+      '返回東上野',
+      d === 7 ? '今天是周遊券最後一天，明天起改用IC卡。' : '早休息，整理雪襪與手套。',
+      H[0],
+    );
+  } else if (d === 8) {
+    add('start', '08:30', '早餐、上野 → 淺草', 'Metro銀座線，含步行約25分。', '浅草駅', '', '', true);
+    add(
+      'temple',
+      '09:30',
+      '雷門、仲見世與淺草寺',
+      '從雷門穿過商店街到本堂，留時間參拜與挑御守。',
+      '浅草寺',
+      '',
+      '11:30',
+    );
+    add('lunch', '11:30', '淺草午餐', '炸牛排或小吃，12:30離開。', '牛かつもと村 浅草店');
+    add(
+      'ride',
+      '12:30',
+      '淺草 → 明治神宮前',
+      '銀座線至表參道，轉千代田線一站。約45–55分。',
+      '明治神宮前駅',
+      '限時',
+      '13:25',
+      true,
+    );
+    add(
+      'shrine',
+      '13:25',
+      '明治神宮',
+      '從原宿側大鳥居進入林蔭參道，先到本殿再折返。',
+      '明治神宮',
+      '限時',
+      '14:45',
+    );
+    add(
+      'street',
+      '14:45',
+      '竹下通與裏原宿',
+      '經竹下通到神宮前3丁目，看atmos和BEAMS三店。',
+      'ビームス プラス 原宿',
+      '',
+      '16:50',
+    );
+    add(
+      'style',
+      '16:50',
+      'Cat Street → 表參道',
+      '沿神宮前4丁目看BILLY’S，再往南青山H BEAUTY&YOUTH。',
+      'H BEAUTY&YOUTH 南青山',
+      '可選',
+    );
+    add('food', dinner(d), '原宿餃子樓', '從表參道往原宿折返。若要搭JR回程，可改AFURI。', '原宿餃子樓');
+    add('end', '20:30', '返回上野', '原宿搭JR或表參道搭銀座線，預留40分。', H[0], '', '', true);
+  } else if (d === 9) {
+    add('pack', '08:30', '整理、東上野退房', '再確認房東退房規定。', H[0]);
+    add('move', '10:00', '帶行李前往JR上野', '抓23分鐘步行、進站，找山手線2號月台。', '上野駅', '限時');
+    local();
+    add('store', '10:50', '處理行李', '先找車站大櫃。若滿櫃，保管好行李，改約13:00後與房東見面，再去下北澤。', OK, '限時');
+    add(
+      'ride',
+      '11:15',
+      '新宿轉小田急 → 下北澤',
+      '新大久保搭JR一站至新宿，依停靠站選車，含轉乘預留45分。',
+      '下北沢駅',
+      '',
+      '12:00',
+      true,
+    );
+    add(
+      'curry',
+      '12:00',
+      '傳訊房東、SAMURAI湯咖哩',
+      '房東請你中午傳訊，先約傍晚在新大久保站見面。連休候位。等超過30分鐘可先逛北口古著，改附近定食。',
+      'Rojiura Curry SAMURAI. 下北沢店',
+    );
+    add(
+      'vintage',
+      '13:10',
+      '北口古著散步',
+      'JAM往一番街走到NEW YORK JOE。先量衣長與肩寬。',
+      '古着屋JAM 下北沢店',
+    );
+    add('coffee', '15:30', 'BONUS TRACK', '南側線路街的獨立小店，需折返車站。', '下北沢 BONUS TRACK', '可選');
+    add(
+      'ride2',
+      '16:50',
+      '回新大久保領行李',
+      '小田急回新宿轉JR。預計到站前20–30分鐘先傳訊房東。',
+      OK,
+      '限時',
+      '18:00',
+      true,
+    );
+    add(
+      'checkin',
+      '18:00',
+      '百人町入住',
+      '房東原訊息18:00–22:00，重核當次訂單。先取鑰匙再出門。',
+      H[1],
+      '限時',
+    );
+    add(
+      'meal',
+      '19:00',
+      '新宿南口・風雲兒',
+      '搭JR一站，往代代木方向步行。湯售完改站旁定食。',
+      '風雲児 新宿本店',
+    );
+    add(
+      'night',
+      '20:10',
+      '思出橫丁與歌舞伎町',
+      '往東口看哥吉拉頭，商場可能關門。搭JR回新大久保。',
+      '新宿 思い出横丁',
+      '可選',
+    );
+  } else if (d === 10) {
+    add(
+      'ride',
+      '09:45',
+      '新大久保 → 澀谷',
+      'JR山手線內回往新宿，含步行約25–35分。',
+      '渋谷駅 ハチ公口',
+      '',
+      '',
+      true,
+    );
+    add('cross', '10:20', '八公與十字路口', '拍照後經公園通往PARCO。', '渋谷スクランブル交差点');
+    add('parco', '11:00', '澀谷PARCO', '先看CDG與JUNYA，再看Nintendo TOKYO與ポケモンセンター。', '渋谷PARCO');
+    add('lunch', '12:45', '道玄坂・魚べい', '壽司午餐，排太久改附近定食。', '魚べい 渋谷道玄坂店');
+    add(
+      'park',
+      '13:45',
+      '神南選物、宮下公園',
+      'FREAK’S STORE接MIYASHITA PARK。14:50出發往展望台。',
+      'MIYASHITA PARK',
+      '可選',
+    );
+    add(
+      'sky',
+      '15:20',
+      'SHIBUYA SKY',
+      '目標15:20–15:40入場，尚未確認票量。若無票或天候封閉，改室內商場。',
+      'SHIBUYA SKY',
+      '限時',
+      '17:30',
+    );
+    add('shop', '17:30', '109與中心街', '往道玄坂集中，18:40停止購物。', 'SHIBUYA109 渋谷店', '可選');
+    add(
+      'meal',
+      '19:00',
+      '韓の台所 別邸',
+      '高級和牛四人聚餐，先確認套餐、桌席及取消費。',
+      '韓の台所 別邸 渋谷',
+      '聚餐建議',
+      '21:00',
+    );
+    add(
+      'back',
+      '21:00',
+      '最後補貨，返回新大久保',
+      'MEGA唐吉訶德或直接搭JR，回住宿整理行李。',
+      'MEGAドン・キホーテ 渋谷本店',
+      '可選',
+    );
+  } else {
+    const k = S.air11,
+      z = leaving(d);
+    add(
+      'pack',
+      '08:30',
+      '整理、退房',
+      '房東原訊息11:00前退房，確認是否可寄放；不行就用寄物櫃或提前到機場。',
+      H[1],
+      '限時',
+    );
+    add(
+      'shop',
+      '10:00',
+      '新大久保最後採買',
+      '只逛韓國街與站前藥妝，不去遠處。',
+      '新大久保 コリアンタウン',
+      '可選',
+    );
+    add('food', '11:30', '站前午餐', '韓式定食，排隊就改外帶。', OK);
+    add('bag', plus(z, -30), '取行李、核對護照', '四人點齊件數、備好回程票。', H[1], '限時');
+    add(
+      'leave' + k,
+      z,
+      '步行至新大久保站',
+      '預留' + (min(localTrain(11)[1]) - min(z)) + '分鐘進站，若車站擁擠就提早出發。',
+      OK,
+      '限時',
+    );
+    local();
+    train(k);
+    add(
+      't1' + k,
+      plus(trains[k][4], 17),
+      '預估到T1南翼報到區',
+      '車站至出發層留17分鐘。15:30前抵達為目標，報到櫃檯未必已開。',
+      N,
+      '限時',
+    );
+    add(
+      'fly',
+      '19:45',
+      'TR875 成田 → 桃園',
+      '預估台灣22:55抵達，時間以機票為準。登機門請查看機場螢幕。',
+      N,
+      '固定',
+      '23:55',
+      true,
+    );
+  }
+  return a;
+}
+
+// Dining & retail, price ranges are planning envelopes unless a named course is shown.
+const food = [
+  [
+    'yam',
+    '山家豬排',
+    'とんかつ山家 上野店',
+    '上野',
+    [4, 5],
+    '定食',
+    1000,
+    1800,
+    '11:00–15:00、17:00–21:00',
+    '上野廣小路A5附近，厚切里肌。吧台可能分坐。',
+    '候位',
+    86,
+    '食べログ3.51・1,890人',
+  ],
+  [
+    'men',
+    '麵屋武藏',
+    '麺屋武蔵 武骨相傳',
+    '上野',
+    [4, 5, 6, 7],
+    '拉麵',
+    1100,
+    1900,
+    '11:15–22:15',
+    'JR上野不忍口附近，黑沾麵。晚歸優先。',
+    '待核',
+    84,
+  ],
+  [
+    'beef',
+    '炸牛排本村',
+    '牛かつもと村 上野',
+    '上野',
+    [4, 5],
+    '定食',
+    2000,
+    3500,
+    '分店待核',
+    '先選上野分店，點牛かつ膳。',
+    '待核',
+    55,
+  ],
+  [
+    'oni',
+    '鬼金棒',
+    'カラシビ味噌らー麺 鬼金棒 神田本店',
+    '神田',
+    [6],
+    '拉麵',
+    1200,
+    2100,
+    '週三11:00–21:30',
+    'JR神田站，麻辣味噌可調辣度。先吃再逛，湯售完即止。',
+    '待核',
+    85,
+  ],
+  [
+    'ak',
+    '秋葉原炸牛排',
+    '牛かつ壱弐参 秋葉原',
+    '秋葉原',
+    [6],
+    '定食',
+    1800,
+    3000,
+    '待核',
+    '電器街備案，先查排隊及營業狀態。',
+    '待核',
+  ],
+  [
+    'gyu',
+    '牛勢',
+    '焼肉ダイニング 牛勢 上野店',
+    '上野',
+    [7],
+    '燒肉',
+    4378,
+    4378,
+    '週四15:00–23:00，L.O.22:30',
+    '御徒町側，55品吃喝到飽2小時，頁面列至1/12。確認全桌套餐。',
+    '可預約',
+    44,
+    'Hot Pepper 3.9・194則',
+    65,
+    '1/5 23:00起可能收套餐全額，僅訂座每人¥3,000。核對下單條款。',
+  ],
+  [
+    'ten',
+    '天龍',
+    '天龍 上野店 焼肉',
+    '上野',
+    [7],
+    '燒肉',
+    3850,
+    4500,
+    '11:00–翌日05:00',
+    '上野御徒町站附近，烤肉吃到飽，確認含飲料與限時。',
+    '可預約',
+    45,
+  ],
+  [
+    'yan',
+    '陽山道',
+    '陽山道 上野本店',
+    '上野',
+    [7],
+    '燒肉',
+    8000,
+    10000,
+    '11:30–22:00',
+    '仲御徒町，和牛單點，可詢問四人半包廂。',
+    '可預約',
+    46,
+    '食べログ3.49・803人',
+    47,
+  ],
+  [
+    'gin',
+    '銀座篝',
+    '銀座 篝 本店',
+    '銀座',
+    [7],
+    '拉麵',
+    1400,
+    2300,
+    '待核',
+    '只在放棄上野聚餐、改去銀座時選雞白湯。',
+    '待核',
+  ],
+  [
+    'asa',
+    '淺草炸牛排',
+    '牛かつもと村 浅草店',
+    '淺草',
+    [8],
+    '定食',
+    2000,
+    3500,
+    '分店待核',
+    '雷門周邊，午餐留一小時。排隊太久改淺草メンチ和小吃。',
+    '待核',
+    55,
+  ],
+  [
+    'gyo',
+    '原宿餃子樓',
+    '原宿餃子樓',
+    '原宿',
+    [8],
+    '定食',
+    1000,
+    2000,
+    '待核',
+    '表參道回原宿途中，煎餃配白飯。',
+    '待核',
+  ],
+  [
+    'afu',
+    '阿夫利',
+    'AFURI 原宿',
+    '原宿',
+    [8],
+    '拉麵',
+    1400,
+    2200,
+    '10:00–23:00，售完為止',
+    '千駄谷3-63-1，柚子鹽拉麵。只收非現金，靠JR原宿站。',
+    '待核',
+    56,
+  ],
+  [
+    'sam',
+    '武士湯咖哩',
+    'Rojiura Curry SAMURAI. 下北沢店',
+    '下北澤',
+    [9],
+    '咖哩',
+    1500,
+    2500,
+    '週六11:00–21:00，L.O.20:15',
+    '古著街午餐，雞腿蔬菜湯咖哩。先問四人桌，連休可能久候。',
+    '候位',
+    48,
+  ],
+  [
+    'fun',
+    '風雲兒',
+    '風雲児 新宿本店',
+    '新宿',
+    [9],
+    '拉麵',
+    1000,
+    1600,
+    '11:00–15:00、17:00–21:00',
+    '新宿南口往代代木，特製沾麵。15席吧台，可能分坐，售完即止。',
+    '候位',
+    49,
+  ],
+  [
+    'fish',
+    '魚米壽司',
+    '魚べい 渋谷道玄坂店',
+    '澀谷',
+    [10],
+    '壽司',
+    1200,
+    2500,
+    '以品牌App為準',
+    '道玄坂，單點握壽司，分開入座較快。',
+    '候位',
+    50,
+    '食べログ3.11・213人',
+  ],
+  [
+    'han',
+    '韓之廚房 別邸',
+    '韓の台所 別邸 渋谷',
+    '澀谷',
+    [10],
+    '燒肉',
+    8778,
+    13200,
+    '晚餐17:00–22:30，L.O.22:00',
+    '道玄坂，彩¥8,778、華¥11,000、極¥13,200。另有夏多布里昂¥9,350，飲放另計。先問四人桌。',
+    '可預約',
+    53,
+    '食べログ3.46・526人',
+    51,
+  ],
+  [
+    'kr',
+    '新大久保站前韓式定食',
+    '新大久保駅 韓国料理 定食',
+    '新大久保',
+    [9, 11],
+    '定食',
+    1200,
+    2200,
+    '依店家',
+    '區域搜尋，點豆腐鍋或拌飯，趕時間改便利商店。',
+    '待核',
+  ],
+].map(([id, name, jp, area, ds, type, lo, hi, hours, desc, book, src, rating, extra, cancel]) => ({
+  id,
+  name,
+  jp,
+  area,
+  ds,
+  type,
+  lo,
+  hi,
+  hours,
+  desc,
+  book,
+  src,
+  rating,
+  extra,
+  cancel,
+}));
+const mealIds = (d) =>
+  ({
+    4: ['yam', 'men', 'beef'],
+    5: ['men', 'yam', 'beef'],
+    6: back(6) === 'r3' ? ['men', 'ak'] : ['oni', 'ak', 'men'],
+    7: ['gyu', 'ten', 'yan'],
+    8: ['gyo', 'afu', 'asa'],
+    9: ['fun', 'kr', 'sam'],
+    10: ['han', 'fish'],
+    11: ['kr'],
+  })[d];
+const stores = [
+  [
+    'amer',
+    'アメリカ屋 上野店',
+    '上野',
+    '上野6-10-3',
+    '美式復古/City Boy',
+    5000,
+    25000,
+    '10:30–20:00',
+    '直筒丹寧、復刻外套',
+    81,
+    1,
+  ],
+  [
+    'at',
+    'atmos Harajuku',
+    '原宿',
+    '神宮前3-22-7',
+    '球鞋/街頭',
+    10000,
+    26000,
+    '11:00–20:00',
+    'ASICS、聯名運動鞋',
+    77,
+    1,
+  ],
+  [
+    'plus',
+    'BEAMS PLUS 原宿',
+    '原宿',
+    '神宮前3-25-12',
+    '美式復古/City Boy',
+    12000,
+    40000,
+    '週五12:00–20:00',
+    '牛津襯衫、軍褲與針織背心',
+    57,
+    1,
+  ],
+  [
+    'be',
+    'BEAMS 原宿',
+    '原宿',
+    '神宮前3-24-7',
+    'City Boy/街頭',
+    6000,
+    25000,
+    '週五12:00–20:00',
+    '寬版衛衣、選物配件',
+    59,
+    1,
+  ],
+  [
+    'fu',
+    'FUTURE ARCHIVE',
+    '原宿',
+    '神宮前3-24-5',
+    '街頭/美式復古',
+    9000,
+    35000,
+    '13:00–20:00',
+    'BEAMS原宿Annex，水洗丹寧與短外套',
+    58,
+    1,
+  ],
+  [
+    'bi',
+    'BILLY’S ENT 原宿',
+    '原宿',
+    '神宮前4-28-20',
+    '球鞋/街頭',
+    9000,
+    25000,
+    '11:00–20:00',
+    '復古跑鞋與別注配色',
+    78,
+    0,
+  ],
+  [
+    'ua',
+    'H BEAUTY&YOUTH',
+    '表參道',
+    '南青山3-14-17',
+    'City Boy/設計師',
+    10000,
+    45000,
+    '週五12:00–20:00',
+    'UNITED ARROWS旗下，羊毛外套與寬褲',
+    76,
+    1,
+  ],
+  [
+    'jam',
+    '古着屋JAM 下北沢店',
+    '下北澤',
+    '北沢2-31-7',
+    '古著/美式復古',
+    3000,
+    16000,
+    '11:00–20:00',
+    '工裝褲、大學衛衣與皮衣',
+    79,
+    1,
+  ],
+  [
+    'joe',
+    'NEW YORK JOE EXCHANGE',
+    '下北澤',
+    '北沢3-26-4',
+    '古著/街頭',
+    2000,
+    10000,
+    '12:00–20:00',
+    '二手日牌、印花上衣與配件',
+    80,
+    1,
+  ],
+  [
+    'bj',
+    'BEAMS JAPAN 新宿',
+    '新宿',
+    '新宿3-32-6',
+    'City Boy/設計師',
+    3000,
+    25000,
+    '1–5F 11:00–20:00',
+    '日本製小物與別注，入住延遲就略過',
+    83,
+    0,
+  ],
+  [
+    'cd',
+    'COMME des GARÇONS',
+    '澀谷',
+    '宇田川町15-1 渋谷PARCO',
+    '設計師',
+    20000,
+    90000,
+    '館方10:00–21:00，專櫃另核',
+    'HOMME PLUS、SHIRT與剪裁單品',
+    60,
+    1,
+  ],
+  [
+    'ju',
+    'JUNYA WATANABE MAN',
+    '澀谷',
+    '宇田川町15-1 渋谷PARCO',
+    '設計師/美式復古',
+    30000,
+    120000,
+    '館方10:00–21:00，專櫃另核',
+    'COMME des GARÇONS HOMME、拼接軍裝',
+    61,
+    1,
+  ],
+  [
+    'cdg',
+    'CDG 渋谷PARCO',
+    '澀谷',
+    '宇田川町15-1 渋谷PARCO',
+    '設計師/街頭',
+    6000,
+    22000,
+    '專櫃營業待核',
+    'Logo短T與帽款',
+    63,
+    0,
+  ],
+  [
+    'fr',
+    'FREAK’S STORE 澀谷',
+    '澀谷',
+    '神南1-13-1',
+    'City Boy/美式復古',
+    5000,
+    22000,
+    '週日12:00–20:30',
+    '戶外機能背心與美式選物',
+    62,
+    1,
+  ],
+  [
+    'uni',
+    'UNIQLO 銀座店',
+    '銀座',
+    '銀座6-9-5',
+    'City Boy',
+    1500,
+    8000,
+    '11:00–21:00，行前重核',
+    '基礎層、旗艦店限定款',
+    82,
+    0,
+  ],
+].map(([id, name, area, addr, type, lo, hi, hours, desc, src, must]) => ({
+  id,
+  name,
+  area,
+  addr,
+  type,
+  lo,
+  hi,
+  hours,
+  desc,
+  src,
+  must,
+  jp: '東京都' + addr + ' ' + name,
+}));
+const walks = {
+  上野: [
+    '1/4午後',
+    'JR上野不忍口 → アメ横 → アメリカ屋 → 御徒町，留90分。',
+    'ABC-MART 上野|PARCO_ya 上野|多慶屋|ドン・キホーテ 上野',
+  ],
+  原宿: [
+    '1/8 14:45',
+    '竹下通東口 → atmos → BEAMS PLUS → 本館與Annex → BILLY’S，留2小時。',
+    'ラフォーレ原宿|GR8 原宿|Stüssy 原宿|Supreme 原宿|WEGO 原宿|HARE 原宿|RAGEBLUE 原宿',
+  ],
+  表參道: [
+    '1/8 17:00',
+    'Cat Street南段 → 表參道站 → 南青山H，留60–80分。',
+    'キャットストリート 表参道|表参道ヒルズ',
+  ],
+  下北澤: [
+    '1/9 13:10',
+    '東口 → JAM → 一番街NEW YORK JOE。南側BONUS TRACK另留45分。',
+    'Flamingo 下北沢|2nd STREET 下北沢|CHICAGO 下北沢|下北沢 BONUS TRACK',
+  ],
+  新宿: [
+    '1/9入住後選配',
+    '東南口 → BEAMS JAPAN → LUMINE EST，若先吃風雲兒就放棄限時購物。',
+    'ルミネエスト新宿|NEWoMan 新宿|伊勢丹 新宿|歌舞伎町 ゴジラヘッド',
+  ],
+  澀谷: [
+    '1/10 11:00',
+    'PARCO館內先逛設計師櫃 → 午餐 → 神南FREAK’S → 宮下公園。',
+    'MIYASHITA PARK|SHIBUYA109|MAGNET by SHIBUYA109|MEGAドン・キホーテ 渋谷',
+  ],
+  銀座: [
+    '1/7替代案',
+    '只在取消上野晚餐且時間足夠時前往。銀座站 → UNIQLO → GINZA SIX。',
+    '無印良品 銀座|GINZA SIX|東京駅 丸の内',
+  ],
+  秋葉原: [
+    '1/6早歸限定',
+    '電器街口 → Radio會館，穿站到昭和通口Yodobashi。晚到只選一間。',
+    '秋葉原ラジオ会館|ヨドバシカメラ マルチメディアAkiba|秋葉原電気街',
+  ],
+};
+function walk(area) {
+  const [slot, path, spots] = walks[area],
+    shops = stores.filter((x) => x.area === area),
+    points = uniq(shops.map((x) => x.addr));
+  return stack(
+    head(area + '散步', tag(slot)),
+    `<p>${path}</p>`,
+    points.length > 1 ? route('東京都' + points[0], '東京都' + points.at(-1), '首尾步行導航', 'walking') : '',
+    row(...shops.map((x) => map(x.jp, x.name))),
+    box('周邊備選・營業另核', row(...spots.split('|').map((x) => map(x, x)))),
+  );
+}
+function when(x, d) {
+  return (
+    { sam: '12:00', asa: '11:30', fish: '12:45', gin: '20:00', kr: d === 9 ? '19:00' : '11:30' }[x.id] ||
+    dinner(d)
+  );
+}
+const res = (x) => S.book[x.id] ?? (x.book === '候位' ? 4 : 0),
+  tier = (x) => (x.lo >= 3800 ? '聚餐' : x.lo * S.rate <= 500 ? '日常' : '彈性'),
+  level = (x) => (x.lo < 5000 ? '5千以下起' : x.lo < 15000 ? '5千至1.5萬起' : '1.5萬以上起');
+// Match only published regular windows. No claim of real-time availability.
+function service(x, n = now()) {
+  const wd = new Date(Date.UTC(2027, 0, n.raw)).getUTCDay(),
+    t = n.t,
+    h = x.hours;
+  if (
+    !h.includes(':') ||
+    (h.includes('週三') && wd !== 3) ||
+    (h.includes('週四') && wd !== 4) ||
+    (h.includes('週六') && wd !== 6)
+  )
+    return null;
+  const spans = [...h.matchAll(/(\d\d:\d\d)–(翌日)?(\d\d:\d\d)/g)];
+  if (!spans.length) return null;
+  const cutoff = h.match(/L\.O\.(\d\d:\d\d)/)?.[1];
+  return spans.some(([, a, next, b]) =>
+    next ? t >= a || t < b : t >= a && t < (cutoff && cutoff < b ? cutoff : b),
+  );
+}
+function place(x, isFood) {
+  const { id, name, jp, area, lo, hi, type, hours, desc, src } = x,
+    d = x.ds?.includes(+filters.date) ? +filters.date : x.ds?.includes(D) ? D : x.ds?.[0],
+    at = isFood ? when(x, d) : '',
+    price = (m) => yen(lo * m) + (hi === lo ? '' : '–' + yen(hi * m));
+  const jpText = isFood
+    ? `1月${d}日${+at.slice(0, 2)}時${at.slice(-2) === '00' ? '' : at.slice(-2) + '分'}に4名で予約できますか？同じテーブルを希望します。キャンセル料も教えてください。`
+    : '';
+  return `<article class="panel place" id="p-${id}"><div class="head"><div><div class="ey">${area}　/　${isFood ? type + ' · ' + tier(x) : x.must ? '優先必逛' : '有時間再逛'}</div><h2>${name}</h2></div>${btn('fav', ic('fav'), id, 'round fav', `aria-label="收藏${name}" aria-pressed="${!!S.fav[id]}"`)}</div>
+ <div class="note">${isFood ? jp + '　' + x.ds.map((n) => '1/' + n).join('、') : '東京都' + x.addr + ' · ' + type}</div>
+ <div><b>${price(1)}${isFood ? '／人' : ' 選品預留'}</b><div class="sub">${nt(lo * S.rate)}${hi === lo ? '' : '–' + nt(hi * S.rate)}${isFood ? '／人 · 四人' + price(4) : ''}</div></div>
+ <p>${desc}</p><div class="note">${hours}${isFood ? ' · 建議1/' + d + ' ' + at : ''}</div>
+ ${
+   isFood
+     ? stack(
+         x.rating ? '<small>' + x.rating + '（12/27查閱）</small>' : '',
+         select(
+           'book-' + id,
+           (x.book === '待核' ? '預約規則待核' : x.book) + ' · 我的訂位紀錄',
+           states.map((s, i) => [i, s]),
+           res(x),
+         ),
+         x.cancel ? msg(x.cancel) : '',
+         x.book === '可預約' ? notes('book' + id, '實際訂位時間與備註') : '',
+         box(
+           '同桌、備案與日文詢問',
+           stack(
+             `<p>四人同桌、未列的最後點餐及取消條款均待核實。備案可選${food.find((a) => a.id !== id && a.ds.includes(d) && a.area === area)?.name || '附近定食或便利商店'}。</p><p lang="ja">${jpText}</p>`,
+             copy(jpText, '複製詢問，不送出'),
+           ),
+         ),
+       )
+     : ''
+ }
+ ${row(map(jp, '導航'), copy(jp, '地名'), src ? link(src, isFood && x.book === '可預約' ? '套餐／預約' : '店家資訊') : '', x.extra ? link(x.extra, id === 'gyu' ? '取消規定' : '食べログ') : '', id === 'han' ? link(52, '和牛官網') + link(54, '官方訂位') : '')}</article>`;
+}
+function explore(isFood) {
+  const list = isFood ? food : stores,
+    field = (k, title, vals) => select('filter-' + k, title, [['', '全部'], ...vals], filters[k] || ''),
+    areas = isFood ? uniq(list.map((x) => x.area)) : Object.keys(walks);
+  const found = list.filter(
+    (x) =>
+      (!filters.open || service(x) === true) &&
+      (!filters.area || filters.area === x.area) &&
+      (!filters.date || x.ds?.includes(+filters.date)) &&
+      (!filters.kind || x.type.split('/').includes(filters.kind)) &&
+      (!filters.cost || filters.cost === (isFood ? tier(x) : level(x))) &&
+      (!filters.fav || S.fav[x.id]) &&
+      (!filters.must || x.must) &&
+      (!filters.book || x.book === filters.book),
+  );
+  return (
+    heading(
+      'Explore / ' + (isFood ? 'Dining' : 'Shopping'),
+      names[page],
+      isFood
+        ? '日常NT$300–500／人，彈性至800。依預估起價分級，套餐另計。'
+        : '價格是單件採買預留範圍，非即時報價。連休、臨休與庫存需再核。',
+    ) +
+    row(
+      ...['food', 'shop'].map((k) =>
+        btn('page', ic(k) + names[k], k, 'line', `aria-pressed="${page === k}"`),
+      ),
+      btn('filter', '我的收藏', 'fav', 'line', `aria-pressed="${!!filters.fav}"`),
+      isFood ? btn('filter', '此刻在常規時段', 'open', 'line', `aria-pressed="${!!filters.open}"`) : '',
+    ) +
+    (isFood
+      ? msg(
+          `1/7上野燒肉建議${dinner(7)} · 1/10澀谷和牛19:00。選單只記錄狀態，不會送出或更改任何訂位。未列評分、L.O.與假日異動均待確認。`,
+          false,
+        )
+      : box(
+          '各區步行路線與備選',
+          stack(...Object.keys(walks).map((k) => box(k + ' · ' + walks[k][0], walk(k)))),
+        )) +
+    `<div class="fields filters">${
+      field('area', '區域', areas) +
+      field('kind', isFood ? '料理' : '風格', uniq(list.flatMap((x) => x.type.split('/')))) +
+      field('cost', '預算', uniq(list.map(isFood ? tier : level))) +
+      (isFood
+        ? field(
+            'date',
+            '日期',
+            days.map((d) => [d, date(d)]),
+          ) + field('book', '訂位方式', ['可預約', '候位', '待核'])
+        : field('must', '優先度', [['1', '優先必逛']]))
+    }</div>` +
+    (filters.open
+      ? msg(
+          '東京' + now().t + '，僅依已知常規時段與最後點餐初篩。非即時營業狀態，售完、臨休及連休請再確認。',
+          false,
+        )
+      : '') +
+    head(found.length + '間符合', btn('resetfilter', '清除篩選', '', 'line')) +
+    (!isFood && filters.area ? panel(walk(filters.area)) : '') +
+    (found.length
+      ? '<div class="grid cards">' + join(found.map((x) => place(x, isFood))) + '</div>'
+      : msg('目前沒有符合的店家，請放寬條件。', false))
+  );
+}
+
+// Shared schedule selectors & rail cards
+function options(k, ks, t) {
+  return select(
+    k,
+    t,
+    ks.map((v) => {
+      const [n, f, z, a, b] = trains[v];
+      return [v, a + ' → ' + b + '　' + n];
+    }),
+    S[k],
+  );
+}
+function gear() {
+  return stack(
+    select(
+      'gear',
+      '三天雪具安排 · 只供規劃',
+      [
+        ['?', '未確認 · 先按回店估算'],
+        ['A', 'A · 可寄放GALA'],
+        ['B', 'B · 每日返回JapSnow'],
+      ],
+      S.gear,
+    ),
+    `<small>切換會重排1/6、1/7去回程。1/7不論寄放地點，仍預留回店還裝時間。寄放資格、費用及接送都須另問。</small>`,
+  );
+}
+function controls(d) {
+  if (!ski(d)) return d === 4 || d === 11 ? options('air' + d, allowed['air' + d], 'Skyliner候選班次') : '';
+  return stack(
+    gear(),
+    d === 5
+      ? msg('教練日固定走越後湯澤。回程預留至18:12，不套用自由滑雪班次。', false)
+      : stack(
+          select(
+            'go' + d,
+            '1/' + d + '去程',
+            [
+              ['auto', '06:50 → ' + (S.gear === 'A' ? '07:55 GALA' : '07:50 越後湯澤')],
+              ...(S.gear === 'A' ? [['y', '06:50 → 07:50 越後湯澤轉車']] : []),
+              ['t', '07:10 → 08:10 越後湯澤'],
+            ],
+            S['go' + d],
+          ),
+          options(
+            'ret' + d,
+            allowed['ret' + d].filter((v) => v !== 'r0' || S.gear === 'A'),
+            '1/' + d + '回程 · ' + (via(d) ? '越後湯澤發車' : 'GALA直達'),
+          ),
+          msg(
+            '預估' +
+              trains[back(d)][4] +
+              '到上野，' +
+              dinner(d) +
+              (d === 7
+                ? '聚餐。已訂位需自行與店家協調。'
+                : back(d) === 'r3'
+                  ? '在上野吃飯，略過秋葉原。'
+                  : '神田先吃飯，再看體力逛秋葉原。'),
+            false,
+          ),
+        ),
+  );
+}
+const countdown = (d, t) => `<span class="count" data-d="${d}" data-t="${t}"></span>`;
+function ticket(k, d) {
+  const [name, f, to, t, z, p, src] = trains[k],
+    air = k[0] === 's',
+    go = f === U,
+    b = busBack(d),
+    gap = air
+      ? d === 4
+        ? min(t) - min('10:55')
+        : min(t) - min(leaving(d)) - 40
+      : go
+        ? min(t) - min(leaving(d))
+        : k === 'r0'
+          ? min(t) - min('15:15')
+          : min(t) - min(b) - 5;
+  let advice = air
+    ? d === 4
+      ? `距估計落地${gap}分，含入境、取票及移動。先換JR，至少留15分找月台。`
+      : `${leaving(d)}離開住宿，日暮里轉乘估留${gap}分。${plus(z, 17)}左右到報到區。`
+    : go
+      ? leaving(d) + '出門，含步行留' + gap + '分。'
+      : k === 'r0'
+        ? '15:15收板，到站前留' + gap + '分；無回店需求才可選。'
+        : b + '搭藍線，抵達東口後共' + gap + '分，含' + (toStore(d) ? '回店處理及' : '') + '步行轉乘。';
+  let alt = air
+    ? d === 4
+      ? '通關慢就改後班。若已出票，先詢問京成改票。'
+      : '錯過即問下一班，改搭55號仍有機會。157號預估超過報到區目標。'
+    : go
+      ? d === 5
+        ? '07:10發車的Toki 303到站已是08:10，會錯過試裝約定。立即通知店家與教練再改票。'
+        : '改查越後湯澤停靠車，再轉橘線。'
+      : '錯過先找JR窗口處理原座位，重查下一班，通知晚餐店家。';
+  return `<article class="ticket"><div class="between"><b class="flex">${ic('rail')}${name}</b><small>${date(d)}</small></div><div class="stack"><div class="rail"><div><b class="number">${t}</b>${station(f)}</div><small>${min(z) - min(t)}分<br>────→</small><div><b class="number">${z}</b>${station(to)}</div></div>
+ <div class="between dash"><b>月台 ${p}</b>${countdown(d, t)}</div><p class="note">${air ? (d === 4 ? 'Klook去程已購' : '回程另購') + ' · 全車指定席' : '廣域券 · 普通車有自由席，四人建議劃位'}</p><p>${advice}</p><p class="sub">錯過班次　${alt}</p>${row(link(src, '官方時刻'), map(f, '出發站'), map(to, '抵達站'))}</div></article>`;
+}
+function JR() {
+  return stack(
+    `<ol><li>1/4抵達成田T1，南翼下B1找JR EAST Travel Service Center（常規08:30–19:00，南翼下樓左側）。先看Klook憑證是否指定別處，四人帶非日本護照正本及各自憑證。</li><li>核對券面1/5–7連續三日。範圍內JR普通車適用，東京Metro、京成與巴士另付。全程隨身帶護照。</li><li>指定席需先領座席券，周遊券本身不保座。可詢問旅行服務中心、綠色窗口或指定席售票機。出示下列六段，優先1/5去程。無相鄰座可分開坐。</li></ol>`,
+    row(link(69, 'JR條款'), link(70, 'T1櫃檯'), link(22, 'Klook商品'), link(71, '上野站內圖')),
+    head('六段劃位單', tag('4人 × 6段')),
+    '<div class="list">' +
+      join(
+        [5, 6, 7].flatMap((d) =>
+          [out(d), back(d)].map((k) => {
+            const [n, f, to, t, z] = trains[k];
+            return `<div><b>1/${d}　${t}–${z}　${n}</b><br>${station(f)} → ${station(to)}</div>`;
+          }),
+        ),
+      ) +
+      '</div>',
+    copy(
+      '1月5日から7日まで、次の列車の普通車指定席を各4名分お願いします。できれば近くの席を希望します。\n' +
+        [5, 6, 7]
+          .flatMap((d) =>
+            [out(d), back(d)].map((k) => {
+              let [n, f, to, t] = trains[k];
+              return '1/' + d + ' ' + t + ' ' + n + ' ' + f.split(' ')[0] + '→' + to.split(' ')[0];
+            }),
+          )
+          .join('\n'),
+      '複製日文劃位單',
+    ),
+    notes('jr', 'JR票券位置與實際劃位紀錄'),
+  );
+}
+function airGuide() {
+  return stack(
+    `<p>1/4去程已購。成田T1 B1京成窗口或憑證指定機台，依商品顯示QR或電子票並選班次。核對是否含基本運賃與特急費，完整票勿重複刷IC卡。京成上野與JR上野為不同車站。</p><p>1/11新大久保搭山手線外回經池袋到日暮里，轉京成。JR段另付，Skyliner另買四張。成田第1航廈請坐到底站。酷航一般在南翼4樓，出發前再次核對訂單。</p>`,
+    row(link(26, 'Klook商品'), link(25, '京成時刻'), link(66, '酷航航廈'), link(91, '日暮里站圖')),
+    notes('air', '機票與京成憑證存放位置'),
+  );
+}
+function shuttle(d) {
+  const a = busTimes[direction],
+    offset = [6, 5, 3][direction],
+    ref = direction ? busBack(d) : busOut(d);
+  return panel(
+    stack(
+      head('雪場接駁', tag('冬季共通巴士')),
+      row(
+        ...['東口 → GALA', '回東口', '回西口'].map((x, i) =>
+          btn('direction', x, i, 'line', `aria-pressed="${direction === i}"`),
+        ),
+      ),
+      '<div id="nextBus" class="info"></div>',
+      `<p>${['橘線・越後湯澤東口5號站牌', '藍線・往東口，方便回雪具店', '橘線・往西口，與店家不同側'][direction]} · 車程約${offset}分。</p>`,
+      row(
+        ...a.map(
+          (t) =>
+            `<span class="tag ${t === ref ? 'hot' : ''}" style="padding:7px">${t} → ${plus(t, offset)}</span>`,
+        ),
+      ),
+      `<p class="note">2026/12/24–2027/3/22。單次¥100感應付款，不收交通IC。網購一日券也為¥100，出示手機購買畫面。四人每天¥400，三天全搭¥1,200。另有GALA單獨接駁15:40 → 15:50東口，依獨立表。</p>`,
+      row(link(37, '共通PDF'), link(74, '單獨PDF'), link(38, '購一日券'), link(31, '付款規則')),
+      map(E, '東口站牌區'),
+    ),
+  );
+}
+function transfer(d) {
+  if (![9, 11].includes(d)) return '';
+  let moving = d === 9,
+    [name, t, z, from, to, p, src] = localTrain(d);
+  return panel(
+    stack(
+      head('JR山手線 ' + name + ' · ' + date(d)),
+      `<div class="rail"><b class="number">${t}</b><small>約${min(z) - min(t)}分</small><b class="number">≈${z}</b></div>`,
+      `<h3>${station(from)} → ${station(to)}</h3><p>${moving ? '10:00出門，內回經池袋，車程約23分。11:15前完成寄物。若無大櫃，中午聯絡房東，改約13:00後在新大久保站會合，順延下北澤午餐。' : leaving(d) + '出門，外回經池袋、田端，含步行估40分。錯過就搭下班，重算京成轉乘。'}</p><small>月台${p}，普通車不劃位，IC另付。下車時間以JR該站發車時刻近估，實際以現場為準。</small>`,
+      row(
+        route(from, to),
+        link(src, '列車時刻'),
+        link(moving ? 97 : 96, '假日表'),
+        link(moving ? 71 : 90, '出發站'),
+        link(10, 'JR運行'),
+      ),
+    ),
+  );
+}
+function transport(d) {
+  const keys = ski(d) ? [out(d), back(d)] : [4, 11].includes(d) ? [S['air' + d]] : [];
+  return stack(
+    controls(d),
+    transfer(d),
+    keys.length
+      ? grid(...keys.map((k) => ticket(k, d)))
+      : d === 9
+        ? ''
+        : panel(
+            stack(
+              ...dayPlan(d)
+                .filter((x) => x.transport)
+                .map((x) => stack('<b>' + x.t + '　' + x.title + '</b>', x.detail, map(x.place))),
+            ),
+          ),
+    ski(d) ? shuttle(d) : '',
+    skyRisk(d),
+  );
+}
+function skyRisk(d) {
+  return d === 11 && S.air11 === 's157'
+    ? msg('15:23才到車站，估15:40到報到區。建議改選53或55號。')
+    : d === 5
+      ? msg('07:50到站 → 08:00試裝僅10分鐘。需提前確認東口出口、接送及遲到處理。')
+      : '';
+}
+function rail() {
+  return (
+    heading('02 / Tickets', '交通與票券', '時刻表查核於2026/12/27。月台依官方表，當天以電子看板為準。') +
+    dates() +
+    pager() +
+    transport(D) +
+    box('JR廣域券・取票與六段劃位', JR(), D === 4) +
+    box('Skyliner與機場流程', airGuide(), D === 11) +
+    notes('rail' + D, '當天交通備註')
+  );
+}
+const passes = [
+  ['1日＋連續2日', 19500],
+  ['三張單日券', 21000],
+  ['首日已含票，只買2日', 12500],
+  ['現場1日＋2日', 23000],
+];
+function lift() {
+  let n = passes[S.pass][1];
+  return panel(
+    stack(
+      head('四人雪票試算'),
+      `<div class="list">${join(
+        [
+          ['票種', '網購／窗口'],
+          ['成人全日', '¥7,000／8,000'],
+          ['連續二日', '¥12,500／15,000'],
+          ['四小時', '¥6,000／7,500'],
+          ['觀光組合', '¥5,500／6,500'],
+        ].map(([t, p]) => `<div class="between"><b>${t}</b>${p}</div>`),
+      )}</div>`,
+      select(
+        'pass',
+        '成人購票方式',
+        passes.map(([s], i) => [i, s]),
+        S.pass,
+      ),
+      msg(
+        `每人${yen(n)} ≈ ${nt(n * S.rate)}<br><b>四人${yen(4 * n)} ≈ ${nt(n * 4 * S.rate)}</b>　匯率${S.rate}`,
+        false,
+      ),
+      '1/5全日＋1/6起二日，四人較三張單日省¥6,000。若課程已含首日才改只買二日。四小時不足6小時課；觀光組合不供整日滑雪。',
+      `<p>Gondola是連接山腳與山上チアーズ的封閉式纜車，Chairlift是雪道旁吊椅。滑雪全日與二日券含兩者，另購觀光券沒有必要。JR周遊券不代替雪票。</p><p>先核對雪況、連日效期、改退與教練票。官網轉Webket，依訂單將QR存入手機，到Cowabunga對應機台換票，二日券留到隔日。至少提早15分鐘操作，若憑證另有說明依其為準。本次未核實更便宜且適用三天的單買優惠。第三方住宿套票與已有住宿重疊，勿只看折扣。</p>`,
+      row(link(41, '價格表'), link(40, 'Webket入口'), link(42, 'WAmazing比價')),
+      btn('addpass', '帶入預算的雪票欄位', '', 'primary'),
+    ),
+  );
+}
+const conditions = () =>
+  row(link(68, '氣象廳'), link(10, 'JR運行'), link(43, '雪場公告'), link(11, '雪場影像'));
+function snow() {
+  return (
+    heading('03 / GALA Yuzawa', '滑雪專區', '1/5試裝與教練課 · 1/6、1/7自由滑雪') +
+    row(...[5, 6, 7].map((d) => btn('day', date(d), d, 'line', `aria-pressed="${d === D}"`))) +
+    row(
+      btn('jump', '雪票試算', 'lift', 'soft'),
+      btn('jump', '雪具與課程', 'coach', 'soft'),
+      btn('jump', '切換方案', 'logistics', 'soft'),
+    ) +
+    conditions() +
+    msg(
+      '每日早上、午餐及收板前核對最後下行。12/27公告的08:00–17:00、末次上行16:00只適用當天。1月指定日末班尚待確認。',
+    ) +
+    shuttle(D) +
+    '<div id="logistics">' +
+    controls(D) +
+    '</div>' +
+    panel(stack(head(date(D) + '雪場流程', nav('rail', '看車票')), timeline(D))) +
+    '<div id="coach">' +
+    grid(
+      panel(
+        stack(
+          head('JapSnow・越後湯澤'),
+          '08:00–18:00・新潟県南魚沼郡湯沢町湯沢3-3-18。JR東口出站步行約3分鐘。官網有收費接送，是否適用本次、車位、集合點與過夜寄放都未確認。',
+          row(
+            map(JS, '店家定位'),
+            map('新潟県南魚沼郡湯沢町湯沢3-3-18', '地址備案'),
+            copy(JS, '日文地址'),
+            link(28, '課程與接送'),
+          ),
+          copy(
+            '1月5日8時に4人で試着し、10時にGALAでレッスンがあります。送迎、集合場所、用具の夜間保管と最終返却時間を確認できますか？',
+            '複製日文詢問',
+          ),
+          notes('lesson', '教練集合、下課點與接送紀錄'),
+        ),
+      ),
+      panel(
+        stack(
+          head('1/5兩個時間關卡'),
+          '<b>08:00 → 10:00</b>試裝45–60分後只剩5分鐘或錯過08:50車。建議先安排能確認的接送。08:56到雪場剩64分，09:26到只剩34分，若山上集合風險高。',
+          '<b>16:00 → 18:00</b>若山上結束，先請教練倒推下山時間。17:05藍線到東口後約剩50分。若錯過勿等到17:35才聯絡，先問店家能否接送或改還裝時間。必要時提早結束滑行。',
+        ),
+      ),
+    ) +
+    '</div><div id="lift"></div>' +
+    grid(
+      lift(),
+      stack(
+        panel(
+          stack(
+            head('初學者練習區'),
+            '中央區メロディ約350m。エーデルワイス全長約1,600m，下段較緩，上段有髮夾彎與窄道。先問教練與巡邏員當日可用路線，勿經關閉雪道下山。',
+            link(73, '官方雪道圖與分級'),
+          ),
+        ),
+        box(
+          '強風、停駛或課程更動',
+          stack(
+            '未出發：先聯絡教練與租借店，確認JR後再決定。改逛上野、御徒町或秋葉原室內商場。',
+            '已到站：留在越後湯澤站內CoCoLo湯沢，核對回程與歸還方式。在山上遵從巡邏員指示，不自行找路。',
+            '保留訂單及停駛證明，各平台分別查退改，不保證退款。',
+            row(map('CoCoLo湯沢'), map('PARCO_ya 上野')),
+          ),
+        ),
+        box('雪場裝備清單', checkGroup('雪場裝備')),
+      ),
+    )
+  );
+}
+
+function status(a, n = now()) {
+  const live = n.raw === a[0].d,
+    current = live
+      ? a.find((x, i) => !S.done[x.id] && x.t <= n.t && n.t < (x.end || a[i + 1]?.t || plus(x.t, 30)))
+      : null,
+    future = a.filter((x) => !S.done[x.id] && (n.raw < x.d || (live && x.t > n.t)));
+  return { current, next: future[0], ride: future.find((x) => x.transport) };
+}
+// The command explicitly sets the requested state, even if a tap is repeated.
+function completionButton(x) {
+  const completed = !!S.done[x.id];
+  const action = completed ? '取消完成' : '標為完成';
+  return btn(completed ? 'undoDone' : 'done', action, x.id, 'line completion',
+    `aria-label="${action}，${x.t} ${esc(x.title)}"`);
+}
+function completedPreview(events) {
+  const completed = Object.keys(S.done).filter(id => S.done[id])
+    .reverse().map(id => events.find(x => x.id === id)).filter(Boolean);
+  if (!completed.length) return '';
+  const item = x => `<div class="finished-row"><div><small>${x.t} · 已完成</small><br><b>${esc(x.title)}</b></div>${completionButton(x)}</div>`;
+  return '<div class="stack">' + item(completed[0]) +
+    (completed.length > 1 ? box('其他已完成行程（' + (completed.length - 1) + '）',
+      '<div class="list">' + join(completed.slice(1).map(item)) + '</div>') : '') + '</div>';
+}
+function timeline(d, short = false) {
+  const a = dayPlan(d),
+    { current, next } = status(a),
+    cut = current || next;
+  const rows = !short ? a : cut ? a.slice(a.indexOf(cut)).filter(x => !S.done[x.id]).slice(0,3)
+    : a.filter(x => !S.done[x.id]).slice(-3);
+  return (
+    (short ? completedPreview(a) : '') +
+    (rows.length ? '<div>' : '<div class="ok">本日行程已全部完成</div><div>') +
+    join(
+      rows.map((x) => {
+        const done = S.done[x.id],
+          live = x === current ? '進行中' : x === next ? '下一站' : '',
+          at = x.type === '固定' || x.type === '限時',
+          show = !compact || short;
+        return `<div class="event ${done ? 'done' : live ? 'active' : ''}" id="e${x.id}"><time>${x.t}${x.end ? '<small>至' + x.end + '</small>' : ''}</time><span class="dot"></span><div>
+ ${done ? tag('已完成') : live ? tag(live, true) + ' ' : ''}${x.type ? tag(x.type, at) : ''}<h3>${x.title}</h3>${show ? '<p>' + x.detail + '</p>' : ''}
+ <div class="row">${x.place ? map(x.place, '導航') : ''}${completionButton(x)}${show && !short && x.place ? round('copy', 'copy', '複製地名', x.place) : ''}</div></div></div>`;
+      }),
+    ) +
+    '</div>'
+  );
+}
+function hotelCard(i, day = 0) {
+  const explanation = i
+    ? '房東回覆1/9可在13:00後於新大久保站會合。中午先傳訊約時間，到站前20–30分鐘再通知。原訂入住18:00–22:00，11:00前退房。1/11退房後寄放須另問。'
+    : '上野／御徒町。現有地址只到街區，導航為附近位置。須另取完整門牌，核對退房與寄物。';
+  return panel(
+    stack(
+      head((day === 11 ? '退房' : day ? '今晚' : '住宿') + ' · ' + HN[i], tag(i ? '1/9–11' : '1/4–9')),
+      `<p>${HJ[i]}</p><small>${H[i]}</small><p class="note">${explanation}</p>`,
+      i ? row(map(OK,'會合車站'),copy('Hi Steven, we plan to meet you at Shin-Okubo Station at around 6 pm today. Would that work for you? We will message you again 20–30 minutes before we arrive. Thank you!', '複製傍晚會合詢問')) : '',
+      row(map(H[i], i ? '住宿' : '街區'), copy(H[i], '地址'), copy(HJ[i], '日文')),
+    ),
+  );
+}
+function meals(d) {
+  const ids = mealIds(d),
+    first = food.find((x) => x.id === ids[0]);
+  return panel(
+    stack(
+      head('當日餐飲', btn('dining', '看餐廳', d, 'soft')),
+      `<b>建議${dinner(d)} · ${first.name}</b><small>${states[res(first)]}</small>${S.notes['book' + first.id] ? '<p class="papertext">' + esc(S.notes['book' + first.id]) + '</p>' : ''}`,
+      row(
+        ...ids.map((id) => {
+          let x = food.find((x) => x.id === id);
+          return map(x.jp, x.name);
+        }),
+      ),
+      `<small>${d === 10 ? '午餐魚米，晚餐沒位先查道玄坂其他和牛店，或改壽司。' : d === 11 ? '備案為站內外帶，別延誤取行李。' : '主選客滿就改同區備案。'}未確認的店不代表仍在營業。</small>`,
+    ),
+  );
+}
+function estimate(d) {
+  const [, , , , , lo, hi] = info[d];
+  return stack(
+    head('當日預留', nav('budget', '記帳')),
+    `<b>${yen(lo)}–${yen(hi)}／人</b><p class="note">約${nt(lo * S.rate)}–${nt(hi * S.rate)}，餐飲及市區零星交通概估。另計機酒、機場交通、周遊券、滑雪、門票與購物。未自動列入帳本。</p>`,
+  );
+}
+function itinerary() {
+  const d = D,
+    v = info[d];
+  return (
+    heading('01 / Itinerary', '八天行程', '時間軸採日本時間，台灣機場時刻另列。') +
+    dates() +
+    pager() +
+    stack(head(v[0], tag('DAY ' + pad(d - 3))), v[2], msg('出發提醒　' + leaving(d) + '　' + v[4])) +
+    (ski(d) || [4, 11].includes(d)
+      ? box('調整交通方案 · ' + (ski(d) ? trains[back(d)][0] : trains[S['air' + d]][0]), controls(d))
+      : '') +
+    (d === 11 ? skyRisk(d) : '') +
+    `<div class="grid split"><div class="flow">${panel(head('當日時間軸', btn('compact', compact ? '展開詳情' : '收合詳情', '', 'line')) + timeline(d))}${notes('day' + d, '1/' + d + '行程備註')}</div><div class="flow">${nav('rail', ic('rail') + '當日交通與備案', 'primary')}${ski(d) ? nav('ski', ic('ski') + '滑雪接駁') : ''}${meals(d)}${hotelCard(+(d >= 9), d)}${panel(estimate(d))}${box(v[7] + '購物動線', walk(v[7]))}${d === 9 ? box('新宿夜間備案', walk('新宿')) : d === 8 ? box('表參道選物', walk('表參道')) : ''}</div></div>`
+  );
+}
+function checkItem(t) {
+  let i = todo.indexOf(t);
+  return `<label class="check"><input type="checkbox" data-check="${i}" ${S.checks[i] ? 'checked' : ''}><span>${t}</span></label>`;
+}
+function checkGroup(k) {
+  return '<div class="list">' + join(tasks[k].map(checkItem)) + '</div>';
+}
+function progress() {
+  const n = todo.filter((t, i) => S.checks[i]).length;
+  return stack(
+    head('行前準備', tag(n + ' / ' + todo.length)),
+    `<progress aria-label="準備進度" value="${n}" max="${todo.length}"></progress>`,
+  );
+}
+function checklist() {
+  return (
+    heading('07 / Checklist', '準備清單') +
+    progress() +
+    row(btn('copylist', '複製清單', '', 'soft'), btn('reset', '重設勾選', '', 'line')) +
+    '<div class="grid">' +
+    join(Object.keys(tasks).map((k) => panel(head(k) + checkGroup(k)))) +
+    '</div>' +
+    notes('custom', '其他準備事項')
+  );
+}
+function home() {
+  const n = now(),
+    d = n.d,
+    pre = n.raw < 4,
+    post = n.raw > 11,
+    events = dayPlan(d),
+    { current, next, ride } = status(events, n),
+    due = todo.filter((t, i) => !S.checks[i]).slice(0, 3),
+    nextday = !next && d < 11 ? dayPlan(d + 1).find((x) => !S.done[x.id]) : null,
+    target = next || nextday,
+    vehicle = ride || (!post && d < 11 ? dayPlan(d + 1).find((x) => x.transport && !S.done[x.id]) : null),
+    v = info[d];
+  return `<section class="hero ${pre || post ? '' : 'live'}">${landscape()}<div class="ey">Tokyo　/　Yuzawa　·　2027</div><h1>東京畢業旅行</h1><p>1月4日 — 11日　·　8天7夜　·　4人</p><div class="ribbon">${pre ? '距離出發 <b>' + (4 - n.raw) + '</b> 天' : post ? '旅程已結束' : '旅行第 <b>' + (d - 3) + '</b> 天'}</div></section>
+ <div class="stack">${head((pre ? '首日預覽' : post ? '最後一天回顧' : '今日行程') + ' · ' + date(d), btn('today', '完整行程' + ic('arrow'), '', 'line'))}${dates(d)}</div>
+ <div class="grid split"><div class="flow">
+ ${panel(stack(`<div class="between"><h2>${v[0]}</h2>${tag(post ? '行程回顧' : d === 4 ? '台灣時間' : '建議出門', true)}</div><div class="number">${leaving(d).slice(0, 5)}<span style="font:600 14px system-ui">　${d === 4 ? '前抵達桃園機場' : d === 11 ? '離開住宿往機場' : '出發'}</span></div><p>${v[2]}</p>`, msg(v[4]), current ? `<b>目前　${current.title}</b>` : '', target && target.id === vehicle?.id ? '' : target ? `<div class="between rule"><div><div class="ey">下一個未完成 · 1/${target.d} JST</div><h3>${target.t}　${target.title}</h3></div>${map(target.place, '導航')}</div>` : '<b>本日無後續安排</b>', vehicle ? `<div class="info stack"><div class="between"><b class="flex">${ic('rail')}${target?.id === vehicle.id ? '下一站・交通' : '下一段交通'}</b>${countdown(vehicle.d, vehicle.t)}</div><h3>${vehicle.d === n.raw ? '' : '1/' + vehicle.d + '　'}${vehicle.t}　${vehicle.title}</h3><span>${vehicle.detail}</span>${row(map(vehicle.place, '導航'), btn('railDay', '交通與備案' + ic('arrow'), vehicle.d, 'line'))}</div>` : '', row(map(d === 4 ? N : ski(d) ? U : d >= 9 ? OK : '上野駅', '車站'), map(H[+(d >= 9)], '住宿'), btn('dining', '找餐廳', d, 'soft'), nav('ski', '滑雪接駁'))))}
+ <div id="preview">${panel(head('行程速覽', btn('today', '查看全部', '', 'soft')) + timeline(d, true))}</div></div>
+ <div class="flow">${panel(progress() + (due.length ? '<div class="list">' + join(due.map(checkItem)) + '</div>' : '全部完成') + nav('check', '查看準備清單' + ic('arrow'), 'line'))}
+ ${panel(stack(head('出發前查詢'), conditions(), '<small>開啟官網查看最新狀況，車次倒數依計畫時間。</small>'))}
+ ${hotelCard(+(d >= 9), d)}${meals(d)}</div></div>`;
+}
+function essentials() {
+  const phrases = [
+    ['找月台', 'この列車は何番線から出ますか？'],
+    ['東口', '越後湯沢駅の東口はどちらですか？'],
+    ['寄放行李', 'チェックイン前に荷物を預けてもいいですか？'],
+    ['教練集合', '集合場所は山麓ですか、山頂ですか？'],
+    ['末班下山', '下りゴンドラの最終は何時ですか？'],
+    ['四人候位', '4人です。同じテーブルで何分待ちますか？'],
+    ['救護', 'けがをしました。救急車を呼んでください。'],
+    ['語言協助', '中国語の通訳をお願いします。'],
+  ];
+  return (
+    heading('08 / Essentials', '住宿與急用') +
+    msg('日本警察110，消防／救護119。報案時先說位置與狀況。在雪場先通知巡邏員。') +
+    row(
+      ...[
+        ['110', '警察'],
+        ['119', '消防救護'],
+        ['05038162787', 'JNTO旅客熱線'],
+      ].map(([n, t]) => `<a href="tel:${n}">${t} ${n}</a>`),
+      link(67, 'JNTO官方說明'),
+      link(95, 'JNTO日語資源'),
+    ) +
+    stack('旅客熱線全年24小時，提供中文等語言支援。GALA服務電話025-785-6543。', conditions()) +
+    grid(hotelCard(0), hotelCard(1)) +
+    notes('stay', '房東聯絡方式與寄物備註（匯出時會一併分享）') +
+    panel(
+      stack(
+        head('酷航 · 成田T1南翼'),
+        '1/4 TR866　桃園06:50（台灣）起飛，成田約10:55。',
+        '1/11 TR875　成田19:45起飛，桃園約22:55（台灣）。',
+        '抵達時刻沿用原案估計。T1南翼4樓報到，實際時刻與航廈請核對電子機票。',
+        row(link(66, '酷航航廈'), map(N), nav('rail', '交通票券')),
+      ),
+    ) +
+    panel(
+      head('旅途日語') +
+        '<div class="list">' +
+        join(
+          phrases.map(
+            ([t, j]) =>
+              `<div class="head"><div><small>${t}</small><p lang="ja">${j}</p></div>${round('copy', 'copy', '複製' + t, j)}</div>`,
+          ),
+        ) +
+        '</div>',
+    )
+  );
+}
+// Ledger amounts normalized per person in TWD. Unknown inputs stay null.
+const amount = (x) => (x.n === null ? null : (x.n * (x.unit === 'JPY' ? S.rate : 1)) / (x.all ? 4 : 1)),
+  mult = () => (S.group ? 4 : 1),
+  total = (l = S.ledger) => l.reduce((a, x) => a + (amount(x) ?? 0), 0),
+  sumText = (l) => (l.some((x) => x.n !== null) ? nt(total(l) * mult()) : '待輸入'),
+  missing = (l) => l.filter((x) => x.n === null).length;
+function budget() {
+  const l = S.ledger,
+    x = l.find((x) => x.id === edit) || { name: '', d: D, k: 0, n: null, unit: 'JPY' },
+    m = mult(),
+    val = total() * m;
+  const pending = missing(l),
+    metric = (title, n) => stack('<small>' + title + '</small><b style="font-size:21px">' + n + '</b>');
+  return (
+    heading(
+      '06 / Budget',
+      '旅行預算',
+      '以新台幣結算，切換人數按四人均分。匯率為手動試算，空白金額不納入加總。',
+    ) +
+    panel(
+      stack(
+        row(
+          ...['每人', '四人合計'].map((a, i) =>
+            btn('group', a, i, 'line', `aria-pressed="${+S.group === i}"`),
+          ),
+        ),
+        `<form id="settings" class="fields"><label>¥1折合NT$<input name="rate" type="number" step="any" min="0.000001" max="10" required value="${S.rate}"></label><label>每人總預算NT$<input name="limit" type="number" min="0" max="10000000000" step="any" value="${S.limit ?? ''}" placeholder="待輸入"></label><button class="wide primary">更新匯率與預算</button></form>`,
+        `<div class="fields rule">${metric('已列支出（含未付）', sumText(l)) + metric('暫餘預算', S.limit == null ? '待設預算' : nt(S.limit * m - val)) + metric('已付款', sumText(l.filter((x) => x.paid))) + metric('尚未付款', sumText(l.filter((x) => !x.paid)))}</div>`,
+        msg(
+          `目前按${S.group ? '四人' : '每人'}計算 · ${pending}筆金額待填（已付${missing(l.filter((x) => x.paid))}筆）。餘額未扣未知或未建項目；每日行程預估不自動入帳。`,
+          !!pending,
+        ),
+      ),
+    ) +
+    `<div class="grid"><form class="panel stack" id="entry"><h2>${edit ? '編輯' : '新增'}支出</h2><label>名稱<input name="title" required maxlength="120" value="${esc(x.name)}"></label><div class="fields">${
+      select(
+        'entryDay',
+        '歸屬日期',
+        days.map((d) => [d, date(d)]),
+        x.d,
+      ) +
+      select(
+        'category',
+        '類別',
+        types.map((s, i) => [i, s]),
+        x.k,
+      )
+    }<label>原始金額<input type="number" name="amount" step="any" min="0" max="10000000000" placeholder="待輸入" value="${x.n ?? ''}"></label>${select('currency', '幣別', ['JPY', 'TWD'], x.unit)}</div>${select(
+      'scope',
+      '輸入基準',
+      [
+        [0, '每人單價'],
+        [1, '四人總額'],
+      ],
+      +!!x.all,
+    )}<label class="check"><input name="paid" type="checkbox" ${x.paid ? 'checked' : ''}><span>已付款</span></label><button class="primary">儲存支出</button>${edit ? row(btn('cancel', '取消編輯', '', 'line'), btn('delete', '刪除此筆', edit, 'line hot')) : ''}</form>
+ ${panel(head('每日支出') + summaryRows(days.map((d) => [date(d), l.filter((x) => x.d === d)])) + box('按類別加總', summaryRows(types.map((t, i) => [t, l.filter((x) => x.k === i)]))))}</div>` +
+    panel(
+      head('支出明細', tag(l.length + '筆')) +
+        '<div class="list">' +
+        join(
+          [...l]
+            .sort((a, b) => a.d - b.d)
+            .map(
+              (x) =>
+                `<div class="between"><div><b>1/${x.d}　${esc(x.name)}</b><p class="sub">${types[x.k]} · ${x.paid ? '已付' : '未付'} · ${x.all ? '四人' : '每人'}原額${x.n === null ? '待填' : x.unit === 'JPY' ? yen(x.n) : nt(x.n)}</p></div>${row('<b>' + sumText([x]) + '</b>', btn('edit', '編輯', x.id, 'line'))}</div>`,
+            ),
+        ) +
+        '</div>',
+    )
+  );
+}
+function summaryRows(rows) {
+  return (
+    '<div class="list">' +
+    join(
+      rows.map(
+        ([t, a]) =>
+          `<div class="between"><span>${t}</span><b>${a.length ? sumText(a) : '未列支'}${missing(a) ? ' · ' + missing(a) + '待填' : ''}</b></div>`,
+      ),
+    ) +
+    '</div>'
+  );
+}
+
+const sources = [
+  [
+    '鐵路與機場',
+    '已核對JR的2027年1月運行日曆、停靠時間及所列月台，六個候選車次1/5–7均列運行。京成按平日與假日表，異動以現場為準。非即時餘位。',
+    [
+      [29, 'Tanigawa 73'],
+      [30, 'Toki 303'],
+      [33, 'Tanigawa 86'],
+      [34, 'Toki 330'],
+      [35, 'Toki 332'],
+      [36, 'Toki 334'],
+      [25, '京成時刻'],
+      [23, 'JR廣域券'],
+      [69, '周遊券條款'],
+      [70, '成田T1取票處'],
+      [66, '酷航航廈'],
+      [10, 'JR新幹線運行'],
+    ],
+  ],
+  [
+    '雪場與接駁',
+    '核對2026–27票價、共通巴士與單獨接駁。1/5–7各日開放雪道、纜車與最後下行尚待確認。JapSnow營業時間與地址見店方頁，地圖短鏈由旅客提供。',
+    [
+      [31, 'GALA交通'],
+      [37, '接駁PDF'],
+      [32, 'NASPA英文表'],
+      [74, '單獨表'],
+      [41, '雪票票價'],
+      [40, '線上購票'],
+      [73, '雪道地圖'],
+      [43, '當日公告'],
+      [28, 'JapSnow課程'],
+      [21, '雪具店定位'],
+    ],
+  ],
+  [
+    '購票限制',
+    '已買去程Skyliner與周遊券。商品頁不代表個人憑證，取票窗口、預劃位、退改、付款金額仍待核對。',
+    [
+      [22, 'Klook廣域券'],
+      [26, 'Klook Skyliner'],
+    ],
+  ],
+  [
+    '連休與生活',
+    '1/11成人之日，1/9–11三連休。提早查桌位與寄物，大型商場、個別櫃位與餐廳可能各自調整。',
+    [
+      [75, '日本內閣府'],
+      [87, '明治神宮'],
+      [72, 'SHIBUYA SKY'],
+      [68, '氣象廳'],
+      [67, 'JNTO急用'],
+    ],
+  ],
+  [
+    '餐廳與服飾',
+    '店頁個別附上出處。營業時間為平常或所列星期，年初特別營業待核。食べログ與Hot Pepper分數及人數為查閱快照，不跨平台比較。未列來源是原案候選，請先核對。部分官網會拒絕自動連線；若開啟失敗，可複製日文或地址搜尋。',
+    [
+      [44, '牛勢套餐'],
+      [65, '取消規定'],
+      [53, '韓の台所套餐'],
+      [52, '韓の台所官網'],
+      [48, 'SAMURAI'],
+      [57, 'BEAMS PLUS'],
+      [58, 'FUTURE ARCHIVE'],
+      [61, 'JUNYA'],
+      [62, 'FREAK’S STORE'],
+    ],
+  ],
+];
+function refs() {
+  return (
+    heading(
+      '09 / Field notes',
+      '查證與備忘',
+      '資料核對日2026/12/27。所有時刻為當地時刻表或明示的估計，不代表當日保證運行。',
+    ) +
+    msg('仍待確認：四人劃位、票券規則、教練集合及下山、接送與寄放、東上野完整地址、上午及退房後的寄物、SKY與餐廳。') +
+    nav('check', '查看未完成項目') +
+    join(sources.map(([t, p, a]) => panel(stack(head(t), p, row(...a.map(([i, n]) => link(i, n))))))) +
+    notes('tickets', '重要憑證存放位置（請勿輸入護照號碼、卡號或QR）') +
+    notes('memo', '全程備忘') +
+    box(
+      '如何維護這份手冊',
+      stack(
+        '先在交通頁調整寄放、班次與機場車，再到行程查看結果。建議時段更新不會修改實際訂單。遇臨時異動請在各日備註留下新資訊。',
+        '瀏覽器自動保存需要本機儲存權限。同一檔案換路徑或裝置可能讀不到原資料。更新前先匯出。',
+        '修改HTML前先另存副本。搜尋info、dayPlan、trains、busTimes、food、stores、tasks與URLS即可修改資料。請保留ID與清單順序，改時刻後重新核對轉乘。',
+      ),
+    )
+  );
+}
+function more() {
+  return (
+    heading('Tools / v4.0.1', '更多工具') +
+    `<div class="grid">${join(
+      Object.keys(names)
+        .slice(3, -1)
+        .map((k) => btn('page', ic(k) + '<span>' + names[k] + '</span>' + ic('arrow'), k, 'line navitem')),
+    )}</div>` +
+    panel(
+      stack(
+        head('本機備份與分享'),
+        '換手機或更新檔案前，先匯出JSON保存目前進度。匯入會覆蓋這台裝置的紀錄，請先備份。',
+        box('如何備份、還原或分享？', stack(
+          '<b>1　匯出JSON</b>下載Tokyo-2027-v4.json，保存班次選擇、行程進度、清單、收藏、訂位紀錄、備註與帳本。',
+          '<b>2　匯入備份</b>用新裝置開啟v4網站，進入「更多工具」，選擇剛才的JSON檔並確認。匯入會整份取代，不會合併。',
+          '<b>3　分享給同行者</b>傳送網站檔或網址，再提供JSON讓對方匯入。之後各自修改，不會即時同步。',
+          '<b>列印／另存PDF</b>產生當下的紙本行程。PDF不能匯回網站，還原進度請用JSON。'
+        )),
+        row(
+          btn('export', '匯出JSON', '', 'primary'),
+          btn('import', '匯入備份', '', 'line'),
+          btn('print', '列印／另存PDF', '', 'line'),
+        ),
+        '<input hidden id="file" type="file" accept=".json,application/json">',
+        msg(
+          '備份與列印包含私人備註及金額。儲存前請檢查內容，勿存護照號碼、信用卡或票券QR。使用私人瀏覽、系統預覽或更換路徑時，本機紀錄可能無法保留。',
+          false,
+        ),
+      ),
+    ) +
+    box(
+      '離線操作與版本說明',
+      stack(
+        '請先下載完整HTML，用可執行JavaScript的瀏覽器開啟。行程、接駁、清單、帳本及日文可以離線使用。外部地圖、預約及動態資訊需連線。',
+        '跨日以東京時間更新首頁。日期列可預覽其他日子。機場交通與JR車次是計畫時刻，電子看板優先。本次修正版可沿用v4的JSON備份。換裝置或開啟不同路徑的檔案時，請先匯出備份。',
+        nav('refs', '查看資料來源'),
+      ),
+    )
+  );
+}
+function printView() {
+  const article = (t, p) => `<article><b>${esc(t)}</b><p class="papertext">${esc(p)}</p></article>`;
+  $('print').innerHTML =
+    join(
+      days.map(
+        (d) =>
+          `<section><small>東京・越後湯澤 2027　/　JST　/　DAY ${d - 3}</small><h1>${date(d)} ${info[d][0]}</h1><p>${leaving(d)}　${info[d][4]}</p><p>${HJ[+(d >= 9)]}　${H[+(d >= 9)]}</p>${join(dayPlan(d).map((x) => article((S.done[x.id] ? '✓ ' : '') + x.t + (x.end ? '–' + x.end : '') + '　' + x.title, x.detail + '　' + x.place)))}${S.notes['day' + d] ? article('備註', S.notes['day' + d]) : ''}<p>每人預留${yen(info[d][5])}–${yen(info[d][6])}（餐飲與市區零星交通）</p></section>`,
+      ),
+    ) +
+    '<section><h1>緊急與備忘</h1>' +
+    article(
+      '警察110　消防救護119　JNTO 050-3816-2787',
+      'GALA 025-785-6543。JapSnow東口步行約3分，08:00–18:00。滑雪當日確認最後下行。',
+    ) +
+    join(
+      busTimes.map((a, i) =>
+        article(['東口橘線往GALA +6分', 'GALA藍線回東口 +5分', 'GALA橘線回西口 +3分'][i], a.join('　')),
+      ),
+    ) +
+    join(
+      Object.entries(S.notes).map(([k, v]) =>
+        article(
+          {
+            jr: 'JR',
+            air: '機場',
+            tickets: '票券',
+            lesson: '教練',
+            stay: '住宿',
+            memo: '全程',
+            custom: '清單',
+          }[k] || k,
+          v,
+        ),
+      ),
+    ) +
+    '<h2>行前清單</h2>' +
+    join(todo.map((x, i) => '<p>' + (S.checks[i] ? '☑ ' : '□ ') + x + '</p>')) +
+    '</section>' +
+    '<section><h1>餐廳與收藏</h1>' +
+    join(
+      food.map((x) =>
+        article(
+          x.jp + '　' + states[res(x)],
+          x.ds.map((d) => '1/' + d + ' ' + when(x, d)).join('、') + '　' + x.hours + '　' + (x.cancel || ''),
+        ),
+      ),
+    ) +
+    join(stores.filter((x) => S.fav[x.id]).map((x) => article(x.name, x.addr + ' ' + x.hours))) +
+    '</section><section><h1>帳本</h1>' +
+    article(
+      S.group ? '四人' : '每人',
+      sumText(S.ledger) + '，另有' + missing(S.ledger) + '筆未填，採匯率' + S.rate,
+    ) +
+    join(
+      S.ledger.map((x) => article('1/' + x.d + ' ' + x.name, (x.paid ? '已付 ' : '未付 ') + sumText([x]))),
+    ) +
+    '</section>';
+}
+function results() {
+  const q = $('query').value.trim().toLowerCase(),
+    items = [],
+    push = (p, t, s = '', d = '', id = '') => items.push([p, t, s, d, id]);
+  Object.entries(names).forEach(([k, v]) => push(k, v));
+  days.forEach((d) => {
+    push('days', date(d) + info[d][0], info[d].join(' '), d);
+    dayPlan(d).forEach((x) =>
+      push('days', '1/' + d + ' ' + x.t + ' ' + x.title, x.detail + x.place + x.end, d, 'e' + x.id),
+    );
+  });
+  [...food, ...stores].forEach((x) =>
+    push(x.ds ? 'food' : 'shop', x.name, x.jp + x.area + x.type + x.desc, '', 'p-' + x.id),
+  );
+  todo.forEach((t) => push('check', t));
+  sources.forEach(([t, p, a]) => push('refs', t, p + a.flat().join(' ')));
+  for (const [k, v] of Object.entries(S.notes))
+    if (v)
+      push(
+        k.startsWith('book')
+          ? 'food'
+          : k.startsWith('day')
+            ? 'days'
+            : k === 'jr' || k === 'air' || k.startsWith('rail')
+              ? 'rail'
+              : k === 'lesson'
+                ? 'ski'
+                : k === 'stay'
+                  ? 'hotel'
+                  : k === 'custom'
+                    ? 'check'
+                    : 'refs',
+        '備註 · ' + v,
+        '',
+        Number(k.match(/\d+/)?.[0]) || '',
+        k.startsWith('book') ? 'p-' + k.slice(4) : '',
+      );
+  for (const x of S.ledger) push('budget', x.name, types[x.k]);
+  for (const [k, v] of Object.entries(walks)) push('shop', k + '散步', v.join(' '), '', 'walk' + k);
+  push('hotel', '住宿、電話與日文', H.join(' ') + HJ.join(' ') + '110 119 05038162787 酷航 航廈 救護');
+  push(
+    'ski',
+    '雪票、纜車、接駁與寄放',
+    'JapSnow 教練 巴士 GALA Lift Gondola QR ' + busTimes.flat().join(' '),
+  );
+  push(
+    'rail',
+    'Klook取票、JR Pass、Skyliner與劃位',
+    '周遊券 指定席 兌換 ' + Object.values(trains).flat().join(' '),
+  );
+  push('more', '匯出、匯入與列印', 'JSON PDF 備份');
+  push('budget', '匯率與支出');
+  push('refs', '天氣與運行查詢');
+  const r = items.filter(([p, t, s]) => (t + ' ' + s + ' ' + names[p]).toLowerCase().includes(q));
+  $('results').innerHTML =
+    join(
+      r
+        .slice(0, q ? 65 : 11)
+        .map(([p, t, s, d, id]) =>
+          btn('hit', esc(t) + ' <small> · ' + names[p] + '</small>', [p, d, id].join('|'), 'result'),
+        ),
+    ) || '查無結果，試試地區或日文店名。';
+}
+const pages = {
+  home,
+  days: itinerary,
+  rail,
+  ski: snow,
+  food: () => explore(true),
+  shop: () => explore(false),
+  budget,
+  check: checklist,
+  hotel: essentials,
+  refs,
+  more,
+};
+let last = '',
+  lastPage = '';
+function tick() {
+  const n = now();
+  $('clock').textContent = n.md + '　' + n.t;
+  if (
+    last !== n.stamp + n.t &&
+    last &&
+    ['home', 'days', 'ski'].includes(page) &&
+    !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName) &&
+    !$('search').open
+  ) {
+    render(false);
+    return;
+  }
+  last = n.stamp + n.t;
+  document.querySelectorAll('.count').forEach((el) => {
+    let diff = (+el.dataset.d - n.raw) * 1440 + min(el.dataset.t) - min(n.t);
+    el.textContent =
+      diff < 0
+        ? '已過計畫時間'
+        : diff === 0
+          ? '預定現在出發'
+          : diff >= 1440
+            ? '1/' + el.dataset.d + '計畫班次'
+            : '預定還有' + (diff >= 60 ? Math.floor(diff / 60) + '時' : '') + (diff % 60) + '分';
+  });
+  if ($('nextBus')) {
+    let next = busTimes[direction].find((t) => t > n.t);
+    $('nextBus').textContent =
+      n.raw !== D
+        ? '1/' + D + '計畫時刻・非即時動態'
+        : next
+          ? '依表下一班 ' + next + '，約' + (min(next) - min(n.t)) + '分後。請看現場公告。'
+          : '本方向共通巴士表已無後班，請洽現場人員。';
+  }
+}
+function render(top = true) {
+  const trigger = document.activeElement,
+    keepFocus =
+      !top && trigger && trigger.matches('button,select,input')
+        ? [...document.querySelectorAll('button,select,input')].indexOf(trigger)
+        : -1;
+
+  const keep = lastPage === page && !top,
+    scroll = scrollY,
+    expanded = keep ? [...document.querySelectorAll('main details')].map((e) => e.open) : [];
+  last = '';
+  lastPage = page;
+  document.documentElement.toggleAttribute('data-dark', S.dark);
+  if (page === 'home') D = now().d;
+  if (page === 'ski' && !ski(D)) D = ski(now().d) ? now().d : 5;
+  navbars();
+  $('main').innerHTML = '<div class="flow">' + pages[page]() + '</div>';
+  if (keep)
+    document.querySelectorAll('main details').forEach((e, i) => {
+      if (i < expanded.length) e.open = expanded[i];
+    });
+  if (top) {
+    $('main').focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  } else {
+    window.scrollTo(0, scroll);
+    const restore = document.querySelectorAll('button,select,input')[keepFocus];
+    if (
+      restore &&
+      trigger.tagName === restore.tagName &&
+      trigger.dataset.act === restore.dataset.act &&
+      trigger.dataset.field === restore.dataset.field
+    )
+      restore.focus({ preventScroll: true });
+  }
+  tick();
+}
+function show(p, d, filter = {}) {
+  if (p === 'home') {
+    D = now().d;
+  } else if (d && days.includes(+d)) D = +d;
+  if (p === 'ski' || p === 'rail') direction = ski(D) && D === now().raw && now().t >= '12:00' ? 1 : 0;
+  page = p;
+  filters = filter;
+  edit = '';
+  compact = false;
+  render();
+}
+function focusEl(id) {
+  const el = $(id);
+  if (el) {
+    el.scrollIntoView({ block: 'center' });
+    el.tabIndex = -1;
+    el.focus({ preventScroll: true });
+  }
+}
+function setChoice(k, v) {
+  if (k === 'gear' && v !== S.gear) {
+    S.go6 = S.go7 = 'auto';
+    S.ret6 = v === 'A' ? 'r0' : 'r2';
+    S.ret7 = 'r2';
+  }
+  S[k] = v;
+  save();
+  render(false);
+  toast('已更新規劃，實際車票與訂位不變');
+}
+async function copyNow(t) {
+  try {
+    await navigator.clipboard.writeText(t);
+    toast('已複製');
+  } catch {
+    const x = document.createElement('textarea');
+    x.value = t;
+    document.body.append(x);
+    x.select();
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch {}
+    x.remove();
+    if (ok) toast('已複製');
+    else prompt('請長按複製', t);
+  }
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a');
+  if (a && !navigator.onLine && a.protocol === 'https:') {
+    e.preventDefault();
+    toast('目前離線，請先複製地名或連線後再開啟');
+    return;
+  }
+  const b = e.target.closest('button[data-act]');
+  if (!b) return;
+  const { act: k, v } = b.dataset;
+  switch (k) {
+    case 'page':
+      show(v);
+      return;
+    case 'today': {
+      let n = now();
+      show('days', n.d);
+      let x = status(dayPlan(n.d));
+      if (n.raw === n.d && (x.current || x.next)) focusEl('e' + (x.current || x.next).id);
+      return;
+    }
+    case 'day':
+      show(['rail', 'ski'].includes(page) ? page : 'days', v);
+      return;
+    case 'railDay':
+      show('rail', v);
+      return;
+    case 'dining':
+      show('food', v, { date: v });
+      return;
+    case 'direction':
+      direction = +v;
+      render(false);
+      return;
+    case 'jump':
+      $(v).scrollIntoView({ block: 'start' });
+      return;
+    case 'search':
+      $('query').value = '';
+      results();
+      $('search').showModal();
+      $('query').focus();
+      return;
+    case 'close':
+      $('search').close();
+      return;
+    case 'hit': {
+      let [p, d, id] = v.split('|');
+      $('search').close();
+      show(p, d, id.startsWith('walk') ? { area: id.slice(4) } : {});
+      focusEl(id);
+      return;
+    }
+    case 'copy':
+      copyNow(v);
+      return;
+    case 'copylist':
+      copyNow(todo.map((x, i) => (S.checks[i] ? '☑ ' : '□ ') + x).join('\n'));
+      return;
+    case 'dark':
+      S.dark = !S.dark;
+      save();
+      document.documentElement.toggleAttribute('data-dark', S.dark);
+      navbars();
+      tick();
+      return;
+    case 'fav':
+      S.fav[v] = !S.fav[v];
+      break;
+    case 'done':
+    case 'undoDone': {
+      const topBefore = b.getBoundingClientRect().top;
+      const mark = k === 'done';
+      if (mark) S.done[v] = true;
+      else delete S.done[v];
+      save();
+      render(false);
+      // Keep the same event within reach when the preview advances.
+      const button = [...document.querySelectorAll('main .completion')].find(el => el.dataset.v === v);
+      if (button) {
+        button.focus({preventScroll:true});
+        window.scrollBy(0, button.getBoundingClientRect().top - topBefore);
+      } else if (page === 'home') {
+        $('preview').scrollIntoView({block:'center'});
+      }
+      $('completionNotice').textContent = mark ? '已標為完成，可按取消完成復原。' : '已恢復為未完成。';
+      return;
+    }
+    case 'compact':
+      compact = !compact;
+      break;
+    case 'group':
+      S.group = !!+v;
+      break;
+    case 'filter':
+      filters[v] = !filters[v];
+      render(false);
+      return;
+    case 'resetfilter':
+      filters = {};
+      render(false);
+      return;
+    case 'reset':
+      if (!confirm('清空準備清單的所有勾選？')) return;
+      S.checks = {};
+      break;
+    case 'edit':
+      edit = v;
+      render(false);
+      $('entry').scrollIntoView({ block: 'center' });
+      return;
+    case 'cancel':
+      edit = '';
+      break;
+    case 'delete':
+      if (!confirm('確定刪除這筆支出？')) return;
+      S.ledger = S.ledger.filter((x) => x.id !== v);
+      edit = '';
+      break;
+    case 'addpass': {
+      let x = S.ledger.find((x) => x.id === 'base3');
+      if (x && x.n != null && !confirm('覆蓋原雪票欄位並改為未付款？')) return;
+      if (!x) {
+        x = { id: 'base3' };
+        S.ledger.push(x);
+      }
+      Object.assign(x, {
+        d: 5,
+        name: passes[S.pass][0],
+        k: 4,
+        paid: false,
+        all: false,
+        unit: 'JPY',
+        n: passes[S.pass][1],
+      });
+      save();
+      show('budget');
+      toast('雪票已列入未付支出');
+      return;
+    }
+    case 'export': {
+      const a = document.createElement('a');
+      a.download = 'Tokyo-2027-v4.json';
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' }));
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+      return;
+    }
+    case 'import':
+      $('file').click();
+      return;
+    case 'print':
+      printView();
+      window.print();
+      return;
+    default:
+      return;
+  }
+  save();
+  render(false);
+});
+document.addEventListener('input', (e) => {
+  let el = e.target;
+  if (el.id === 'query') results();
+  if (el.dataset.note) {
+    S.notes[el.dataset.note] = el.value;
+    save();
+  }
+});
+document.addEventListener('change', async (e) => {
+  const el = e.target,
+    { field: k, check: c } = el.dataset;
+  if (el.id === 'file') {
+    let f = el.files[0];
+    el.value = '';
+    if (!f) return;
+    try {
+      if (f.size > 3000000) throw Error('檔案過大');
+      let v = validate(JSON.parse(await f.text()));
+      if (!confirm('以匯入檔取代本機紀錄？建議先匯出備份。')) return;
+      S = v;
+      bad = false;
+      save();
+      render();
+      toast('已載入備份');
+    } catch {
+      toast('無法匯入，請確認為有效的v4 JSON。原紀錄保留。');
+    }
+    return;
+  }
+  if (c !== undefined) {
+    S.checks[c] = el.checked;
+    save();
+    render(false);
+    return;
+  }
+  if (!k) return;
+  if (k.startsWith('filter-')) {
+    filters[k.slice(7)] = el.value;
+    render(false);
+    return;
+  }
+  if (k.startsWith('book-')) {
+    S.book[k.slice(5)] = +el.value;
+    save();
+    toast('只更新個人紀錄，未送出預約');
+    return;
+  }
+  if (k === 'pass') {
+    S.pass = +el.value;
+    save();
+    render(false);
+    return;
+  }
+  if (allowed[k]) setChoice(k, el.value);
+});
+document.addEventListener('submit', (e) => {
+  e.preventDefault();
+  let f = e.target;
+  if (f.id === 'settings') {
+    S.rate = +f.elements.rate.value;
+    S.limit = f.elements.limit.value === '' ? null : +f.elements.limit.value;
+    toast('已重新換算');
+  } else if (f.id === 'entry') {
+    let v = (k) => f.querySelector('[data-field="' + k + '"]').value;
+    let x = {
+      id: edit || 'row' + Date.now(),
+      d: +v('entryDay'),
+      k: +v('category'),
+      name: f.elements.title.value.trim(),
+      n: f.elements.amount.value === '' ? null : +f.elements.amount.value,
+      unit: v('currency'),
+      all: !!+v('scope'),
+      paid: f.elements.paid.checked,
+    };
+    if (!x.name) {
+      toast('請輸入支出名稱');
+      return;
+    }
+    if (edit) S.ledger[S.ledger.findIndex((r) => r.id === edit)] = x;
+    else S.ledger.push(x);
+    edit = '';
+    toast('支出已記錄');
+  } else return;
+  save();
+  render(false);
+});
+window.addEventListener('online', warn);
+window.addEventListener('offline', warn);
+window.addEventListener('beforeprint', printView);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) tick();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === '/' && !$('search').open && !['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) {
+    e.preventDefault();
+    $('bar').querySelector('[data-act="search"]').click();
+  }
+});
+render();
+setInterval(tick, 15000);
+</script></body></html>
